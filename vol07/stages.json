@@ -1,0 +1,4347 @@
+[
+  {
+    "id": 1,
+    "title": "The Bluebird Bend",
+    "setup": "A bluebird flits from a fence post to a low branch.",
+    "level": "Gentle",
+    "nodes": [
+      "End",
+      "Pond",
+      "Bend",
+      "Bridge",
+      "Robin",
+      "Start",
+      "Well",
+      "Wren",
+      "Rock"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 5,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          7,
+          4
+        ],
+        "text": "Visit both lookouts, Wren and Robin."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Cross Bluebird Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          2
+        ],
+        "text": "Skip Bend."
+      }
+    ],
+    "answer": [
+      5,
+      4,
+      7,
+      6,
+      3,
+      0
+    ]
+  },
+  {
+    "id": 2,
+    "title": "A Turn by the Mill",
+    "setup": "Water drips from the paddles of a wooden wheel.",
+    "level": "Gentle",
+    "nodes": [
+      "Barn",
+      "Pier",
+      "Slab",
+      "Kite",
+      "Finch",
+      "Start",
+      "End",
+      "Bridge",
+      "Elm"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 5,
+    "end": 6,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          4,
+          3
+        ],
+        "text": "Visit both lookouts, Finch and Kite."
+      },
+      {
+        "rule": [
+          "visit",
+          7
+        ],
+        "text": "Cross Mill Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          4,
+          2
+        ],
+        "text": "Make Finch your third stop, counting Start."
+      }
+    ],
+    "answer": [
+      5,
+      7,
+      4,
+      3,
+      6
+    ]
+  },
+  {
+    "id": 3,
+    "title": "The Heron’s Landing",
+    "setup": "One long-legged bird stands ankle-deep in the reeds.",
+    "level": "Gentle",
+    "nodes": [
+      "Start",
+      "Grove",
+      "Hawk",
+      "Bridge",
+      "Heron",
+      "End",
+      "Shed",
+      "Mill",
+      "Bend"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 0,
+    "end": 5,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          2,
+          4
+        ],
+        "text": "Visit both lookouts, Hawk and Heron."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Cross Reed Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          7
+        ],
+        "text": "Skip Mill."
+      }
+    ],
+    "answer": [
+      0,
+      3,
+      4,
+      2,
+      5
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Oaks Above the Inlet",
+    "setup": "A patch of sunlight travels across the water.",
+    "level": "Gentle",
+    "nodes": [
+      "Ford",
+      "End",
+      "Oak",
+      "Bridge",
+      "Hut",
+      "Pond",
+      "Start",
+      "Jay",
+      "Lark"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 6,
+    "end": 1,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          7,
+          8
+        ],
+        "text": "Visit both lookouts, Jay and Lark."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Cross Inlet Bridge."
+      },
+      {
+        "rule": [
+          "visit",
+          2
+        ],
+        "text": "Include Oak on your walk."
+      }
+    ],
+    "answer": [
+      6,
+      3,
+      7,
+      8,
+      5,
+      2,
+      1
+    ]
+  },
+  {
+    "id": 5,
+    "title": "The Fern Hollow Steps",
+    "setup": "Each stone step has a fringe of green.",
+    "level": "Gentle",
+    "nodes": [
+      "Well",
+      "Raven",
+      "End",
+      "Crane",
+      "Shed",
+      "Mill",
+      "Start",
+      "Rock",
+      "Bridge"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 6,
+    "end": 2,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          3,
+          1
+        ],
+        "text": "Visit both lookouts, Crane and Raven."
+      },
+      {
+        "rule": [
+          "visit",
+          8
+        ],
+        "text": "Cross Fern Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          0
+        ],
+        "text": "Skip Well."
+      }
+    ],
+    "answer": [
+      6,
+      7,
+      8,
+      4,
+      3,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Juniper Bluff",
+    "setup": "A few blue berries cling to the end of a branch.",
+    "level": "Gentle",
+    "nodes": [
+      "Finch",
+      "End",
+      "Bluff",
+      "Shed",
+      "Bridge",
+      "Elm",
+      "Robin",
+      "Lake",
+      "Start"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 8,
+    "end": 1,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          6,
+          0
+        ],
+        "text": "Visit both lookouts, Robin and Finch."
+      },
+      {
+        "rule": [
+          "visit",
+          4
+        ],
+        "text": "Cross Juniper Bridge."
+      },
+      {
+        "rule": [
+          "next",
+          6,
+          3
+        ],
+        "text": "Go directly from Robin to Shed."
+      }
+    ],
+    "answer": [
+      8,
+      7,
+      4,
+      6,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Along the Towpath",
+    "setup": "The old canal holds a perfect picture of the sky.",
+    "level": "Gentle",
+    "nodes": [
+      "Pine",
+      "End",
+      "Jay",
+      "Wall",
+      "Bridge",
+      "Pier",
+      "Start",
+      "Swan",
+      "Cave"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 6,
+    "end": 1,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          7,
+          2
+        ],
+        "text": "Visit both lookouts, Swan and Jay."
+      },
+      {
+        "rule": [
+          "visit",
+          4
+        ],
+        "text": "Cross Canal Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          7,
+          1
+        ],
+        "text": "Go straight from Start to Swan."
+      }
+    ],
+    "answer": [
+      6,
+      7,
+      4,
+      5,
+      2,
+      1
+    ]
+  },
+  {
+    "id": 8,
+    "title": "The Orchard Gate",
+    "setup": "A ladder leans against the last apple tree.",
+    "level": "Gentle",
+    "nodes": [
+      "Gate",
+      "Shed",
+      "Start",
+      "Slab",
+      "Dove",
+      "Bridge",
+      "End",
+      "Hill",
+      "Swan"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 2,
+    "end": 6,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          4,
+          8
+        ],
+        "text": "Visit both lookouts, Dove and Swan."
+      },
+      {
+        "rule": [
+          "visit",
+          5
+        ],
+        "text": "Cross Orchard Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          3
+        ],
+        "text": "Skip Slab."
+      }
+    ],
+    "answer": [
+      2,
+      5,
+      8,
+      4,
+      6
+    ]
+  },
+  {
+    "id": 9,
+    "title": "A Walk in Clover",
+    "setup": "Bumblebees drift from one white bloom to the next.",
+    "level": "Gentle",
+    "nodes": [
+      "End",
+      "Pool",
+      "Elm",
+      "Bend",
+      "Kite",
+      "Bridge",
+      "Wall",
+      "Crow",
+      "Start"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 8,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          4,
+          7
+        ],
+        "text": "Visit both lookouts, Kite and Crow."
+      },
+      {
+        "rule": [
+          "visit",
+          5
+        ],
+        "text": "Cross Clover Bridge."
+      },
+      {
+        "rule": [
+          "final",
+          1
+        ],
+        "text": "Go from Pool straight to End."
+      }
+    ],
+    "answer": [
+      8,
+      5,
+      7,
+      4,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 10,
+    "title": "The Quail Crossing",
+    "setup": "A family of quail slips under the rail fence.",
+    "level": "Gentle",
+    "nodes": [
+      "End",
+      "Rock",
+      "Gate",
+      "Bridge",
+      "Crow",
+      "Goose",
+      "Oak",
+      "Step",
+      "Start"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 8,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          4,
+          5
+        ],
+        "text": "Visit both lookouts, Crow and Goose."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Cross Quail Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          7
+        ],
+        "text": "Skip Step."
+      }
+    ],
+    "answer": [
+      8,
+      5,
+      4,
+      3,
+      0
+    ]
+  },
+  {
+    "id": 11,
+    "title": "On Shady Banks",
+    "setup": "Two red canoes rest upside down on the grass.",
+    "level": "Gentle",
+    "nodes": [
+      "Dock",
+      "Owl",
+      "End",
+      "Start",
+      "Well",
+      "Eagle",
+      "Oak",
+      "Bridge",
+      "Cave"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 3,
+    "end": 2,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          1,
+          5
+        ],
+        "text": "Visit both lookouts, Owl and Eagle."
+      },
+      {
+        "rule": [
+          "visit",
+          7
+        ],
+        "text": "Cross Canoe Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          5,
+          3
+        ],
+        "text": "Make Eagle your fourth stop, counting Start."
+      }
+    ],
+    "answer": [
+      3,
+      6,
+      7,
+      5,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 12,
+    "title": "The Chestnut Turn",
+    "setup": "A squirrel pauses with its paws on a split husk.",
+    "level": "Gentle",
+    "nodes": [
+      "Hut",
+      "Gate",
+      "Pool",
+      "Heron",
+      "Gull",
+      "End",
+      "Start",
+      "Bridge",
+      "Lake"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 6,
+    "end": 5,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          3,
+          4
+        ],
+        "text": "Visit both lookouts, Heron and Gull."
+      },
+      {
+        "rule": [
+          "visit",
+          7
+        ],
+        "text": "Cross Chestnut Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          2
+        ],
+        "text": "Skip Pool."
+      }
+    ],
+    "answer": [
+      6,
+      7,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Moss on the Wall",
+    "setup": "A little stone wall follows the curve of the hill.",
+    "level": "Gentle",
+    "nodes": [
+      "Bridge",
+      "Wall",
+      "End",
+      "Finch",
+      "Ford",
+      "Dune",
+      "Goose",
+      "Start",
+      "Rock"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 7,
+    "end": 2,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          6,
+          3
+        ],
+        "text": "Visit both lookouts, Goose and Finch."
+      },
+      {
+        "rule": [
+          "visit",
+          0
+        ],
+        "text": "Cross Moss Bridge."
+      },
+      {
+        "rule": [
+          "visit",
+          4
+        ],
+        "text": "Include Ford on your walk."
+      }
+    ],
+    "answer": [
+      7,
+      6,
+      3,
+      0,
+      1,
+      4,
+      2
+    ]
+  },
+  {
+    "id": 14,
+    "title": "The Dune Stairway",
+    "setup": "A line of gulls floats just above the surf.",
+    "level": "Gentle",
+    "nodes": [
+      "Ash",
+      "Bend",
+      "Start",
+      "Wall",
+      "Bridge",
+      "Duck",
+      "End",
+      "Crane",
+      "Lake"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 2,
+    "end": 6,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          5,
+          7
+        ],
+        "text": "Visit both lookouts, Duck and Crane."
+      },
+      {
+        "rule": [
+          "visit",
+          4
+        ],
+        "text": "Cross Dune Bridge."
+      },
+      {
+        "rule": [
+          "next",
+          8,
+          7
+        ],
+        "text": "Go directly from Lake to Crane."
+      }
+    ],
+    "answer": [
+      2,
+      5,
+      8,
+      7,
+      4,
+      6
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Swallows at Noon",
+    "setup": "Swallows dip under the bridge in pairs.",
+    "level": "Steady",
+    "nodes": [
+      "Start",
+      "Lark",
+      "Cove",
+      "Cave",
+      "Dove",
+      "Fork",
+      "Bridge",
+      "End",
+      "Dock"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 0,
+    "end": 7,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          1,
+          4
+        ],
+        "text": "Visit both lookouts, Lark and Dove."
+      },
+      {
+        "rule": [
+          "visit",
+          6
+        ],
+        "text": "Cross Swallow Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          2
+        ],
+        "text": "Skip Cove."
+      },
+      {
+        "rule": [
+          "position",
+          4,
+          3
+        ],
+        "text": "Make Dove your fourth stop, counting Start."
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7
+    ]
+  },
+  {
+    "id": 16,
+    "title": "A Circle of Pines",
+    "setup": "The wind brings a faint scent of warm pine needles.",
+    "level": "Steady",
+    "nodes": [
+      "End",
+      "Eagle",
+      "Ring",
+      "Bridge",
+      "Arch",
+      "Start",
+      "Fork",
+      "Heron",
+      "Shed"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 5,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          1,
+          7
+        ],
+        "text": "Visit both lookouts, Eagle and Heron."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Cross Pine Bridge."
+      },
+      {
+        "rule": [
+          "final",
+          1
+        ],
+        "text": "Go from Eagle straight to End."
+      },
+      {
+        "rule": [
+          "skip",
+          8
+        ],
+        "text": "Skip Shed."
+      }
+    ],
+    "answer": [
+      5,
+      7,
+      6,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 17,
+    "title": "The Creek in April",
+    "setup": "A yellow leaf spins in an eddy by the bank.",
+    "level": "Steady",
+    "nodes": [
+      "End",
+      "Duck",
+      "Brook",
+      "Seat",
+      "Bridge",
+      "Start",
+      "Swift",
+      "Ash",
+      "Bend"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 5,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          6,
+          1
+        ],
+        "text": "Visit both lookouts, Swift and Duck."
+      },
+      {
+        "rule": [
+          "visit",
+          4
+        ],
+        "text": "Cross Leaf Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          2
+        ],
+        "text": "Skip Brook."
+      },
+      {
+        "rule": [
+          "next",
+          6,
+          3
+        ],
+        "text": "Go directly from Swift to Seat."
+      }
+    ],
+    "answer": [
+      5,
+      4,
+      6,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 18,
+    "title": "The Hawk’s Shadow",
+    "setup": "A dark shape glides over a field of tall grass.",
+    "level": "Steady",
+    "nodes": [
+      "Field",
+      "Bridge",
+      "Dock",
+      "Start",
+      "Swift",
+      "Pond",
+      "Raven",
+      "Gate",
+      "End"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 3,
+    "end": 8,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          6,
+          4
+        ],
+        "text": "Visit both lookouts, Raven and Swift."
+      },
+      {
+        "rule": [
+          "visit",
+          1
+        ],
+        "text": "Cross Hawk Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          0
+        ],
+        "text": "Skip Field."
+      },
+      {
+        "rule": [
+          "before",
+          4,
+          7
+        ],
+        "text": "Stop at Swift before visiting Gate."
+      }
+    ],
+    "answer": [
+      3,
+      1,
+      4,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Above the Boathouse",
+    "setup": "Someone has left a pair of oars on the dock.",
+    "level": "Steady",
+    "nodes": [
+      "Pier",
+      "Arch",
+      "End",
+      "Tern",
+      "Fork",
+      "Gull",
+      "Start",
+      "Bridge",
+      "Dock"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "start": 6,
+    "end": 2,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          5,
+          3
+        ],
+        "text": "Visit both lookouts, Gull and Tern."
+      },
+      {
+        "rule": [
+          "visit",
+          7
+        ],
+        "text": "Cross Boathouse Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          3,
+          1
+        ],
+        "text": "Go straight from Start to Tern."
+      },
+      {
+        "rule": [
+          "skip",
+          8
+        ],
+        "text": "Skip Dock."
+      }
+    ],
+    "answer": [
+      6,
+      3,
+      7,
+      4,
+      5,
+      2
+    ]
+  },
+  {
+    "id": 20,
+    "title": "A Ripple in the Cove",
+    "setup": "A turtle slips off a log and leaves a widening ring.",
+    "level": "Steady",
+    "nodes": [
+      "Lake",
+      "Start",
+      "Hill",
+      "Bridge",
+      "Hawk",
+      "Rail",
+      "Ash",
+      "Tern",
+      "End"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 1,
+    "end": 8,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          7,
+          4
+        ],
+        "text": "Visit both lookouts, Tern and Hawk."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Cross Turtle Bridge."
+      },
+      {
+        "rule": [
+          "skip",
+          0
+        ],
+        "text": "Skip Lake."
+      },
+      {
+        "rule": [
+          "next",
+          4,
+          2
+        ],
+        "text": "Go directly from Hawk to Hill."
+      }
+    ],
+    "answer": [
+      1,
+      3,
+      4,
+      2,
+      5,
+      7,
+      8
+    ]
+  },
+  {
+    "id": 21,
+    "title": "The Quarry Rim",
+    "setup": "Fine streaks of white run through the gray ledges.",
+    "level": "Steady",
+    "nodes": [
+      "Wren",
+      "Mine",
+      "Arch",
+      "Oak",
+      "Swan",
+      "Start",
+      "End",
+      "Bend",
+      "Bridge"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 5,
+    "end": 6,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          0,
+          4
+        ],
+        "text": "Visit both lookouts, Wren and Swan."
+      },
+      {
+        "rule": [
+          "visit",
+          8
+        ],
+        "text": "Cross Quarry Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          4,
+          3
+        ],
+        "text": "Make Swan your fourth stop, counting Start."
+      },
+      {
+        "rule": [
+          "length",
+          7
+        ],
+        "text": "Use 6 paths in all."
+      }
+    ],
+    "answer": [
+      5,
+      8,
+      7,
+      4,
+      0,
+      3,
+      6
+    ]
+  },
+  {
+    "id": 22,
+    "title": "A Path Through Sumac",
+    "setup": "Red leaves catch the light all along the ridge.",
+    "level": "Steady",
+    "nodes": [
+      "End",
+      "Bend",
+      "Finch",
+      "Pine",
+      "Bridge",
+      "Crow",
+      "Slab",
+      "Arch",
+      "Start"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 8,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          2,
+          5
+        ],
+        "text": "Visit both lookouts, Finch and Crow."
+      },
+      {
+        "rule": [
+          "visit",
+          4
+        ],
+        "text": "Cross Sumac Bridge."
+      },
+      {
+        "rule": [
+          "final",
+          1
+        ],
+        "text": "Go from Bend straight to End."
+      },
+      {
+        "rule": [
+          "skip",
+          6
+        ],
+        "text": "Leave Slab off your route."
+      }
+    ],
+    "answer": [
+      8,
+      7,
+      4,
+      5,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 23,
+    "title": "The Stone Arch",
+    "setup": "Small ferns sprout from the gaps between the stones.",
+    "level": "Steady",
+    "nodes": [
+      "End",
+      "Goose",
+      "Hawk",
+      "Ash",
+      "Seat",
+      "Bridge",
+      "Wall",
+      "Start",
+      "Arch"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 7,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          2,
+          1
+        ],
+        "text": "Visit both lookouts, Hawk and Goose."
+      },
+      {
+        "rule": [
+          "visit",
+          5
+        ],
+        "text": "Cross Stone Bridge."
+      },
+      {
+        "rule": [
+          "visit",
+          4
+        ],
+        "text": "Include Seat on your walk."
+      },
+      {
+        "rule": [
+          "position",
+          2,
+          3
+        ],
+        "text": "Make Hawk your fourth stop, counting Start."
+      }
+    ],
+    "answer": [
+      7,
+      5,
+      4,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 24,
+    "title": "The Lupine Slope",
+    "setup": "Purple flowers climb the hill in a crooked line.",
+    "level": "Steady",
+    "nodes": [
+      "Hill",
+      "Bridge",
+      "Eagle",
+      "Pool",
+      "Jay",
+      "Start",
+      "End",
+      "Glen",
+      "Rock"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 5,
+    "end": 6,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          4,
+          2
+        ],
+        "text": "Visit both lookouts, Jay and Eagle."
+      },
+      {
+        "rule": [
+          "visit",
+          1
+        ],
+        "text": "Cross Lupine Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          2,
+          1
+        ],
+        "text": "Go straight from Start to Eagle."
+      },
+      {
+        "rule": [
+          "skip",
+          8
+        ],
+        "text": "Skip Rock."
+      }
+    ],
+    "answer": [
+      5,
+      2,
+      1,
+      0,
+      4,
+      6
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Wind Over the Flats",
+    "setup": "Salt grass bends toward the open bay.",
+    "level": "Steady",
+    "nodes": [
+      "Crane",
+      "Start",
+      "Barn",
+      "Glen",
+      "Ford",
+      "Gull",
+      "Bay",
+      "Bridge",
+      "End"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 1,
+    "end": 8,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          0,
+          5
+        ],
+        "text": "Visit both lookouts, Crane and Gull."
+      },
+      {
+        "rule": [
+          "visit",
+          7
+        ],
+        "text": "Cross Marsh Bridge."
+      },
+      {
+        "rule": [
+          "visit",
+          4
+        ],
+        "text": "Stop at Ford along the way."
+      },
+      {
+        "rule": [
+          "length",
+          7
+        ],
+        "text": "Take exactly six paths."
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      3,
+      4,
+      7,
+      5,
+      8
+    ]
+  },
+  {
+    "id": 26,
+    "title": "The Maple Stair",
+    "setup": "A single red leaf rests on the top step.",
+    "level": "Steady",
+    "nodes": [
+      "Start",
+      "Step",
+      "Robin",
+      "Bridge",
+      "Hawk",
+      "Ford",
+      "Hill",
+      "Elm",
+      "End"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 0,
+    "end": 8,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          2,
+          4
+        ],
+        "text": "Visit both lookouts, Robin and Hawk."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Cross Maple Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          4,
+          3
+        ],
+        "text": "Count Start as one. Stop at Hawk fourth."
+      },
+      {
+        "rule": [
+          "visit",
+          7
+        ],
+        "text": "Include Elm on your walk."
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": 27,
+    "title": "The Old Fire Road",
+    "setup": "A line of deer tracks crosses the sandy road.",
+    "level": "Steady",
+    "nodes": [
+      "Road",
+      "Crane",
+      "Pool",
+      "Glen",
+      "Swan",
+      "Start",
+      "End",
+      "Bridge",
+      "Pier"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 5,
+    "end": 6,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          4,
+          1
+        ],
+        "text": "Visit both lookouts, Swan and Crane."
+      },
+      {
+        "rule": [
+          "visit",
+          7
+        ],
+        "text": "Cross Deer Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          1,
+          2
+        ],
+        "text": "Make Crane your third stop, counting Start."
+      },
+      {
+        "rule": [
+          "next",
+          0,
+          3
+        ],
+        "text": "Go directly from Road to Glen."
+      }
+    ],
+    "answer": [
+      5,
+      4,
+      1,
+      0,
+      3,
+      7,
+      6
+    ]
+  },
+  {
+    "id": 28,
+    "title": "The Sandpiper Trail",
+    "setup": "Tiny footprints run along the edge of the tide.",
+    "level": "Steady",
+    "nodes": [
+      "Slab",
+      "Rock",
+      "Start",
+      "Dove",
+      "Hut",
+      "Bridge",
+      "Kite",
+      "End",
+      "Beach"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 2,
+    "end": 7,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          3,
+          6
+        ],
+        "text": "Visit both lookouts, Dove and Kite."
+      },
+      {
+        "rule": [
+          "visit",
+          5
+        ],
+        "text": "Cross Sandpiper Bridge."
+      },
+      {
+        "rule": [
+          "visit",
+          1
+        ],
+        "text": "Include Rock on your walk."
+      },
+      {
+        "rule": [
+          "length",
+          7
+        ],
+        "text": "Reach End in six moves."
+      }
+    ],
+    "answer": [
+      2,
+      5,
+      1,
+      0,
+      3,
+      6,
+      7
+    ]
+  },
+  {
+    "id": 29,
+    "title": "The Copper Cliffs",
+    "setup": "Afternoon sun turns the rock face a deep orange.",
+    "level": "Stretch",
+    "nodes": [
+      "End",
+      "Cliff",
+      "Lake",
+      "Rail",
+      "Kite",
+      "Hill",
+      "Bridge",
+      "Owl",
+      "Start"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 8,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          4,
+          7
+        ],
+        "text": "Visit both lookouts, Kite and Owl."
+      },
+      {
+        "rule": [
+          "visit",
+          6
+        ],
+        "text": "Cross Copper Bridge."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Include Rail on your walk."
+      },
+      {
+        "rule": [
+          "before",
+          5,
+          4
+        ],
+        "text": "Stop at Hill before visiting Kite."
+      },
+      {
+        "rule": [
+          "length",
+          7
+        ],
+        "text": "Use six paths from Start to End."
+      }
+    ],
+    "answer": [
+      8,
+      5,
+      7,
+      6,
+      4,
+      3,
+      0
+    ]
+  },
+  {
+    "id": 30,
+    "title": "The Sycamore Fork",
+    "setup": "Pale branches reach out over a bend in the river.",
+    "level": "Stretch",
+    "nodes": [
+      "Crow",
+      "Fork",
+      "End",
+      "Arch",
+      "Duck",
+      "Seat",
+      "Start",
+      "Bridge",
+      "Glen"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 6,
+    "end": 2,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          0,
+          4
+        ],
+        "text": "Visit both lookouts, Crow and Duck."
+      },
+      {
+        "rule": [
+          "visit",
+          7
+        ],
+        "text": "Cross Sycamore Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          3,
+          1
+        ],
+        "text": "Go straight from Start to Arch."
+      },
+      {
+        "rule": [
+          "gap",
+          3,
+          4
+        ],
+        "text": "Leave one stop between Arch and Duck, in either order."
+      },
+      {
+        "rule": [
+          "before",
+          3,
+          1
+        ],
+        "text": "Stop at Arch before visiting Fork."
+      }
+    ],
+    "answer": [
+      6,
+      3,
+      7,
+      4,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Foxglove Heights",
+    "setup": "A bee disappears inside a pink bell.",
+    "level": "Stretch",
+    "nodes": [
+      "End",
+      "Glen",
+      "Rail",
+      "Bridge",
+      "Swift",
+      "Start",
+      "Slab",
+      "Arch",
+      "Owl"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 5,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          8,
+          4
+        ],
+        "text": "Visit both lookouts, Owl and Swift."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Cross Foxglove Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          8,
+          1
+        ],
+        "text": "Go straight from Start to Owl."
+      },
+      {
+        "rule": [
+          "before",
+          8,
+          7
+        ],
+        "text": "Stop at Owl before visiting Arch."
+      },
+      {
+        "rule": [
+          "length",
+          7
+        ],
+        "text": "Your walk covers exactly six paths."
+      }
+    ],
+    "answer": [
+      5,
+      8,
+      4,
+      7,
+      6,
+      3,
+      0
+    ]
+  },
+  {
+    "id": 32,
+    "title": "A Windmill in View",
+    "setup": "The blades turn slowly above the far treetops.",
+    "level": "Stretch",
+    "nodes": [
+      "Bridge",
+      "Barn",
+      "Ash",
+      "Start",
+      "Tern",
+      "Heron",
+      "Dock",
+      "Glen",
+      "End"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 3,
+    "end": 8,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          5,
+          4
+        ],
+        "text": "Visit both lookouts, Heron and Tern."
+      },
+      {
+        "rule": [
+          "visit",
+          0
+        ],
+        "text": "Cross Windmill Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          2,
+          3
+        ],
+        "text": "Make Ash your fourth stop, counting Start."
+      },
+      {
+        "rule": [
+          "visit",
+          7
+        ],
+        "text": "Include Glen on your walk."
+      },
+      {
+        "rule": [
+          "next",
+          2,
+          5
+        ],
+        "text": "Go directly from Ash to Heron."
+      }
+    ],
+    "answer": [
+      3,
+      0,
+      4,
+      2,
+      5,
+      7,
+      8
+    ]
+  },
+  {
+    "id": 33,
+    "title": "The Birch Narrows",
+    "setup": "White trunks frame a sliver of blue water.",
+    "level": "Stretch",
+    "nodes": [
+      "Rock",
+      "Bridge",
+      "End",
+      "Start",
+      "Jay",
+      "Pine",
+      "Lake",
+      "Goose",
+      "Mill"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 3,
+    "end": 2,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          7,
+          4
+        ],
+        "text": "Visit both lookouts, Goose and Jay."
+      },
+      {
+        "rule": [
+          "visit",
+          1
+        ],
+        "text": "Cross Birch Bridge."
+      },
+      {
+        "rule": [
+          "final",
+          5
+        ],
+        "text": "Go from Pine straight to End."
+      },
+      {
+        "rule": [
+          "visit",
+          8
+        ],
+        "text": "Include Mill on your walk."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          5
+        ],
+        "text": "Leave one stop between Jay and Pine, in either order."
+      }
+    ],
+    "answer": [
+      3,
+      6,
+      7,
+      8,
+      4,
+      1,
+      5,
+      2
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Two Islands Offshore",
+    "setup": "A ferry slips through the gap between the islands.",
+    "level": "Stretch",
+    "nodes": [
+      "Robin",
+      "Start",
+      "Bridge",
+      "Isles",
+      "Barn",
+      "Dune",
+      "Pine",
+      "Duck",
+      "End"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 1,
+    "end": 8,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          7,
+          0
+        ],
+        "text": "Visit both lookouts, Duck and Robin."
+      },
+      {
+        "rule": [
+          "visit",
+          2
+        ],
+        "text": "Cross Island Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          4,
+          2
+        ],
+        "text": "Make Barn your third stop, counting Start."
+      },
+      {
+        "rule": [
+          "visit",
+          5
+        ],
+        "text": "Include Dune on your walk."
+      },
+      {
+        "rule": [
+          "final",
+          7
+        ],
+        "text": "Go from Duck straight to End."
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      4,
+      2,
+      5,
+      7,
+      8
+    ]
+  },
+  {
+    "id": 35,
+    "title": "A Light on the Point",
+    "setup": "The lighthouse windows flash in the low sun.",
+    "level": "Stretch",
+    "nodes": [
+      "Point",
+      "Rock",
+      "Start",
+      "Lark",
+      "Wall",
+      "Kite",
+      "End",
+      "Shed",
+      "Bridge"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 2,
+    "end": 6,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          3,
+          5
+        ],
+        "text": "Visit both lookouts, Lark and Kite."
+      },
+      {
+        "rule": [
+          "visit",
+          8
+        ],
+        "text": "Cross Beacon Bridge."
+      },
+      {
+        "rule": [
+          "visit",
+          1
+        ],
+        "text": "Pass through Rock."
+      },
+      {
+        "rule": [
+          "position",
+          5,
+          1
+        ],
+        "text": "Go straight from Start to Kite."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          4
+        ],
+        "text": "Leave one stop between Kite and Wall, in either order."
+      }
+    ],
+    "answer": [
+      2,
+      5,
+      8,
+      4,
+      1,
+      0,
+      3,
+      6
+    ]
+  },
+  {
+    "id": 36,
+    "title": "The Golden Meadow",
+    "setup": "A cool breeze sends waves through the oats.",
+    "level": "Stretch",
+    "nodes": [
+      "Bridge",
+      "Pond",
+      "End",
+      "Start",
+      "Eagle",
+      "Goose",
+      "Bend",
+      "Seat",
+      "Gate"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 3,
+    "end": 2,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          4,
+          5
+        ],
+        "text": "Visit both lookouts, Eagle and Goose."
+      },
+      {
+        "rule": [
+          "visit",
+          0
+        ],
+        "text": "Cross Meadow Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          4,
+          2
+        ],
+        "text": "Make Eagle your third stop, counting Start."
+      },
+      {
+        "rule": [
+          "visit",
+          6
+        ],
+        "text": "Include Bend on your walk."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          1
+        ],
+        "text": "Leave one stop between Eagle and Pond, in either order."
+      }
+    ],
+    "answer": [
+      3,
+      6,
+      4,
+      0,
+      1,
+      5,
+      2
+    ]
+  },
+  {
+    "id": 37,
+    "title": "The Far Side of the Glen",
+    "setup": "A thin line of mist hangs between two hills.",
+    "level": "Stretch",
+    "nodes": [
+      "Bridge",
+      "Swift",
+      "End",
+      "Lark",
+      "Gap",
+      "Step",
+      "Start",
+      "Mill",
+      "Pool"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 6,
+    "end": 2,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          1,
+          3
+        ],
+        "text": "Visit both lookouts, Swift and Lark."
+      },
+      {
+        "rule": [
+          "visit",
+          0
+        ],
+        "text": "Cross Mist Bridge."
+      },
+      {
+        "rule": [
+          "final",
+          1
+        ],
+        "text": "Go from Swift straight to End."
+      },
+      {
+        "rule": [
+          "visit",
+          5
+        ],
+        "text": "Include Step on your walk."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          1
+        ],
+        "text": "Leave one stop between Gap and Swift, in either order."
+      }
+    ],
+    "answer": [
+      6,
+      3,
+      0,
+      4,
+      5,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Moonrise Over the Bend",
+    "setup": "The moon rests on the ridge like a silver coin.",
+    "level": "Stretch",
+    "nodes": [
+      "End",
+      "Bridge",
+      "Ridge",
+      "Raven",
+      "Gull",
+      "Start",
+      "Rail",
+      "Pool",
+      "Pine"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 5,
+    "end": 0,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          3,
+          4
+        ],
+        "text": "Visit both lookouts, Raven and Gull."
+      },
+      {
+        "rule": [
+          "visit",
+          1
+        ],
+        "text": "Cross Moonrise Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          6,
+          3
+        ],
+        "text": "Make Rail your fourth stop, counting Start."
+      },
+      {
+        "rule": [
+          "gap",
+          8,
+          6
+        ],
+        "text": "Leave one stop between Pine and Rail, in either order."
+      },
+      {
+        "rule": [
+          "next",
+          6,
+          3
+        ],
+        "text": "Go directly from Rail to Raven."
+      }
+    ],
+    "answer": [
+      5,
+      8,
+      4,
+      6,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 39,
+    "title": "The Evening Crossing",
+    "setup": "The ropes on the flagpole tap out a steady beat.",
+    "level": "Stretch",
+    "nodes": [
+      "Mast",
+      "Start",
+      "Hut",
+      "Bridge",
+      "Lake",
+      "Wren",
+      "End",
+      "Gull",
+      "Rock"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 1,
+    "end": 6,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          7,
+          5
+        ],
+        "text": "Visit both lookouts, Gull and Wren."
+      },
+      {
+        "rule": [
+          "visit",
+          3
+        ],
+        "text": "Cross Flag Bridge."
+      },
+      {
+        "rule": [
+          "position",
+          4,
+          3
+        ],
+        "text": "Make Lake your fourth stop, counting Start."
+      },
+      {
+        "rule": [
+          "final",
+          7
+        ],
+        "text": "Go from Gull straight to End."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          7
+        ],
+        "text": "Leave one stop between Lake and Gull, in either order."
+      }
+    ],
+    "answer": [
+      1,
+      2,
+      5,
+      4,
+      3,
+      7,
+      6
+    ]
+  },
+  {
+    "id": 40,
+    "title": "The Last Light on the Lake",
+    "setup": "The hills turn blue as the last boat heads in.",
+    "level": "Stretch",
+    "nodes": [
+      "Jetty",
+      "End",
+      "Step",
+      "Tern",
+      "Bridge",
+      "Jay",
+      "Start",
+      "Hut",
+      "Rock"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "start": 6,
+    "end": 1,
+    "clues": [
+      {
+        "rule": [
+          "both",
+          3,
+          5
+        ],
+        "text": "Visit both lookouts, Tern and Jay."
+      },
+      {
+        "rule": [
+          "visit",
+          4
+        ],
+        "text": "Cross Lake Bridge."
+      },
+      {
+        "rule": [
+          "final",
+          2
+        ],
+        "text": "Go from Step straight to End."
+      },
+      {
+        "rule": [
+          "position",
+          5,
+          4
+        ],
+        "text": "Make Jay your fifth stop, counting Start."
+      },
+      {
+        "rule": [
+          "before",
+          7,
+          5
+        ],
+        "text": "Stop at Hut before visiting Jay."
+      }
+    ],
+    "answer": [
+      6,
+      7,
+      3,
+      4,
+      5,
+      2,
+      1
+    ]
+  }
+]
