@@ -1,0 +1,3449 @@
+[
+  {
+    "id": 1,
+    "title": "The Gazebo Lights",
+    "setup": "A string of bulbs blinks on over the town green. Lay out the acts for the gazebo show.",
+    "acts": [
+      "Willow Trio",
+      "Maple Band",
+      "Lake Choir",
+      "Pine Duo",
+      "Mill Dancers"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Put Willow Trio in spot 2.",
+        "rule": [
+          "spot",
+          0,
+          -1,
+          2
+        ]
+      },
+      {
+        "text": "Send Willow Trio on right after Pine Duo.",
+        "rule": [
+          "follow",
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Book Maple Band earlier than Lake Choir.",
+        "rule": [
+          "before",
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Put Mill Dancers in spot 5.",
+        "rule": [
+          "spot",
+          4,
+          -1,
+          5
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ],
+    "hints": [
+      "Find the spot reserved for Willow Trio.",
+      "Who needs the spot just before Willow Trio?"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2
+      ],
+      "spot": 1,
+      "act": "Pine Duo",
+      "why": "Willow Trio takes spot 2. The only way to put Pine Duo right before that is to have Pine Duo open the show."
+    },
+    "lineup": [
+      "Pine Duo",
+      "Willow Trio",
+      "Maple Band",
+      "Lake Choir",
+      "Mill Dancers"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Under the Clock",
+    "setup": "The station clock is running again. Old friends are gathering for a concert on the platform.",
+    "acts": [
+      "Depot Brass",
+      "Rail Singers",
+      "Switch Trio",
+      "Whistle Duo",
+      "Bell Players"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Put Whistle Duo in spot 5.",
+        "rule": [
+          "spot",
+          3,
+          -1,
+          5
+        ]
+      },
+      {
+        "text": "Put Depot Brass and Whistle Duo back to back, in either order.",
+        "rule": [
+          "pair",
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Book Rail Singers earlier than Bell Players.",
+        "rule": [
+          "before",
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Save spot 2 for Switch Trio.",
+        "rule": [
+          "spot",
+          2,
+          -1,
+          2
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      2,
+      4,
+      0,
+      3
+    ],
+    "hints": [
+      "Start at the end of the program with Whistle Duo.",
+      "The last spot has only one neighbor. Which act needs it?"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2
+      ],
+      "spot": 4,
+      "act": "Depot Brass",
+      "why": "Whistle Duo closes in spot 5. To go back to back with that act, Depot Brass must take spot 4."
+    },
+    "lineup": [
+      "Rail Singers",
+      "Switch Trio",
+      "Bell Players",
+      "Depot Brass",
+      "Whistle Duo"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "The Pie Social",
+    "setup": "The last slice of peach pie is gone. The evening show can begin in the fellowship hall.",
+    "acts": [
+      "Peach Bells",
+      "Cobbler Duo",
+      "Orchard Band",
+      "Cherry Trio",
+      "Plum Voices"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Save spot 1 for Plum Voices.",
+        "rule": [
+          "spot",
+          4,
+          -1,
+          1
+        ]
+      },
+      {
+        "text": "Put Plum Voices and Cherry Trio back to back, in either order.",
+        "rule": [
+          "pair",
+          4,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Put Cobbler Duo in spot 5.",
+        "rule": [
+          "spot",
+          1,
+          -1,
+          5
+        ]
+      },
+      {
+        "text": "Schedule Peach Bells immediately before Orchard Band.",
+        "rule": [
+          "follow",
+          0,
+          2,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      3,
+      0,
+      2,
+      1
+    ],
+    "hints": [
+      "Put a finger on the spot for Plum Voices.",
+      "There’s only one side of the opener where Cherry Trio can go."
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2
+      ],
+      "spot": 2,
+      "act": "Cherry Trio",
+      "why": "Plum Voices opens. Cherry Trio needs the spot next to the opener, so it takes spot 2."
+    },
+    "lineup": [
+      "Plum Voices",
+      "Cherry Trio",
+      "Peach Bells",
+      "Orchard Band",
+      "Cobbler Duo"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "A Handbill in Blue",
+    "setup": "The print shop saved one sheet of blue paper. Set the order for the final handbill.",
+    "acts": [
+      "Indigo Jazz",
+      "Sky Strings",
+      "Blue Taps",
+      "Navy Band",
+      "Iris Choir"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Put Iris Choir in spot 1.",
+        "rule": [
+          "spot",
+          4,
+          -1,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Iris Choir and Sky Strings.",
+        "rule": [
+          "apart",
+          4,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Book Navy Band earlier than Blue Taps.",
+        "rule": [
+          "before",
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Save spot 4 for Indigo Jazz.",
+        "rule": [
+          "spot",
+          0,
+          -1,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      3,
+      1,
+      0,
+      2
+    ],
+    "hints": [
+      "Start at the opening spot, where Iris Choir sings.",
+      "Pass over one spot before you reach Sky Strings."
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2
+      ],
+      "spot": 3,
+      "act": "Sky Strings",
+      "why": "Iris Choir opens in spot 1. Another act fills spot 2, leaving spot 3 for Sky Strings."
+    },
+    "lineup": [
+      "Iris Choir",
+      "Navy Band",
+      "Sky Strings",
+      "Indigo Jazz",
+      "Blue Taps"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Down by the Ferry",
+    "setup": "People have brought folding chairs to the landing. Sort the acts on the dockside stage.",
+    "acts": [
+      "Landing Duo",
+      "River Band",
+      "Ferry Trio",
+      "Port Voices",
+      "Tide Dancers"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Put Port Voices in spot 3.",
+        "rule": [
+          "spot",
+          3,
+          -1,
+          3
+        ]
+      },
+      {
+        "text": "Put Landing Duo exactly two spots after Port Voices.",
+        "rule": [
+          "step",
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Schedule Tide Dancers before Ferry Trio.",
+        "rule": [
+          "before",
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Put River Band in spot 2.",
+        "rule": [
+          "spot",
+          1,
+          -1,
+          2
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      1,
+      3,
+      2,
+      0
+    ],
+    "hints": [
+      "Use Port Voices as your starting point.",
+      "Two spots after means two steps forward. Count from the spot after Port Voices."
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2
+      ],
+      "spot": 5,
+      "act": "Landing Duo",
+      "why": "Port Voices takes spot 3. Count on to 4 and then 5 to find Landing Duo."
+    },
+    "lineup": [
+      "Tide Dancers",
+      "River Band",
+      "Port Voices",
+      "Ferry Trio",
+      "Landing Duo"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "On the Gym Floor",
+    "setup": "Canvas covers the school gym floor. The alumni show is back after a long break.",
+    "acts": [
+      "Eagle Drums",
+      "Class Choir",
+      "Tiger Band",
+      "Falcon Duo",
+      "Ram Strings"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Give Class Choir the first spot.",
+        "rule": [
+          "spot",
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "text": "Put Ram Strings right after Eagle Drums.",
+        "rule": [
+          "follow",
+          0,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Put Ram Strings in spot 3.",
+        "rule": [
+          "spot",
+          4,
+          -1,
+          3
+        ]
+      },
+      {
+        "text": "Put Falcon Duo later in the show than Tiger Band.",
+        "rule": [
+          "before",
+          2,
+          3,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      4,
+      2,
+      3
+    ],
+    "hints": [
+      "Which group gets the middle spot?",
+      "Find the act that hands the stage straight over to Ram Strings."
+    ],
+    "deduction": {
+      "clues": [
+        3,
+        2
+      ],
+      "spot": 2,
+      "act": "Eagle Drums",
+      "why": "Ram Strings follows Eagle Drums without a break. With Ram Strings third, Eagle Drums takes spot 2."
+    },
+    "lineup": [
+      "Class Choir",
+      "Eagle Drums",
+      "Ram Strings",
+      "Tiger Band",
+      "Falcon Duo"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "A Porch in June",
+    "setup": "The hosts have moved the ferns to make room for a porch concert.",
+    "acts": [
+      "Rose Trio",
+      "Lilac Band",
+      "Aster Duo",
+      "Fern Fiddles",
+      "Ivy Singers"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Put Fern Fiddles exactly two spots after Aster Duo.",
+        "rule": [
+          "step",
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Give Aster Duo the second spot.",
+        "rule": [
+          "spot",
+          2,
+          -1,
+          2
+        ]
+      },
+      {
+        "text": "Schedule Lilac Band before Rose Trio.",
+        "rule": [
+          "before",
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Save spot 1 for Ivy Singers.",
+        "rule": [
+          "spot",
+          4,
+          -1,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      2,
+      1,
+      3,
+      0
+    ],
+    "hints": [
+      "One clue tells you just where to put Aster Duo.",
+      "Count forward two spots from the duo. One act will go in the gap."
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        1
+      ],
+      "spot": 4,
+      "act": "Fern Fiddles",
+      "why": "Aster Duo takes spot 2. Fern Fiddles needs to come two spots later, in spot 4."
+    },
+    "lineup": [
+      "Ivy Singers",
+      "Aster Duo",
+      "Lilac Band",
+      "Fern Fiddles",
+      "Rose Trio"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "The Firehouse Door",
+    "setup": "The trucks are out in the drive. Finish the benefit lineup for the volunteer fire crew.",
+    "acts": [
+      "Ladder Brass",
+      "Bucket Band",
+      "Engine Trio",
+      "Hose Taps",
+      "Ember Bells"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Put Ladder Brass right after Engine Trio.",
+        "rule": [
+          "follow",
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Schedule Bucket Band before Ember Bells.",
+        "rule": [
+          "before",
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Give Ember Bells the second spot.",
+        "rule": [
+          "spot",
+          4,
+          -1,
+          2
+        ]
+      },
+      {
+        "text": "Put Ember Bells and Hose Taps back to back, in either order.",
+        "rule": [
+          "pair",
+          4,
+          3,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      4,
+      3,
+      2,
+      0
+    ],
+    "hints": [
+      "Find the printed spot for Ember Bells.",
+      "How many spots are earlier than the one for Ember Bells?"
+    ],
+    "deduction": {
+      "clues": [
+        3,
+        2
+      ],
+      "spot": 1,
+      "act": "Bucket Band",
+      "why": "Ember Bells takes spot 2. Only the opener comes earlier, so Bucket Band takes spot 1."
+    },
+    "lineup": [
+      "Bucket Band",
+      "Ember Bells",
+      "Hose Taps",
+      "Engine Trio",
+      "Ladder Brass"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "A Quilt for the Stage",
+    "setup": "The quilting circle has hung a star quilt behind the microphones. Plan the evening program.",
+    "acts": [
+      "Star Trio",
+      "Quilt Duo",
+      "Satin Voices",
+      "Cotton Band",
+      "Velvet Taps"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Schedule Quilt Duo before Star Trio.",
+        "rule": [
+          "before",
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Cotton Band and Satin Voices.",
+        "rule": [
+          "apart",
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Satin Voices and Quilt Duo.",
+        "rule": [
+          "apart",
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Give Velvet Taps the second spot.",
+        "rule": [
+          "spot",
+          4,
+          -1,
+          2
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      4,
+      2,
+      0,
+      3
+    ],
+    "hints": [
+      "Which name appears in both spacing clues?",
+      "Satin Voices needs room for an act two spots away on each side."
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        3
+      ],
+      "spot": 3,
+      "act": "Satin Voices",
+      "why": "Cotton Band and Quilt Duo both need to be two spots from Satin Voices. The only three spots that work are 1, 3 and 5, with Satin Voices in spot 3."
+    },
+    "lineup": [
+      "Quilt Duo",
+      "Velvet Taps",
+      "Satin Voices",
+      "Star Trio",
+      "Cotton Band"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "The County Show",
+    "setup": "The 4-H ribbons are on display. Set the order for the grandstand show at the fair.",
+    "acts": [
+      "Ribbon Duo",
+      "Barn Band",
+      "Clover Choir",
+      "Hay Strings",
+      "Prize Drums"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Put Barn Band exactly two spots after Ribbon Duo.",
+        "rule": [
+          "step",
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Book Hay Strings earlier than Prize Drums.",
+        "rule": [
+          "before",
+          3,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly two acts between Clover Choir and Barn Band.",
+        "rule": [
+          "apart",
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Give Clover Choir the second spot.",
+        "rule": [
+          "spot",
+          2,
+          -1,
+          2
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      2,
+      0,
+      4,
+      1
+    ],
+    "hints": [
+      "Start with the spot given to Clover Choir.",
+      "Two acts in the gap take up two spots. Is there enough room on the earlier side?"
+    ],
+    "deduction": {
+      "clues": [
+        4,
+        3
+      ],
+      "spot": 5,
+      "act": "Barn Band",
+      "why": "Clover Choir takes spot 2. There isn’t room for two acts and Barn Band before it. Spots 3 and 4 form the gap, so Barn Band closes in spot 5."
+    },
+    "lineup": [
+      "Hay Strings",
+      "Clover Choir",
+      "Ribbon Duo",
+      "Prize Drums",
+      "Barn Band"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Beneath the Mural",
+    "setup": "Neighbors are celebrating a new mural on the library wall. Match the acts to their spots.",
+    "acts": [
+      "Grove Jazz",
+      "Page Trio",
+      "Novel Voices",
+      "Elm Singers",
+      "Book Dancers"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Put Novel Voices later in the show than Page Trio.",
+        "rule": [
+          "before",
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Grove Jazz and Novel Voices.",
+        "rule": [
+          "apart",
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Send Book Dancers on right after Elm Singers.",
+        "rule": [
+          "follow",
+          3,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Save spot 4 for Page Trio.",
+        "rule": [
+          "spot",
+          1,
+          -1,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      4,
+      0,
+      1,
+      2
+    ],
+    "hints": [
+      "Find the place set aside for Page Trio.",
+      "How much of the show is left after Page Trio?"
+    ],
+    "deduction": {
+      "clues": [
+        4,
+        1
+      ],
+      "spot": 5,
+      "act": "Novel Voices",
+      "why": "Page Trio takes spot 4. Novel Voices needs a later spot, and only spot 5 remains after the trio."
+    },
+    "lineup": [
+      "Elm Singers",
+      "Book Dancers",
+      "Grove Jazz",
+      "Page Trio",
+      "Novel Voices"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Room for the Piano",
+    "setup": "The upright piano just made it through the lodge door. The players need their running order.",
+    "acts": [
+      "Lodge Keys",
+      "Ridge Band",
+      "Summit Duo",
+      "Peak Trio",
+      "Aspen Horns"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Put Ridge Band later in the show than Lodge Keys.",
+        "rule": [
+          "before",
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Put Aspen Horns and Summit Duo back to back, in either order.",
+        "rule": [
+          "pair",
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly two acts between Peak Trio and Aspen Horns.",
+        "rule": [
+          "apart",
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "text": "Put Peak Trio in spot 4.",
+        "rule": [
+          "spot",
+          3,
+          -1,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      2,
+      0,
+      3,
+      1
+    ],
+    "hints": [
+      "Begin with Peak Trio.",
+      "Which side of the trio has room for two acts and Aspen Horns?"
+    ],
+    "deduction": {
+      "clues": [
+        4,
+        3
+      ],
+      "spot": 1,
+      "act": "Aspen Horns",
+      "why": "Peak Trio takes spot 4. Leave spots 3 and 2 for the two acts in the gap. That puts Aspen Horns in spot 1."
+    },
+    "lineup": [
+      "Aspen Horns",
+      "Summit Duo",
+      "Lodge Keys",
+      "Peak Trio",
+      "Ridge Band"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "The Boardwalk Show",
+    "setup": "Someone has brushed the sand off the stage. Finish the evening bill by the pier.",
+    "acts": [
+      "Gull Band",
+      "Coral Trio",
+      "Shell Voices",
+      "Dune Taps",
+      "Beach Brass"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Send Gull Band on right after Shell Voices.",
+        "rule": [
+          "follow",
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Save spot 4 for Coral Trio.",
+        "rule": [
+          "spot",
+          1,
+          -1,
+          4
+        ]
+      },
+      {
+        "text": "Put Dune Taps later in the show than Beach Brass.",
+        "rule": [
+          "before",
+          4,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Put Coral Trio exactly two spots after Shell Voices.",
+        "rule": [
+          "step",
+          2,
+          1,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      2,
+      0,
+      1,
+      3
+    ],
+    "hints": [
+      "Start with the fourth spot on the board.",
+      "Work backward from Coral Trio to find Shell Voices."
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        4
+      ],
+      "spot": 2,
+      "act": "Shell Voices",
+      "why": "Coral Trio takes spot 4, two spots after Shell Voices. Count back through 3 to put Shell Voices in spot 2."
+    },
+    "lineup": [
+      "Beach Brass",
+      "Shell Voices",
+      "Gull Band",
+      "Coral Trio",
+      "Dune Taps"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "A Wish for Rain",
+    "setup": "Clouds are gathering beyond the rodeo grounds. The show will go on in the big barn.",
+    "acts": [
+      "Prairie Duo",
+      "Range Trio",
+      "Saddle Band",
+      "Colt Fiddles",
+      "Ranch Choir"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "text": "Schedule Ranch Choir immediately before Saddle Band.",
+        "rule": [
+          "follow",
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Put Saddle Band in spot 4.",
+        "rule": [
+          "spot",
+          2,
+          -1,
+          4
+        ]
+      },
+      {
+        "text": "Leave exactly two acts between Prairie Duo and Range Trio.",
+        "rule": [
+          "apart",
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Put Colt Fiddles and Range Trio back to back, in either order.",
+        "rule": [
+          "pair",
+          3,
+          1,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      1,
+      4,
+      2,
+      0
+    ],
+    "hints": [
+      "Look for the act with a reserved spot.",
+      "The choir hands the stage straight over to Saddle Band."
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        1
+      ],
+      "spot": 3,
+      "act": "Ranch Choir",
+      "why": "Saddle Band has spot 4. Ranch Choir takes the spot immediately before it, which is spot 3."
+    },
+    "lineup": [
+      "Colt Fiddles",
+      "Range Trio",
+      "Ranch Choir",
+      "Saddle Band",
+      "Prairie Duo"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "The Barrel Room",
+    "setup": "There is a lovely echo in the old cider mill. Set the order for this small concert.",
+    "acts": [
+      "Barrel Brass",
+      "Cider Duo",
+      "Apple Band",
+      "Press Trio",
+      "Gold Voices"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Book Press Trio earlier than Gold Voices.",
+        "rule": [
+          "before",
+          3,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Put Cider Duo exactly two spots after Barrel Brass.",
+        "rule": [
+          "step",
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Give Barrel Brass an even-numbered spot.",
+        "rule": [
+          "even",
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Give Apple Band the first spot.",
+        "rule": [
+          "spot",
+          2,
+          -1,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      0,
+      3,
+      1,
+      4
+    ],
+    "hints": [
+      "List the even spots in a show with five acts.",
+      "Which even spot leaves room for Cider Duo two spots later?"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        3
+      ],
+      "spot": 4,
+      "act": "Cider Duo",
+      "why": "Barrel Brass can take spot 2 or 4. Starting at 4 would put Cider Duo past the end, so Barrel Brass takes spot 2 and Cider Duo takes spot 4."
+    },
+    "lineup": [
+      "Apple Band",
+      "Barrel Brass",
+      "Press Trio",
+      "Cider Duo",
+      "Gold Voices"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Copper Lanterns",
+    "setup": "The street fair has a lantern at every booth. The small stage is ready for its guests.",
+    "acts": [
+      "Copper Duo",
+      "Flame Band",
+      "Glow Dancers",
+      "Wick Singers",
+      "Light Trio"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Keep Flame Band out of the first and last spots.",
+        "rule": [
+          "middle",
+          1,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Give Flame Band an odd-numbered spot.",
+        "rule": [
+          "odd",
+          1,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Schedule Glow Dancers before Light Trio.",
+        "rule": [
+          "before",
+          2,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Schedule Glow Dancers before Copper Duo.",
+        "rule": [
+          "before",
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Send Copper Duo on right after Wick Singers.",
+        "rule": [
+          "follow",
+          3,
+          0,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      4,
+      1,
+      3,
+      0
+    ],
+    "hints": [
+      "Start with the odd numbers on the board.",
+      "Cross out both ends. How many odd numbers remain?"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2
+      ],
+      "spot": 3,
+      "act": "Flame Band",
+      "why": "The odd spots are 1, 3 and 5. Flame Band can neither open nor close, so it takes spot 3."
+    },
+    "lineup": [
+      "Glow Dancers",
+      "Light Trio",
+      "Flame Band",
+      "Wick Singers",
+      "Copper Duo"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "A Bench of Honor",
+    "setup": "The park has a new bench for its longtime groundskeeper. Put together the tribute program.",
+    "acts": [
+      "Park Chimes",
+      "Birch Duo",
+      "Shade Choir",
+      "Brook Horns",
+      "Stone Band"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Leave exactly one act between Birch Duo and Shade Choir.",
+        "rule": [
+          "apart",
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Leave at least one act between Park Chimes and Shade Choir.",
+        "rule": [
+          "split",
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Keep Stone Band out of the first and last spots.",
+        "rule": [
+          "middle",
+          4,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Put Stone Band exactly three spots after Brook Horns.",
+        "rule": [
+          "step",
+          3,
+          4,
+          2
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      0,
+      1,
+      4,
+      2
+    ],
+    "hints": [
+      "Count three spots forward from each possible start for Brook Horns.",
+      "Stone Band would land in spot 4 or 5. One of those is off limits."
+    ],
+    "deduction": {
+      "clues": [
+        4,
+        3
+      ],
+      "spot": 4,
+      "act": "Stone Band",
+      "why": "The three-spot jump puts Stone Band in spot 4 or 5. The band can’t close, so it takes spot 4."
+    },
+    "lineup": [
+      "Brook Horns",
+      "Park Chimes",
+      "Birch Duo",
+      "Stone Band",
+      "Shade Choir"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "The Spare Bow",
+    "setup": "A player has found a spare bow in the music room. The orchestra club can host its guests.",
+    "acts": [
+      "Bow Strings",
+      "Reed Trio",
+      "Baton Duo",
+      "Bridge Brass",
+      "Hall Voices"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Don’t put Reed Trio and Bridge Brass back to back.",
+        "rule": [
+          "split",
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Put Baton Duo later in the show than Hall Voices.",
+        "rule": [
+          "before",
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Send Bridge Brass on right after Bow Strings.",
+        "rule": [
+          "follow",
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Give Bow Strings an even-numbered spot.",
+        "rule": [
+          "even",
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly two acts between Bow Strings and Baton Duo.",
+        "rule": [
+          "apart",
+          0,
+          2,
+          2
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      3,
+      4,
+      2
+    ],
+    "hints": [
+      "Try each even spot for Bow Strings. Count three places to find Baton Duo.",
+      "If Bow Strings goes fourth, where could Hall Voices go before Baton Duo?"
+    ],
+    "deduction": {
+      "clues": [
+        4,
+        5,
+        2
+      ],
+      "spot": 2,
+      "act": "Bow Strings",
+      "why": "From spot 4, Bow Strings would force Baton Duo into spot 1. Hall Voices needs to go on earlier than the duo. Bow Strings must take spot 2."
+    },
+    "lineup": [
+      "Reed Trio",
+      "Bow Strings",
+      "Bridge Brass",
+      "Hall Voices",
+      "Baton Duo"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "A Night at the Pool",
+    "setup": "The lifeguards have rolled up the ropes. Sort the lineup for the poolside fundraiser.",
+    "acts": [
+      "Pool Band",
+      "Wave Taps",
+      "Float Choir",
+      "Splash Trio",
+      "Surf Drums"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Leave exactly two acts between Wave Taps and Float Choir.",
+        "rule": [
+          "apart",
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "text": "Put Pool Band exactly three spots after Splash Trio.",
+        "rule": [
+          "step",
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Don’t put Wave Taps and Surf Drums back to back.",
+        "rule": [
+          "split",
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Give Pool Band an odd-numbered spot.",
+        "rule": [
+          "odd",
+          0,
+          -1,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      3,
+      4,
+      2,
+      0
+    ],
+    "hints": [
+      "How early could Pool Band appear if Splash Trio opened?",
+      "Of the two spots left for Pool Band, which is odd?"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        4
+      ],
+      "spot": 5,
+      "act": "Pool Band",
+      "why": "Pool Band needs three spots after Splash Trio, so it can take spot 4 or 5. Only spot 5 is odd."
+    },
+    "lineup": [
+      "Wave Taps",
+      "Splash Trio",
+      "Surf Drums",
+      "Float Choir",
+      "Pool Band"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "The Milltown Reunion",
+    "setup": "Old photos of the cotton mill line the walls. A reunion crowd is eager for the show.",
+    "acts": [
+      "Spindle Duo",
+      "Thread Trio",
+      "Loom Dancers",
+      "Bobbin Band",
+      "Weaver Jazz"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Have Thread Trio open or close the show.",
+        "rule": [
+          "end",
+          1,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Send Loom Dancers on right after Thread Trio.",
+        "rule": [
+          "follow",
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Book Weaver Jazz earlier than Spindle Duo.",
+        "rule": [
+          "before",
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Leave at least one act between Bobbin Band and Spindle Duo.",
+        "rule": [
+          "split",
+          3,
+          0,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4,
+      0
+    ],
+    "hints": [
+      "Try Thread Trio at each end of the show.",
+      "The dancers must be able to come on immediately afterward."
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2
+      ],
+      "spot": 1,
+      "act": "Thread Trio",
+      "why": "Thread Trio needs an end spot with room for Loom Dancers afterward. That rules out closing, so Thread Trio opens in spot 1."
+    },
+    "lineup": [
+      "Thread Trio",
+      "Loom Dancers",
+      "Bobbin Band",
+      "Weaver Jazz",
+      "Spindle Duo"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "The West Window",
+    "setup": "The last bit of sunlight comes through the chapel window. Arrange the visiting groups.",
+    "acts": [
+      "West Choir",
+      "Sun Bells",
+      "Glass Trio",
+      "Glen Voices",
+      "Dawn Duo"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Put Glass Trio exactly three spots after Glen Voices.",
+        "rule": [
+          "step",
+          3,
+          2,
+          2
+        ]
+      },
+      {
+        "text": "Put Glen Voices and West Choir back to back, in either order.",
+        "rule": [
+          "pair",
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Give Glen Voices an even-numbered spot.",
+        "rule": [
+          "even",
+          3,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Leave at least one act between Sun Bells and Dawn Duo.",
+        "rule": [
+          "split",
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Book Glen Voices earlier than Dawn Duo.",
+        "rule": [
+          "before",
+          3,
+          4,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      3,
+      0,
+      4,
+      2
+    ],
+    "hints": [
+      "Which even spots can Glen Voices use?",
+      "From each even spot, count three places ahead. Stay inside the five spots."
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3
+      ],
+      "spot": 2,
+      "act": "Glen Voices",
+      "why": "Glen Voices can use spot 2 or 4. A start at 4 would send Glass Trio beyond the end. Glen Voices takes spot 2."
+    },
+    "lineup": [
+      "Sun Bells",
+      "Glen Voices",
+      "West Choir",
+      "Dawn Duo",
+      "Glass Trio"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "The Hayloft Banner",
+    "setup": "A painted banner hangs from the hayloft. Six acts are sharing a stage below it.",
+    "acts": [
+      "Banner Band",
+      "Loft Trio",
+      "Harvest Duo",
+      "Wheat Taps",
+      "Field Horns",
+      "Corn Fiddles"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Book Banner Band earlier than Wheat Taps.",
+        "rule": [
+          "before",
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Loft Trio and Harvest Duo.",
+        "rule": [
+          "apart",
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Put Field Horns and Loft Trio back to back, in either order.",
+        "rule": [
+          "pair",
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Put Loft Trio later in the show than Harvest Duo.",
+        "rule": [
+          "before",
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Put Harvest Duo exactly three spots after Corn Fiddles.",
+        "rule": [
+          "step",
+          5,
+          2,
+          2
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      0,
+      3,
+      2,
+      4,
+      1
+    ],
+    "hints": [
+      "Trace the route from Corn Fiddles to Harvest Duo and then to Loft Trio.",
+      "Count three spots forward, then two more. Can you start anywhere but the first spot?"
+    ],
+    "deduction": {
+      "clues": [
+        4,
+        2,
+        5
+      ],
+      "spot": 6,
+      "act": "Loft Trio",
+      "why": "Harvest Duo comes three spots after Corn Fiddles. Loft Trio comes two more spots later. The five jumps span the entire program, from spot 1 to spot 6."
+    },
+    "lineup": [
+      "Corn Fiddles",
+      "Banner Band",
+      "Wheat Taps",
+      "Harvest Duo",
+      "Field Horns",
+      "Loft Trio"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "A Polished Floor",
+    "setup": "At the union hall the floor still shines from last weekend. Give each act a turn.",
+    "acts": [
+      "Union Jazz",
+      "Floor Taps",
+      "Swing Band",
+      "Polka Duo",
+      "Step Dancers",
+      "Foxtrot Trio"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Put Swing Band later in the show than Step Dancers.",
+        "rule": [
+          "before",
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Put Floor Taps and Polka Duo back to back, in either order.",
+        "rule": [
+          "pair",
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Polka Duo and Foxtrot Trio.",
+        "rule": [
+          "apart",
+          5,
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Give Polka Duo an even-numbered spot.",
+        "rule": [
+          "even",
+          3,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Put Foxtrot Trio exactly two spots after Union Jazz.",
+        "rule": [
+          "step",
+          0,
+          5,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      0,
+      2,
+      5,
+      1,
+      3
+    ],
+    "hints": [
+      "Both Union Jazz and Polka Duo need to be two places from Foxtrot Trio.",
+      "Union Jazz needs the earlier side. Which even spots can hold all three acts?"
+    ],
+    "deduction": {
+      "clues": [
+        4,
+        3,
+        5
+      ],
+      "spot": 6,
+      "act": "Polka Duo",
+      "why": "Union Jazz is two spots before Foxtrot Trio, so Polka Duo has to be two spots after it. All three numbers must be even. That puts them in spots 2, 4 and 6, with Polka Duo last."
+    },
+    "lineup": [
+      "Step Dancers",
+      "Union Jazz",
+      "Swing Band",
+      "Foxtrot Trio",
+      "Floor Taps",
+      "Polka Duo"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Over the Canal",
+    "setup": "The towpath is open again. A welcome show is planned at the little theater by the lock.",
+    "acts": [
+      "Towpath Duo",
+      "Lock Brass",
+      "Barge Trio",
+      "Canal Band",
+      "Water Choir",
+      "Basin Bells"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Give Water Choir an even-numbered spot.",
+        "rule": [
+          "even",
+          4,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Put Towpath Duo exactly three spots after Canal Band.",
+        "rule": [
+          "step",
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Don’t put Water Choir and Barge Trio back to back.",
+        "rule": [
+          "split",
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Don’t put Lock Brass and Towpath Duo back to back.",
+        "rule": [
+          "split",
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Put Canal Band exactly two spots after Basin Bells.",
+        "rule": [
+          "step",
+          5,
+          3,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "hints": [
+      "Find the act that links the two counting clues.",
+      "Add the two jumps from Basin Bells to Canal Band to Towpath Duo."
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        5
+      ],
+      "spot": 6,
+      "act": "Towpath Duo",
+      "why": "A jump of two spots followed by a jump of three covers the whole board. Basin Bells opens, Canal Band takes spot 3 and Towpath Duo closes in spot 6."
+    },
+    "lineup": [
+      "Basin Bells",
+      "Water Choir",
+      "Canal Band",
+      "Lock Brass",
+      "Barge Trio",
+      "Towpath Duo"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "The Winter Market",
+    "setup": "A vendor is handing out warm cider by the stage. Set the order for the indoor show.",
+    "acts": [
+      "Frost Choir",
+      "Snow Drums",
+      "Winter Duo",
+      "Sleigh Trio",
+      "North Band",
+      "Fir Singers"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Leave at least one act between Frost Choir and Sleigh Trio.",
+        "rule": [
+          "split",
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Put Fir Singers and Snow Drums back to back, in either order.",
+        "rule": [
+          "pair",
+          5,
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Put Winter Duo right after Snow Drums.",
+        "rule": [
+          "follow",
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Book Frost Choir earlier than North Band.",
+        "rule": [
+          "before",
+          0,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Have Winter Duo open or close the show.",
+        "rule": [
+          "end",
+          2,
+          -1,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      4,
+      3,
+      5,
+      1,
+      2
+    ],
+    "hints": [
+      "Start with Winter Duo. Could it open if it needs to follow Snow Drums?",
+      "Both Fir Singers and Winter Duo need to be next to Snow Drums."
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        3,
+        5
+      ],
+      "spot": 4,
+      "act": "Fir Singers",
+      "why": "Winter Duo must close because Snow Drums goes on immediately beforehand. That leaves spot 4 for Fir Singers on the other side of Snow Drums."
+    },
+    "lineup": [
+      "Frost Choir",
+      "North Band",
+      "Sleigh Trio",
+      "Fir Singers",
+      "Snow Drums",
+      "Winter Duo"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Beside the Carousel",
+    "setup": "Painted horses stand still for the evening. The stage next door is open for a benefit.",
+    "acts": [
+      "Pony Band",
+      "Wheel Trio",
+      "Silver Brass",
+      "Spur Dancers",
+      "Paint Duo",
+      "Ring Voices"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Schedule Pony Band before Ring Voices.",
+        "rule": [
+          "before",
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Give Spur Dancers an odd-numbered spot.",
+        "rule": [
+          "odd",
+          3,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Put Ring Voices exactly two spots after Silver Brass.",
+        "rule": [
+          "step",
+          2,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Ring Voices and Spur Dancers.",
+        "rule": [
+          "apart",
+          5,
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Put Wheel Trio exactly two spots after Paint Duo.",
+        "rule": [
+          "step",
+          4,
+          1,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      0,
+      5,
+      4,
+      3,
+      1
+    ],
+    "hints": [
+      "Ring Voices needs two neighbors at a distance of two spots.",
+      "One neighbor is Silver Brass. The other needs an odd spot, so Ring Voices does too."
+    ],
+    "deduction": {
+      "clues": [
+        3,
+        2,
+        4
+      ],
+      "spot": 3,
+      "act": "Ring Voices",
+      "why": "Silver Brass comes two spots earlier and Spur Dancers two later. Ring Voices needs room on both sides, in spot 3 or 4. The odd spot for the dancers makes spot 3 the only fit."
+    },
+    "lineup": [
+      "Silver Brass",
+      "Pony Band",
+      "Ring Voices",
+      "Paint Duo",
+      "Spur Dancers",
+      "Wheel Trio"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "The Bluebird Trail",
+    "setup": "A pair of binoculars sits on the program table. A concert will help fund new nest boxes.",
+    "acts": [
+      "Wren Brass",
+      "Bluebird Duo",
+      "Finch Trio",
+      "Robin Choir",
+      "Jay Dancers",
+      "Lark Band"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Put Bluebird Duo right after Finch Trio.",
+        "rule": [
+          "follow",
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Have Bluebird Duo open or close the show.",
+        "rule": [
+          "end",
+          1,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly two acts between Robin Choir and Bluebird Duo.",
+        "rule": [
+          "apart",
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Put Bluebird Duo exactly two spots after Jay Dancers.",
+        "rule": [
+          "step",
+          4,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Book Lark Band earlier than Wren Brass.",
+        "rule": [
+          "before",
+          5,
+          0,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      0,
+      3,
+      4,
+      2,
+      1
+    ],
+    "hints": [
+      "Try Bluebird Duo in each of the two end spots.",
+      "Can Jay Dancers go on two spots earlier in both versions?"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        4
+      ],
+      "spot": 6,
+      "act": "Bluebird Duo",
+      "why": "Bluebird Duo must use an end spot. The opener has no earlier acts, so the duo closes in spot 6 and Jay Dancers takes spot 4."
+    },
+    "lineup": [
+      "Lark Band",
+      "Wren Brass",
+      "Robin Choir",
+      "Jay Dancers",
+      "Finch Trio",
+      "Bluebird Duo"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Through the Pass",
+    "setup": "For the first time all spring, the mountain road is open. Plan the welcome concert.",
+    "acts": [
+      "Pass Strings",
+      "Trail Band",
+      "Spruce Duo",
+      "Falls Trio",
+      "Canyon Drums",
+      "Rock Choir"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "text": "Leave exactly two acts between Pass Strings and Canyon Drums.",
+        "rule": [
+          "apart",
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Put Trail Band exactly two spots after Pass Strings.",
+        "rule": [
+          "step",
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly two acts between Trail Band and Spruce Duo.",
+        "rule": [
+          "apart",
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Schedule Rock Choir before Falls Trio.",
+        "rule": [
+          "before",
+          5,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Schedule Canyon Drums before Trail Band.",
+        "rule": [
+          "before",
+          4,
+          1,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      5,
+      2,
+      0,
+      3,
+      1
+    ],
+    "hints": [
+      "Travel from Pass Strings to Trail Band. Now count three spots each way from Pass Strings.",
+      "Canyon Drums must beat Trail Band to the stage, and Trail Band is only two spots after Pass Strings."
+    ],
+    "deduction": {
+      "clues": [
+        5,
+        1,
+        2
+      ],
+      "spot": 1,
+      "act": "Canyon Drums",
+      "why": "Canyon Drums must come three spots before Pass Strings. Going three spots later would put it after Trail Band. The three acts span five jumps, from Canyon Drums in spot 1 to Trail Band in spot 6."
+    },
+    "lineup": [
+      "Canyon Drums",
+      "Rock Choir",
+      "Spruce Duo",
+      "Pass Strings",
+      "Falls Trio",
+      "Trail Band"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "A Note in the Balcony",
+    "setup": "The usher found a thank-you card from the volunteer cast. Check the order for their gala.",
+    "acts": [
+      "Balcony Duo",
+      "Marquee Band",
+      "Plaza Trio",
+      "Encore Brass",
+      "Box Singers",
+      "Curtain Taps"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Give Plaza Trio an even-numbered spot.",
+        "rule": [
+          "even",
+          2,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Send Encore Brass on right after Balcony Duo.",
+        "rule": [
+          "follow",
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Book Curtain Taps earlier than Box Singers.",
+        "rule": [
+          "before",
+          5,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Schedule Marquee Band immediately before Balcony Duo.",
+        "rule": [
+          "follow",
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Put Balcony Duo exactly two spots after Plaza Trio.",
+        "rule": [
+          "step",
+          2,
+          0,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      2,
+      1,
+      0,
+      3,
+      4
+    ],
+    "hints": [
+      "Find the two jumps that link Plaza Trio to Encore Brass.",
+      "The jumps add up to three spots. Which even starting number leaves enough room?"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        1,
+        5
+      ],
+      "spot": 5,
+      "act": "Encore Brass",
+      "why": "Balcony Duo comes two spots after Plaza Trio, with Encore Brass right behind. The only even start with room for three jumps is spot 2, so Encore Brass takes spot 5."
+    },
+    "lineup": [
+      "Curtain Taps",
+      "Plaza Trio",
+      "Marquee Band",
+      "Balcony Duo",
+      "Encore Brass",
+      "Box Singers"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "At the Sawhorse Stage",
+    "setup": "The carpenters made a little stage for the picnic. Work out the program under the oaks.",
+    "acts": [
+      "Oak Fiddles",
+      "Plane Duo",
+      "Hammer Band",
+      "Bench Trio",
+      "Cedar Brass",
+      "Wood Voices"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Leave at least one act between Wood Voices and Hammer Band.",
+        "rule": [
+          "split",
+          5,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Put Hammer Band exactly three spots after Bench Trio.",
+        "rule": [
+          "step",
+          3,
+          2,
+          2
+        ]
+      },
+      {
+        "text": "Give Cedar Brass an even-numbered spot.",
+        "rule": [
+          "even",
+          4,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Leave at least one act between Oak Fiddles and Cedar Brass.",
+        "rule": [
+          "split",
+          0,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Keep Plane Duo out of the first and last spots.",
+        "rule": [
+          "middle",
+          1,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Put Plane Duo later in the show than Hammer Band.",
+        "rule": [
+          "before",
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      5,
+      0,
+      2,
+      1,
+      4
+    ],
+    "hints": [
+      "If Bench Trio opened, how soon could Hammer Band go on?",
+      "Plane Duo needs a later spot than Hammer Band and can’t close."
+    ],
+    "deduction": {
+      "clues": [
+        5,
+        6,
+        2
+      ],
+      "spot": 5,
+      "act": "Plane Duo",
+      "why": "Hammer Band can’t appear earlier than fourth. Plane Duo has to appear still later, with the last spot ruled out. That leaves spot 5 for Plane Duo."
+    },
+    "lineup": [
+      "Bench Trio",
+      "Wood Voices",
+      "Oak Fiddles",
+      "Hammer Band",
+      "Plane Duo",
+      "Cedar Brass"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "The Boat Club Supper",
+    "setup": "Coffee cups rattle as the club doors swing open. Find the right order for the supper show.",
+    "acts": [
+      "Oar Drums",
+      "Skiff Trio",
+      "Sail Brass",
+      "Buoy Band",
+      "Anchor Duo",
+      "Harbor Taps"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Put Skiff Trio exactly two spots after Anchor Duo.",
+        "rule": [
+          "step",
+          4,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Keep Anchor Duo out of the first and last spots.",
+        "rule": [
+          "middle",
+          4,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly two acts between Anchor Duo and Harbor Taps.",
+        "rule": [
+          "apart",
+          4,
+          5,
+          2
+        ]
+      },
+      {
+        "text": "Schedule Buoy Band before Sail Brass.",
+        "rule": [
+          "before",
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Oar Drums and Skiff Trio.",
+        "rule": [
+          "apart",
+          1,
+          0,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      4,
+      2,
+      1,
+      5,
+      0
+    ],
+    "hints": [
+      "Skiff Trio has two acts at a distance of two spots. Identify them.",
+      "Anchor Duo goes earlier and can’t open. Try placing the three acts two spots apart."
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        5
+      ],
+      "spot": 6,
+      "act": "Oar Drums",
+      "why": "Anchor Duo comes two spots before Skiff Trio, so Oar Drums must come two spots after it. The three acts span four jumps and Anchor Duo can’t open. They fill spots 2, 4 and 6."
+    },
+    "lineup": [
+      "Buoy Band",
+      "Anchor Duo",
+      "Sail Brass",
+      "Skiff Trio",
+      "Harbor Taps",
+      "Oar Drums"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Baskets of Tomatoes",
+    "setup": "The garden club has saved one table for prizes. Set the order for the outdoor revue.",
+    "acts": [
+      "Vine Choir",
+      "Sage Singers",
+      "Bean Trio",
+      "Mint Duo",
+      "Root Band",
+      "Pepper Jazz"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Give Sage Singers an odd-numbered spot.",
+        "rule": [
+          "odd",
+          1,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Put Sage Singers and Pepper Jazz back to back, in either order.",
+        "rule": [
+          "pair",
+          1,
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Put Bean Trio exactly three spots after Mint Duo.",
+        "rule": [
+          "step",
+          3,
+          2,
+          2
+        ]
+      },
+      {
+        "text": "Put Vine Choir later in the show than Root Band.",
+        "rule": [
+          "before",
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Send Sage Singers on right after Mint Duo.",
+        "rule": [
+          "follow",
+          3,
+          1,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      3,
+      1,
+      5,
+      2,
+      0
+    ],
+    "hints": [
+      "Count from Mint Duo, once to Sage Singers and again to Bean Trio.",
+      "Mint Duo must leave room for three jumps. It also needs an odd spot immediately after it."
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        5,
+        3
+      ],
+      "spot": 3,
+      "act": "Sage Singers",
+      "why": "Sage Singers takes an odd spot right after Mint Duo. Mint Duo needs an even start with three more spots available, so it takes spot 2. Sage Singers goes third."
+    },
+    "lineup": [
+      "Root Band",
+      "Mint Duo",
+      "Sage Singers",
+      "Pepper Jazz",
+      "Bean Trio",
+      "Vine Choir"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "A Roll of Red Tickets",
+    "setup": "Only a few tickets remain at the theater window. The cast is waiting for the show order.",
+    "acts": [
+      "Ruby Duo",
+      "Red Dancers",
+      "Berry Choir",
+      "Rust Band",
+      "Coral Bells",
+      "Poppy Trio"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Keep Coral Bells out of the first and last spots.",
+        "rule": [
+          "middle",
+          4,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Put Ruby Duo exactly two spots after Berry Choir.",
+        "rule": [
+          "step",
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Rust Band and Ruby Duo.",
+        "rule": [
+          "apart",
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Book Poppy Trio earlier than Red Dancers.",
+        "rule": [
+          "before",
+          5,
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Coral Bells and Red Dancers.",
+        "rule": [
+          "apart",
+          4,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Give Ruby Duo an odd-numbered spot.",
+        "rule": [
+          "odd",
+          0,
+          -1,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      5,
+      0,
+      4,
+      3,
+      1
+    ],
+    "hints": [
+      "Find the act that needs a gap of one act on both sides.",
+      "Ruby Duo needs an odd middle spot with room to count two places in both directions."
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        3,
+        6
+      ],
+      "spot": 1,
+      "act": "Berry Choir",
+      "why": "Berry Choir is two spots before Ruby Duo, so Rust Band has to be two spots after it. Only spot 3 gives Ruby Duo an odd spot with room on both sides. Berry Choir opens."
+    },
+    "lineup": [
+      "Berry Choir",
+      "Poppy Trio",
+      "Ruby Duo",
+      "Coral Bells",
+      "Rust Band",
+      "Red Dancers"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "The Courtyard Echo",
+    "setup": "One clap rings out in the museum courtyard. Prepare the order for a night of local talent.",
+    "acts": [
+      "Court Band",
+      "Clay Trio",
+      "Canvas Duo",
+      "Tile Brass",
+      "Frame Voices",
+      "Gallery Taps"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Give Gallery Taps an even-numbered spot.",
+        "rule": [
+          "even",
+          5,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Gallery Taps and Canvas Duo.",
+        "rule": [
+          "apart",
+          5,
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Frame Voices and Gallery Taps.",
+        "rule": [
+          "apart",
+          4,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Leave at least one act between Clay Trio and Canvas Duo.",
+        "rule": [
+          "split",
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Put Tile Brass exactly two spots after Court Band.",
+        "rule": [
+          "step",
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Put Court Band and Gallery Taps back to back, in either order.",
+        "rule": [
+          "pair",
+          0,
+          5,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      4,
+      0,
+      5,
+      3,
+      2
+    ],
+    "hints": [
+      "Which name connects the two clues about a single act in the gap?",
+      "Place the three acts on every other number. Gallery Taps needs the even set."
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3
+      ],
+      "spot": 4,
+      "act": "Gallery Taps",
+      "why": "Both Canvas Duo and Frame Voices need to be two spots from Gallery Taps. With the dancers on an even number, the three acts have to use 2, 4 and 6. Gallery Taps takes spot 4."
+    },
+    "lineup": [
+      "Clay Trio",
+      "Frame Voices",
+      "Court Band",
+      "Gallery Taps",
+      "Tile Brass",
+      "Canvas Duo"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "A Picnic on the Bluff",
+    "setup": "Kites are bobbing high above the bluff. Six groups have signed up for the picnic show.",
+    "acts": [
+      "Kite Strings",
+      "Bluff Drums",
+      "Wind Choir",
+      "Skyline Band",
+      "Breeze Duo",
+      "Cloud Trio"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Leave exactly one act between Breeze Duo and Wind Choir.",
+        "rule": [
+          "apart",
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Bluff Drums and Breeze Duo.",
+        "rule": [
+          "apart",
+          1,
+          4,
+          1
+        ]
+      },
+      {
+        "text": "Schedule Kite Strings before Cloud Trio.",
+        "rule": [
+          "before",
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Put Breeze Duo exactly three spots after Skyline Band.",
+        "rule": [
+          "step",
+          3,
+          4,
+          2
+        ]
+      },
+      {
+        "text": "Don’t put Skyline Band and Wind Choir back to back.",
+        "rule": [
+          "split",
+          3,
+          2,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      1,
+      0,
+      4,
+      5,
+      2
+    ],
+    "hints": [
+      "Count back three spots from Breeze Duo for Skyline Band.",
+      "If Wind Choir went two spots before Breeze Duo, who would be right next to the choir?"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        4,
+        5
+      ],
+      "spot": 6,
+      "act": "Wind Choir",
+      "why": "Wind Choir can’t go two spots before Breeze Duo. That would put it next to Skyline Band. It must go two spots later. The whole run spans five jumps, ending with Wind Choir in spot 6."
+    },
+    "lineup": [
+      "Skyline Band",
+      "Bluff Drums",
+      "Kite Strings",
+      "Breeze Duo",
+      "Cloud Trio",
+      "Wind Choir"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "The Brick Arch",
+    "setup": "The restored arch has a fresh coat of paint. Set the lineup for the neighborhood party.",
+    "acts": [
+      "Brick Taps",
+      "Lane Singers",
+      "Corner Brass",
+      "Gate Trio",
+      "Arch Duo",
+      "Block Band"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Book Corner Brass earlier than Arch Duo.",
+        "rule": [
+          "before",
+          2,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Give Block Band an even-numbered spot.",
+        "rule": [
+          "even",
+          5,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Put Block Band right after Lane Singers.",
+        "rule": [
+          "follow",
+          1,
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Put Block Band exactly three spots after Arch Duo.",
+        "rule": [
+          "step",
+          4,
+          5,
+          2
+        ]
+      },
+      {
+        "text": "Put Brick Taps exactly three spots after Gate Trio.",
+        "rule": [
+          "step",
+          3,
+          0,
+          2
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      2,
+      4,
+      0,
+      1,
+      5
+    ],
+    "hints": [
+      "Start with the even spots that could come three places after Arch Duo.",
+      "Check whether Corner Brass fits before Arch Duo in each version."
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        4,
+        1
+      ],
+      "spot": 6,
+      "act": "Block Band",
+      "why": "Block Band could take spot 4 or 6. Spot 4 would force Arch Duo to open and leave no room for Corner Brass beforehand. Block Band takes spot 6."
+    },
+    "lineup": [
+      "Gate Trio",
+      "Corner Brass",
+      "Arch Duo",
+      "Brick Taps",
+      "Lane Singers",
+      "Block Band"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "A Long Table of Hats",
+    "setup": "At the hat shop reunion, the hats get their own table. Plan the program for the guests.",
+    "acts": [
+      "Felt Trio",
+      "Hat Dancers",
+      "Brim Band",
+      "Cap Voices",
+      "Straw Duo",
+      "Bowler Jazz"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Put Hat Dancers exactly two spots after Felt Trio.",
+        "rule": [
+          "step",
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Give Brim Band an odd-numbered spot.",
+        "rule": [
+          "odd",
+          2,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Put Felt Trio exactly two spots after Cap Voices.",
+        "rule": [
+          "step",
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Bowler Jazz and Brim Band.",
+        "rule": [
+          "apart",
+          5,
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Straw Duo and Bowler Jazz.",
+        "rule": [
+          "apart",
+          4,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Put Felt Trio and Brim Band back to back, in either order.",
+        "rule": [
+          "pair",
+          0,
+          2,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      3,
+      5,
+      0,
+      2,
+      1
+    ],
+    "hints": [
+      "Try counting two places away from Bowler Jazz on both sides.",
+      "One of its neighbors is in an odd spot. Will the other two numbers be odd or even?"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        4,
+        5
+      ],
+      "spot": 3,
+      "act": "Bowler Jazz",
+      "why": "Brim Band takes an odd spot. Counting by twos keeps all three numbers odd, so the acts use 1, 3 and 5. Bowler Jazz must be in spot 3 between the other two."
+    },
+    "lineup": [
+      "Straw Duo",
+      "Cap Voices",
+      "Bowler Jazz",
+      "Felt Trio",
+      "Brim Band",
+      "Hat Dancers"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "The New Band Shell",
+    "setup": "The town band shell has its first audience. Send the right order to the announcer.",
+    "acts": [
+      "Round Brass",
+      "Shell Choir",
+      "Stone Trio",
+      "Oval Band",
+      "Green Taps",
+      "Park Duo"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Put Oval Band later in the show than Round Brass.",
+        "rule": [
+          "before",
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Put Green Taps and Round Brass back to back, in either order.",
+        "rule": [
+          "pair",
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Put Park Duo exactly three spots after Oval Band.",
+        "rule": [
+          "step",
+          3,
+          5,
+          2
+        ]
+      },
+      {
+        "text": "Leave exactly two acts between Stone Trio and Green Taps.",
+        "rule": [
+          "apart",
+          4,
+          2,
+          2
+        ]
+      },
+      {
+        "text": "Give Shell Choir an odd-numbered spot.",
+        "rule": [
+          "odd",
+          1,
+          -1,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      0,
+      3,
+      2,
+      1,
+      5
+    ],
+    "hints": [
+      "Count back three spots from each possible finish for Park Duo.",
+      "Round Brass needs a neighbor and has to come before Oval Band. How many spots must be free before Oval Band?"
+    ],
+    "deduction": {
+      "clues": [
+        3,
+        1,
+        2
+      ],
+      "spot": 6,
+      "act": "Park Duo",
+      "why": "If Oval Band went second, Round Brass would open with no room beside it for Green Taps. Oval Band needs two earlier spots and three later ones. It takes spot 3 and Park Duo takes spot 6."
+    },
+    "lineup": [
+      "Green Taps",
+      "Round Brass",
+      "Oval Band",
+      "Stone Trio",
+      "Shell Choir",
+      "Park Duo"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "The Parade Picnic",
+    "setup": "The floats are parked along the ball field. Put the picnic acts in order by the dugout.",
+    "acts": [
+      "Petal Drums",
+      "Rose Choir",
+      "Float Trio",
+      "Stem Brass",
+      "Daisy Duo",
+      "Bloom Band"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Schedule Petal Drums before Rose Choir.",
+        "rule": [
+          "before",
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Put Bloom Band later in the show than Daisy Duo.",
+        "rule": [
+          "before",
+          4,
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Put Rose Choir exactly three spots after Bloom Band.",
+        "rule": [
+          "step",
+          5,
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Give Daisy Duo an odd-numbered spot.",
+        "rule": [
+          "odd",
+          4,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Rose Choir and Float Trio.",
+        "rule": [
+          "apart",
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Bloom Band and Stem Brass.",
+        "rule": [
+          "apart",
+          5,
+          3,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      0,
+      5,
+      2,
+      3,
+      1
+    ],
+    "hints": [
+      "What is the latest spot Bloom Band could use and still leave room for Rose Choir?",
+      "Daisy Duo needs an odd spot earlier than that limit."
+    ],
+    "deduction": {
+      "clues": [
+        4,
+        2,
+        3
+      ],
+      "spot": 1,
+      "act": "Daisy Duo",
+      "why": "Rose Choir needs a spot three places after Bloom Band, so the band can go no later than third. The only earlier odd spot for Daisy Duo is spot 1."
+    },
+    "lineup": [
+      "Daisy Duo",
+      "Petal Drums",
+      "Bloom Band",
+      "Float Trio",
+      "Stem Brass",
+      "Rose Choir"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "A Light in the Wings",
+    "setup": "A single work light glows backstage. Check the final lineup before the house lights dim.",
+    "acts": [
+      "Wing Jazz",
+      "Amber Trio",
+      "Spot Choir",
+      "Cue Dancers",
+      "Velvet Duo",
+      "Stage Band"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "text": "Leave exactly one act between Velvet Duo and Amber Trio.",
+        "rule": [
+          "apart",
+          4,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Put Amber Trio and Spot Choir back to back, in either order.",
+        "rule": [
+          "pair",
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Put Stage Band exactly two spots after Amber Trio.",
+        "rule": [
+          "step",
+          1,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Keep Velvet Duo out of the first and last spots.",
+        "rule": [
+          "middle",
+          4,
+          -1,
+          0
+        ]
+      },
+      {
+        "text": "Leave exactly one act between Cue Dancers and Wing Jazz.",
+        "rule": [
+          "apart",
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Put Wing Jazz later in the show than Cue Dancers.",
+        "rule": [
+          "before",
+          3,
+          0,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      4,
+      0,
+      1,
+      2,
+      5
+    ],
+    "hints": [
+      "Amber Trio needs an act two places away in each direction.",
+      "Stage Band goes on the later side. Work out how early Velvet Duo could appear without opening."
+    ],
+    "deduction": {
+      "clues": [
+        4,
+        1,
+        3
+      ],
+      "spot": 2,
+      "act": "Velvet Duo",
+      "why": "Stage Band takes the spot two places after Amber Trio. Velvet Duo has to go two places before it. A span of four jumps can start only at 1 or 2, and Velvet Duo can’t open. It takes spot 2."
+    },
+    "lineup": [
+      "Cue Dancers",
+      "Velvet Duo",
+      "Wing Jazz",
+      "Amber Trio",
+      "Spot Choir",
+      "Stage Band"
+    ]
+  }
+]
