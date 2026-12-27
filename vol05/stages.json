@@ -1,0 +1,4138 @@
+[
+  {
+    "id": 1,
+    "level": "Gentle",
+    "title": "A Bell at Dawn",
+    "setup": "The station bell rings twice. Four early risers tuck their tickets into the seat pockets.",
+    "people": [
+      "Hazel",
+      "Walt",
+      "Rosa",
+      "Ben"
+    ],
+    "clues": [
+      {
+        "text": "Rosa’s seat points toward the front.",
+        "rule": [
+          "anchor",
+          [
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Ben looks toward the rear of the car.",
+        "rule": [
+          "anchor",
+          [
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Rosa and Hazel face opposite directions.",
+        "rule": [
+          "match",
+          [
+            2,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Walt faces the opposite way from Hazel.",
+        "rule": [
+          "match",
+          [
+            1,
+            0
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3,
+        4
+      ],
+      "target": "Walt",
+      "why": "Rosa faces front, so Hazel faces rear. Walt turns the opposite way from Hazel and faces front."
+    },
+    "hints": [
+      "Find Rosa by the window. Which way is her arrow pointing?",
+      "Hazel turns away from Rosa’s direction. Now turn Walt the other way from Hazel."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Gentle",
+    "title": "Mist on the River",
+    "setup": "Two fishing boats emerge from the mist as the train eases onto the river bridge.",
+    "people": [
+      "Irene",
+      "Len",
+      "Mae",
+      "David"
+    ],
+    "clues": [
+      {
+        "text": "David faces the front.",
+        "rule": [
+          "anchor",
+          [
+            3
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Len’s seat points toward the rear.",
+        "rule": [
+          "anchor",
+          [
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Irene and Mae face the same way.",
+        "rule": [
+          "match",
+          [
+            0,
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "David and Mae face opposite directions.",
+        "rule": [
+          "match",
+          [
+            3,
+            2
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3,
+        4
+      ],
+      "target": "Irene",
+      "why": "David faces front. Mae faces rear, and Irene matches Mae. That puts both window seats toward the rear."
+    },
+    "hints": [
+      "Start in the lower aisle seat, where David is sitting.",
+      "Turn Mae’s seat away from David’s direction. Can you copy Mae’s arrow to Irene’s seat?"
+    ]
+  },
+  {
+    "id": 3,
+    "level": "Gentle",
+    "title": "The Orchard Bend",
+    "setup": "Apple trees lean toward the tracks. A basket of windfalls rides in the baggage car.",
+    "people": [
+      "Lily",
+      "Hugh",
+      "Nora",
+      "Paul"
+    ],
+    "clues": [
+      {
+        "text": "Paul and Lily face opposite directions.",
+        "rule": [
+          "match",
+          [
+            3,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Nora and Paul face the same way.",
+        "rule": [
+          "match",
+          [
+            2,
+            3
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Lily’s seat points toward the rear.",
+        "rule": [
+          "anchor",
+          [
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Hugh faces the opposite way from Lily.",
+        "rule": [
+          "match",
+          [
+            1,
+            0
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3
+      ],
+      "target": "Nora",
+      "why": "Paul turns the opposite way from Lily, toward the front. Nora follows Paul and faces front too."
+    },
+    "hints": [
+      "Lily’s direction settles Paul’s seat across the diagram.",
+      "Look at the two seats in the bottom row. Their arrows must match."
+    ]
+  },
+  {
+    "id": 4,
+    "level": "Gentle",
+    "title": "A Red Caboose",
+    "setup": "A little red caboose sits in the weeds beside a retired engine. Someone has planted geraniums in it.",
+    "people": [
+      "Clara",
+      "Alan",
+      "Eva",
+      "Sam"
+    ],
+    "clues": [
+      {
+        "text": "Clara and Eva sit back to back.",
+        "rule": [
+          "turn",
+          [
+            0,
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Sam and Clara face opposite directions.",
+        "rule": [
+          "match",
+          [
+            3,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Alan faces the opposite way from Clara.",
+        "rule": [
+          "match",
+          [
+            1,
+            0
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Rear",
+      "Rear",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2
+      ],
+      "target": "Sam",
+      "why": "Clara faces front and Eva faces rear. Sam faces the opposite way from Clara, so Sam faces rear."
+    },
+    "hints": [
+      "Clara sits closer to the engine than Eva does.",
+      "For two backs to touch, the arrows in that column have to point apart."
+    ]
+  },
+  {
+    "id": 5,
+    "level": "Gentle",
+    "title": "Coffee for Four",
+    "setup": "The smell of fresh coffee reaches the car. The server has a steady hand, even on this curve.",
+    "people": [
+      "Belle",
+      "Leon",
+      "Roy",
+      "Joan"
+    ],
+    "clues": [
+      {
+        "text": "Leon and Belle face opposite directions.",
+        "rule": [
+          "match",
+          [
+            1,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Leon looks toward the front of the car.",
+        "rule": [
+          "anchor",
+          [
+            1
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Roy faces the same way as Belle.",
+        "rule": [
+          "match",
+          [
+            2,
+            0
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Joan and Belle face the same way.",
+        "rule": [
+          "match",
+          [
+            3,
+            0
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Rear",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3
+      ],
+      "target": "Roy",
+      "why": "Leon faces front, so Belle faces rear. Roy follows Belle and faces rear as well."
+    },
+    "hints": [
+      "Leon’s direction is given. Move across the row to Belle.",
+      "Belle and Roy share more than a view through the windows. Look at their directions."
+    ]
+  },
+  {
+    "id": 6,
+    "level": "Gentle",
+    "title": "The Paper Mill",
+    "setup": "A mill whistle sounds across the water. In the quiet that follows, a newspaper crackles.",
+    "people": [
+      "Sadie",
+      "Otis",
+      "Etta",
+      "Max"
+    ],
+    "clues": [
+      {
+        "text": "Otis and Etta face opposite directions.",
+        "rule": [
+          "match",
+          [
+            1,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Max and Sadie face the same way.",
+        "rule": [
+          "match",
+          [
+            3,
+            0
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Sadie and Etta sit back to back.",
+        "rule": [
+          "turn",
+          [
+            0,
+            2
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3
+      ],
+      "target": "Otis",
+      "why": "Sadie faces front and Etta faces rear. Otis takes the opposite direction from Etta, toward the front."
+    },
+    "hints": [
+      "Compare Sadie and Etta before you turn either aisle seat.",
+      "Sadie and Etta sit back to back. Which one must look toward the rear?"
+    ]
+  },
+  {
+    "id": 7,
+    "level": "Gentle",
+    "title": "Over the Flats",
+    "setup": "A single heron works its way along the mudflats. Four pairs of eyes follow it.",
+    "people": [
+      "Rita",
+      "Mel",
+      "Joel",
+      "Ivy"
+    ],
+    "clues": [
+      {
+        "text": "Joel faces the opposite way from Rita.",
+        "rule": [
+          "match",
+          [
+            2,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Mel and Ivy face the same way.",
+        "rule": [
+          "match",
+          [
+            1,
+            3
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Mel and Rita face the same way.",
+        "rule": [
+          "match",
+          [
+            1,
+            0
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Ivy has the aisle on the left.",
+        "rule": [
+          "side",
+          [
+            3
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "orientations": [
+      "Rear",
+      "Rear",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "target": "Joel",
+      "why": "Ivy must face rear to put the aisle on the left. Mel and Rita face rear too. That leaves Joel facing front."
+    },
+    "hints": [
+      "Imagine sitting in Ivy’s seat. The aisle runs along the right edge of the map.",
+      "Turn until your left hand is by the aisle. Ivy, Mel and Rita all look the same way."
+    ]
+  },
+  {
+    "id": 8,
+    "level": "Gentle",
+    "title": "A Gate of Pines",
+    "setup": "The pines close in on both sides of the track. For a few minutes, it feels like dusk.",
+    "people": [
+      "Ruby",
+      "Hank",
+      "Zoe",
+      "Alec"
+    ],
+    "clues": [
+      {
+        "text": "Ruby faces the same way as Zoe.",
+        "rule": [
+          "match",
+          [
+            0,
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Zoe has the window on the left.",
+        "rule": [
+          "side",
+          [
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Alec faces the opposite way from Hank.",
+        "rule": [
+          "match",
+          [
+            3,
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Ruby and Hank face opposite directions.",
+        "rule": [
+          "match",
+          [
+            0,
+            1
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "orientations": [
+      "Front",
+      "Rear",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "target": "Alec",
+      "why": "The window is on Zoe’s left when she faces front. Ruby faces front, Hank faces rear and Alec faces front."
+    },
+    "hints": [
+      "Stand in Zoe’s place and picture the glass beside your left hand.",
+      "Use Zoe’s arrow for Ruby. Turn Hank’s arrow the other way before you try Alec."
+    ]
+  },
+  {
+    "id": 9,
+    "level": "Gentle",
+    "title": "One Sign, Two Counties",
+    "setup": "One foot of a striped sign stands in each county. A child on the platform points it out.",
+    "people": [
+      "Louise",
+      "Dan",
+      "Mabel",
+      "Earl"
+    ],
+    "clues": [
+      {
+        "text": "Mabel faces the opposite way from Louise.",
+        "rule": [
+          "match",
+          [
+            2,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Dan and Earl sit back to back.",
+        "rule": [
+          "turn",
+          [
+            1,
+            3
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Earl and Louise face opposite directions.",
+        "rule": [
+          "match",
+          [
+            3,
+            0
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Rear",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3
+      ],
+      "target": "Mabel",
+      "why": "Dan and Earl sit back to back, so Earl faces rear. Louise faces front, leaving Mabel facing rear."
+    },
+    "hints": [
+      "Begin with Dan and Earl in the aisle column.",
+      "Earl and Louise face opposite ways. Compare Louise with Mabel next."
+    ]
+  },
+  {
+    "id": 10,
+    "level": "Gentle",
+    "title": "Four Blue Bicycles",
+    "setup": "Four bicycles wait by the depot, each with a wicker basket and a brass bell.",
+    "people": [
+      "Ellen",
+      "Dale",
+      "Gwen",
+      "Mark"
+    ],
+    "clues": [
+      {
+        "text": "Ellen and Mark face opposite directions.",
+        "rule": [
+          "match",
+          [
+            0,
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Gwen rides facing the front.",
+        "rule": [
+          "anchor",
+          [
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Dale faces the opposite way from Gwen.",
+        "rule": [
+          "match",
+          [
+            1,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Ellen faces the opposite way from Dale.",
+        "rule": [
+          "match",
+          [
+            0,
+            1
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Rear",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "target": "Mark",
+      "why": "Gwen faces front. Dale turns toward the rear, Ellen toward the front and Mark toward the rear."
+    },
+    "hints": [
+      "Start with Gwen, then move one seat up and one seat right to Dale.",
+      "Follow the directions from Dale to Ellen and on to Mark. Each step calls for a turn."
+    ]
+  },
+  {
+    "id": 11,
+    "level": "Gentle",
+    "title": "Laundry Day",
+    "setup": "Sheets billow from a farmhouse line. A pair of pink socks has escaped onto the lawn.",
+    "people": [
+      "Anna",
+      "Jack",
+      "Vera",
+      "Sid"
+    ],
+    "clues": [
+      {
+        "text": "Vera and Anna face opposite directions.",
+        "rule": [
+          "match",
+          [
+            2,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Sid faces the opposite way from Jack.",
+        "rule": [
+          "match",
+          [
+            3,
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Anna and Sid face the same way.",
+        "rule": [
+          "match",
+          [
+            0,
+            3
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Jack has the aisle on the left.",
+        "rule": [
+          "side",
+          [
+            1
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "orientations": [
+      "Front",
+      "Rear",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "target": "Vera",
+      "why": "Jack faces rear to keep the aisle on the left. Sid and Anna both face front, so Vera faces rear."
+    },
+    "hints": [
+      "Try putting Jack’s left hand beside the aisle. Which end of the train would he see?",
+      "From Jack go to Sid. Anna agrees with Sid, and Vera turns the other way."
+    ]
+  },
+  {
+    "id": 12,
+    "level": "Gentle",
+    "title": "Past the Ball Field",
+    "setup": "A batter steps up to the plate just as the train draws even with the dugout.",
+    "people": [
+      "Della",
+      "Gene",
+      "Amy",
+      "Arlo"
+    ],
+    "clues": [
+      {
+        "text": "Gene and Della look in the same direction.",
+        "rule": [
+          "match",
+          [
+            1,
+            0
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Amy and Gene face opposite directions.",
+        "rule": [
+          "match",
+          [
+            2,
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Gene and Arlo face each other.",
+        "rule": [
+          "turn",
+          [
+            1,
+            3
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Rear",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3
+      ],
+      "target": "Della",
+      "why": "Gene looks toward the rear to face Arlo. Della’s arrow matches Gene’s, so Della faces rear."
+    },
+    "hints": [
+      "The aisle pair want to see one another. Point their arrows together.",
+      "Gene sits above Arlo. Which way must Gene look to see Arlo?"
+    ]
+  },
+  {
+    "id": 13,
+    "level": "Gentle",
+    "title": "A String of Kites",
+    "setup": "At the edge of town, a kite festival fills the sky with long, bright tails.",
+    "people": [
+      "Alice",
+      "Ken",
+      "Joy",
+      "Frank"
+    ],
+    "clues": [
+      {
+        "text": "Alice faces the opposite way from Ken.",
+        "rule": [
+          "match",
+          [
+            0,
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Joy faces the opposite way from Ken.",
+        "rule": [
+          "match",
+          [
+            2,
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Joy and Frank face opposite directions.",
+        "rule": [
+          "match",
+          [
+            2,
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Frank faces the front.",
+        "rule": [
+          "anchor",
+          [
+            3
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "target": "Alice",
+      "why": "Frank faces front, Joy faces rear and Ken faces front. Alice has to face rear, just like Joy."
+    },
+    "hints": [
+      "First set Frank’s seat, then follow the clue about Joy.",
+      "Turn Ken the other way from Joy. Does Alice match Ken or Joy?"
+    ]
+  },
+  {
+    "id": 14,
+    "level": "Gentle",
+    "title": "Through the Narrows",
+    "setup": "Two sheer rock walls frame a thin ribbon of blue. The train takes the bend at a walking pace.",
+    "people": [
+      "Alma",
+      "Rob",
+      "Jean",
+      "Will"
+    ],
+    "clues": [
+      {
+        "text": "Will has the aisle on the left.",
+        "rule": [
+          "side",
+          [
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Will and Rob face opposite directions.",
+        "rule": [
+          "match",
+          [
+            3,
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Jean and Alma face the same way.",
+        "rule": [
+          "match",
+          [
+            2,
+            0
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Alma and Will face opposite directions.",
+        "rule": [
+          "match",
+          [
+            0,
+            3
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3,
+        4
+      ],
+      "target": "Jean",
+      "why": "Will faces rear to keep the aisle on the left. Alma faces front, and Jean faces front with her."
+    },
+    "hints": [
+      "When Will turns, the aisle stays in the same place. Which hand is beside it?",
+      "Alma looks the other way from Will. Jean follows Alma."
+    ]
+  },
+  {
+    "id": 15,
+    "level": "Steady",
+    "title": "A Basket of Rolls",
+    "setup": "A baker boards at Birch Landing. A warm paper bag makes its way down the car.",
+    "people": [
+      "Marie",
+      "Carl",
+      "Leonie",
+      "Abe",
+      "Ella",
+      "Don"
+    ],
+    "clues": [
+      {
+        "text": "Carl and Ella face opposite directions.",
+        "rule": [
+          "match",
+          [
+            1,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Abe and Don face each other.",
+        "rule": [
+          "turn",
+          [
+            3,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Abe and Marie face the same way.",
+        "rule": [
+          "match",
+          [
+            3,
+            0
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Leonie and Ella face opposite directions.",
+        "rule": [
+          "match",
+          [
+            2,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Don and Carl face opposite directions.",
+        "rule": [
+          "match",
+          [
+            5,
+            1
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "target": "Leonie",
+      "why": "Don faces front to see Abe. Carl faces rear and Ella faces front, so Leonie must face rear."
+    },
+    "hints": [
+      "Abe and Don sit in the same column. Point one arrow down and the other up so they meet.",
+      "From Don, work back through Carl and Ella. Leonie faces away from Ella’s direction."
+    ]
+  },
+  {
+    "id": 16,
+    "level": "Steady",
+    "title": "The Water Tower",
+    "setup": "A faded peach is painted on the water tower. Below it, a fruit stand is opening for the day.",
+    "people": [
+      "Violet",
+      "Gus",
+      "Emma",
+      "Ned",
+      "Ruth",
+      "Bob"
+    ],
+    "clues": [
+      {
+        "text": "Ned faces the opposite way from Violet.",
+        "rule": [
+          "match",
+          [
+            3,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Ruth faces the opposite way from Emma.",
+        "rule": [
+          "match",
+          [
+            4,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Emma faces the opposite way from Ned.",
+        "rule": [
+          "match",
+          [
+            2,
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Bob’s seat points toward the front.",
+        "rule": [
+          "anchor",
+          [
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Bob faces the opposite way from Ruth.",
+        "rule": [
+          "match",
+          [
+            5,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Exactly two riders by the aisle face the front.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5
+          ],
+          2
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "target": "Violet",
+      "why": "Bob faces front, Ruth faces rear and Emma faces front. Ned faces rear, so Violet faces front."
+    },
+    "hints": [
+      "Follow the clues from Bob to Ruth and then to Emma.",
+      "Compare Emma with Ned. Violet and Emma both look the opposite way from Ned."
+    ]
+  },
+  {
+    "id": 17,
+    "level": "Steady",
+    "title": "The Old Switch",
+    "setup": "A brass lever still stands beside a track that ends in a patch of wild mint.",
+    "people": [
+      "Cleo",
+      "Bill",
+      "Helen",
+      "Clay",
+      "Dora",
+      "Jim"
+    ],
+    "clues": [
+      {
+        "text": "Dora faces the same way as Bill.",
+        "rule": [
+          "match",
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Bill faces the opposite way from Jim.",
+        "rule": [
+          "match",
+          [
+            1,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Exactly two riders by the window face the rear.",
+        "rule": [
+          "column",
+          [
+            0,
+            2,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Clay and Bill face opposite directions.",
+        "rule": [
+          "match",
+          [
+            3,
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Helen and Dora face each other.",
+        "rule": [
+          "turn",
+          [
+            2,
+            4
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Rear",
+      "Rear",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        5
+      ],
+      "target": "Jim",
+      "why": "Dora is below Helen, so Dora faces front. Bill also faces front. Jim looks the opposite way and faces rear."
+    },
+    "hints": [
+      "To see each other, Helen and Dora need two arrows pointing inward.",
+      "Once you have Dora, give Bill the same arrow. Jim needs the other one."
+    ]
+  },
+  {
+    "id": 18,
+    "level": "Steady",
+    "title": "Three Stone Arches",
+    "setup": "The river appears in three quick glimpses through the arches of a stone bridge.",
+    "people": [
+      "Faye",
+      "Tom",
+      "Tina",
+      "Hal",
+      "Grace",
+      "Cliff"
+    ],
+    "clues": [
+      {
+        "text": "Of Faye, Hal, and Grace, only one faces the front.",
+        "rule": [
+          "trio",
+          [
+            0,
+            3,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Cliff and Grace face the same way.",
+        "rule": [
+          "match",
+          [
+            5,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Tina faces the opposite way from Faye.",
+        "rule": [
+          "match",
+          [
+            2,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Tom has the aisle on the right.",
+        "rule": [
+          "side",
+          [
+            1
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Only two riders by the window face the rear.",
+        "rule": [
+          "column",
+          [
+            0,
+            2,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Faye and Tom face opposite directions.",
+        "rule": [
+          "match",
+          [
+            0,
+            1
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "Hal",
+      "why": "Tom faces front. Faye faces rear and Tina faces front. Grace must be the second window rider facing rear. Only Hal can face front in the trio."
+    },
+    "hints": [
+      "Tom’s right hand is on the aisle side. Use Tom to work out Faye, then Tina.",
+      "Count the rear-facing window riders to settle Grace. Which way must Hal turn in the group of three?"
+    ]
+  },
+  {
+    "id": 19,
+    "level": "Steady",
+    "title": "A Pause for Cows",
+    "setup": "A herd crosses a farm road beyond the fence. One small calf falls in at the very end.",
+    "people": [
+      "Lucy",
+      "Ivan",
+      "Gail",
+      "Otto",
+      "Beth",
+      "Fred"
+    ],
+    "clues": [
+      {
+        "text": "Ivan and Otto face each other.",
+        "rule": [
+          "turn",
+          [
+            1,
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Beth and Fred look in the same direction.",
+        "rule": [
+          "match",
+          [
+            4,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Gail and Fred face the same way.",
+        "rule": [
+          "match",
+          [
+            2,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Otto faces the opposite way from Fred.",
+        "rule": [
+          "match",
+          [
+            3,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Of Lucy, Otto, and Fred, only one faces the rear.",
+        "rule": [
+          "trio",
+          [
+            0,
+            3,
+            5
+          ],
+          2
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Rear",
+      "Rear",
+      "Front",
+      "Rear",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        4
+      ],
+      "target": "Beth",
+      "why": "Otto faces front to see Ivan. Fred turns toward the rear, and Beth turns with Fred toward the rear."
+    },
+    "hints": [
+      "Turn Ivan and Otto toward each other first.",
+      "Which way does Fred look if he turns the other way from Otto? Give Beth the same direction as Fred."
+    ]
+  },
+  {
+    "id": 20,
+    "level": "Steady",
+    "title": "The Repair Shed",
+    "setup": "A mechanic waves a rag from the open shed door. A newly painted carriage gleams inside.",
+    "people": [
+      "Greta",
+      "Lou",
+      "Lena",
+      "Vic",
+      "Lynn",
+      "Aaron"
+    ],
+    "clues": [
+      {
+        "text": "Exactly three of the six riders face the front.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          3
+        ]
+      },
+      {
+        "text": "Greta faces the opposite way from Aaron.",
+        "rule": [
+          "match",
+          [
+            0,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Lou and Aaron face opposite directions.",
+        "rule": [
+          "match",
+          [
+            1,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Lena rides facing the rear.",
+        "rule": [
+          "anchor",
+          [
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Greta faces the opposite way from Vic.",
+        "rule": [
+          "match",
+          [
+            0,
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Vic faces the opposite way from Lena.",
+        "rule": [
+          "match",
+          [
+            3,
+            2
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "Lou",
+      "why": "Lena faces rear and Vic faces front. Greta faces rear, so Aaron faces front. Lou must face rear."
+    },
+    "hints": [
+      "Begin with Lena, then follow the link to Vic.",
+      "Work from Vic to Greta to Aaron. Compare Lou with Aaron last."
+    ]
+  },
+  {
+    "id": 21,
+    "level": "Steady",
+    "title": "Sunlight in Strips",
+    "setup": "Slats in the roof of a covered platform cast stripes of light across the open newspapers.",
+    "people": [
+      "Annette",
+      "Dean",
+      "Opal",
+      "Ray",
+      "Rose",
+      "Kelly"
+    ],
+    "clues": [
+      {
+        "text": "Opal has the window on the left.",
+        "rule": [
+          "side",
+          [
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Annette and Dean face opposite directions.",
+        "rule": [
+          "match",
+          [
+            0,
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Exactly two riders by the window face the front.",
+        "rule": [
+          "column",
+          [
+            0,
+            2,
+            4
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Ray faces the opposite way from Opal.",
+        "rule": [
+          "match",
+          [
+            3,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Ray faces the same way as Annette.",
+        "rule": [
+          "match",
+          [
+            3,
+            0
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Exactly three of the six riders face the rear.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          3
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Front",
+      "Rear",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "target": "Dean",
+      "why": "Opal faces front with the window on the left. Ray and Annette face rear, leaving Dean facing front."
+    },
+    "hints": [
+      "Check which side of Opal is next to the window. Look at Ray next.",
+      "Annette follows Ray. Dean looks the opposite way from Annette."
+    ]
+  },
+  {
+    "id": 22,
+    "level": "Steady",
+    "title": "A Farewell in Chalk",
+    "setup": "Someone has chalked a great big goodbye on the station wall. The last letter curls into a heart.",
+    "people": [
+      "Bess",
+      "Glen",
+      "Molly",
+      "Keith",
+      "Ida",
+      "Phil"
+    ],
+    "clues": [
+      {
+        "text": "Molly faces the same way as Phil.",
+        "rule": [
+          "match",
+          [
+            2,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Glen faces the same way as Phil.",
+        "rule": [
+          "match",
+          [
+            1,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Ida and Molly face opposite directions.",
+        "rule": [
+          "match",
+          [
+            4,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Molly faces the same way as Bess.",
+        "rule": [
+          "match",
+          [
+            2,
+            0
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Keith and Phil sit back to back.",
+        "rule": [
+          "turn",
+          [
+            3,
+            5
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "orientations": [
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3,
+        5
+      ],
+      "target": "Ida",
+      "why": "Keith faces front and Phil faces rear. Molly matches Phil, so Ida has to face front."
+    },
+    "hints": [
+      "Keith sits one row closer to the engine than Phil does. Their backs touch.",
+      "Phil’s direction gives you Molly’s. Use Molly to set Ida’s seat."
+    ]
+  },
+  {
+    "id": 23,
+    "level": "Steady",
+    "title": "By the Lock Gates",
+    "setup": "A narrow boat rises slowly in the lock. Its skipper lifts a red cap as the train goes by.",
+    "people": [
+      "Mina",
+      "Alex",
+      "Edith",
+      "Eli",
+      "Jane",
+      "Neal"
+    ],
+    "clues": [
+      {
+        "text": "Exactly one rider by the aisle faces the front.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Edith and Neal face opposite directions.",
+        "rule": [
+          "match",
+          [
+            2,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Neal and Jane face the same way.",
+        "rule": [
+          "match",
+          [
+            5,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Edith has the window on the left.",
+        "rule": [
+          "side",
+          [
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Mina faces the opposite way from Jane.",
+        "rule": [
+          "match",
+          [
+            0,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Jane and Eli face opposite directions.",
+        "rule": [
+          "match",
+          [
+            4,
+            3
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Rear",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "target": "Mina",
+      "why": "Edith faces front, so Neal faces rear. Jane also faces rear. Mina turns away from Jane’s direction and faces front."
+    },
+    "hints": [
+      "Edith has the window on the left. Turn Neal the opposite way from Edith.",
+      "Make Jane match Neal. Now compare Mina and Jane in the window column."
+    ]
+  },
+  {
+    "id": 24,
+    "level": "Steady",
+    "title": "The Flag Stop",
+    "setup": "A woman in a straw hat stands beside a suitcase almost as tall as her grandson.",
+    "people": [
+      "Nancy",
+      "Lee",
+      "June",
+      "Adam",
+      "Bonnie",
+      "Rick"
+    ],
+    "clues": [
+      {
+        "text": "Exactly one rider by the window faces the front.",
+        "rule": [
+          "column",
+          [
+            0,
+            2,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "June and Bonnie face each other.",
+        "rule": [
+          "turn",
+          [
+            2,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Lee faces the same way as Rick.",
+        "rule": [
+          "match",
+          [
+            1,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Rick and Adam look in the same direction.",
+        "rule": [
+          "match",
+          [
+            5,
+            3
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Bonnie faces the same way as Lee.",
+        "rule": [
+          "match",
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Rear",
+      "Front",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "target": "Adam",
+      "why": "Bonnie faces front to see June. Lee matches Bonnie, Rick matches Lee and Adam matches Rick. Adam faces front."
+    },
+    "hints": [
+      "Find the two window riders who want to see each other.",
+      "Bonnie’s arrow carries over to Lee, then Rick. What does that tell you about Adam?"
+    ]
+  },
+  {
+    "id": 25,
+    "level": "Steady",
+    "title": "A Lake of Glass",
+    "setup": "The lake is so still that even the ropes on the sailboats have reflections.",
+    "people": [
+      "Lorna",
+      "Ollie",
+      "Cora",
+      "Scott",
+      "Pam",
+      "Jerry"
+    ],
+    "clues": [
+      {
+        "text": "Lorna and Jerry face opposite directions.",
+        "rule": [
+          "match",
+          [
+            0,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Pam has the window on the left.",
+        "rule": [
+          "side",
+          [
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Exactly two riders by the aisle face the rear.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Of Lorna, Cora, and Pam, only one faces the rear.",
+        "rule": [
+          "trio",
+          [
+            0,
+            2,
+            4
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Cora faces the opposite way from Pam.",
+        "rule": [
+          "match",
+          [
+            2,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Scott faces the opposite way from Pam.",
+        "rule": [
+          "match",
+          [
+            3,
+            4
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "Ollie",
+      "why": "Pam faces front, while Cora and Scott face rear. Lorna must face front, so Jerry faces rear. Scott and Jerry fill the two rear-facing aisle seats. Ollie faces front."
+    },
+    "hints": [
+      "Use Pam’s left hand to set her chair. Then check Cora and Scott against Pam.",
+      "The three window riders include just one facing rear. After setting Lorna, carry that information to Jerry and count the aisle seats."
+    ]
+  },
+  {
+    "id": 26,
+    "level": "Steady",
+    "title": "Hay on the Hill",
+    "setup": "Round bales of hay sit high on the slope. A tractor inches up to collect the last one.",
+    "people": [
+      "Olive",
+      "Ron",
+      "Carol",
+      "Seth",
+      "Tess",
+      "Ira"
+    ],
+    "clues": [
+      {
+        "text": "Olive and Carol sit back to back.",
+        "rule": [
+          "turn",
+          [
+            0,
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Of Carol, Tess, and Ira, only one faces the front.",
+        "rule": [
+          "trio",
+          [
+            2,
+            4,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Carol faces the opposite way from Ron.",
+        "rule": [
+          "match",
+          [
+            2,
+            1
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Olive faces the opposite way from Tess.",
+        "rule": [
+          "match",
+          [
+            0,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Seth faces the same way as Ron.",
+        "rule": [
+          "match",
+          [
+            3,
+            1
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Rear",
+      "Front",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        4
+      ],
+      "target": "Ira",
+      "why": "Olive faces front, so Carol and Tess both face rear. Ira is the one in that trio who faces front."
+    },
+    "hints": [
+      "Turn Olive and Carol back to back. Which one is facing front?",
+      "Use Olive to place Tess. Look at Carol, Tess and Ira as a group."
+    ]
+  },
+  {
+    "id": 27,
+    "level": "Steady",
+    "title": "The Quilted Barn",
+    "setup": "A painted quilt block covers the end of a barn. A passenger draws the pattern on an envelope.",
+    "people": [
+      "Daisy",
+      "Felix",
+      "Sara",
+      "Andy",
+      "Nell",
+      "Ed"
+    ],
+    "clues": [
+      {
+        "text": "Andy has the aisle on the left.",
+        "rule": [
+          "side",
+          [
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Andy and Sara face opposite directions.",
+        "rule": [
+          "match",
+          [
+            3,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Nell and Daisy face opposite directions.",
+        "rule": [
+          "match",
+          [
+            4,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Ed and Daisy face opposite directions.",
+        "rule": [
+          "match",
+          [
+            5,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Sara faces the opposite way from Nell.",
+        "rule": [
+          "match",
+          [
+            2,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Only three of the six riders face the front.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          3
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "target": "Ed",
+      "why": "Andy faces rear and Sara faces front. Nell faces rear and Daisy faces front. Ed turns the opposite way from Daisy and faces rear."
+    },
+    "hints": [
+      "Andy’s left hand is by the aisle. Compare Andy’s arrow with Sara’s.",
+      "Move down to Nell, then up to Daisy. Now decide which way Ed must look."
+    ]
+  },
+  {
+    "id": 28,
+    "level": "Steady",
+    "title": "A Picnic in Motion",
+    "setup": "A thermos rolls across the little table. Six hands reach out to catch it.",
+    "people": [
+      "Katie",
+      "Amos",
+      "Anne",
+      "Luke",
+      "Jill",
+      "Matt"
+    ],
+    "clues": [
+      {
+        "text": "Matt has the aisle on the right.",
+        "rule": [
+          "side",
+          [
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "In this group, exactly two riders by the window face the rear.",
+        "rule": [
+          "column",
+          [
+            0,
+            2,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Anne and Katie face opposite directions.",
+        "rule": [
+          "match",
+          [
+            2,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Matt and Anne face opposite directions.",
+        "rule": [
+          "match",
+          [
+            5,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Luke faces the opposite way from Matt.",
+        "rule": [
+          "match",
+          [
+            3,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "In this group, exactly three of the six riders face the front.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          3
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3,
+        4
+      ],
+      "target": "Katie",
+      "why": "Matt faces front with the aisle on the right. Anne faces rear, leaving Katie facing front."
+    },
+    "hints": [
+      "Sit in Matt’s place with your right hand beside the aisle.",
+      "Matt and Katie are both asked to look the other way from Anne. Compare their arrows."
+    ]
+  },
+  {
+    "id": 29,
+    "level": "Stretch",
+    "title": "A Break in the Clouds",
+    "setup": "Rain slides off the glass roof. Suddenly the whole valley is lit from one end to the other.",
+    "people": [
+      "Mary",
+      "Chris",
+      "Lois",
+      "Theo",
+      "Sue",
+      "Martha",
+      "Benji",
+      "Judith"
+    ],
+    "clues": [
+      {
+        "text": "Mary and Lois face each other.",
+        "rule": [
+          "turn",
+          [
+            0,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Theo and Lois look in the same direction.",
+        "rule": [
+          "match",
+          [
+            3,
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Judith and Lois look in the same direction.",
+        "rule": [
+          "match",
+          [
+            7,
+            2
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Exactly one rider by the aisle faces the rear.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          3
+        ]
+      },
+      {
+        "text": "Sue and Chris face the same way.",
+        "rule": [
+          "match",
+          [
+            4,
+            1
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Sue and Benji sit back to back.",
+        "rule": [
+          "turn",
+          [
+            4,
+            6
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Front",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "Martha",
+      "why": "Sue faces front, so Chris faces front. Judith and Theo match each other through Lois. Both must face front, leaving Martha as the one aisle rider facing rear."
+    },
+    "hints": [
+      "Check Sue and Benji first. Chris takes the same direction as Sue.",
+      "Judith and Theo both follow Lois. Could those two aisle riders both face rear if there’s only one rear-facing seat in that column?"
+    ]
+  },
+  {
+    "id": 30,
+    "level": "Stretch",
+    "title": "The Upper Trestle",
+    "setup": "The next car is already on the trestle. Far below, a gardener is tending a row of beans.",
+    "people": [
+      "Laura",
+      "Miles",
+      "Kay",
+      "Cole",
+      "Nate",
+      "Pete",
+      "Al",
+      "Liz"
+    ],
+    "clues": [
+      {
+        "text": "Exactly five of the eight riders face the rear.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          3
+        ]
+      },
+      {
+        "text": "Of Kay, Pete, and Al, only one faces the front.",
+        "rule": [
+          "trio",
+          [
+            2,
+            5,
+            6
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Kay faces the same way as Miles.",
+        "rule": [
+          "match",
+          [
+            2,
+            1
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Laura faces the opposite way from Liz.",
+        "rule": [
+          "match",
+          [
+            0,
+            7
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Nate and Al face each other.",
+        "rule": [
+          "turn",
+          [
+            4,
+            6
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Exactly three riders by the aisle face the rear.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Rear",
+      "Rear",
+      "Front",
+      "Rear",
+      "Rear",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "target": "Cole",
+      "why": "Al faces front and Nate faces rear. Kay and Pete face rear, as does Miles. Laura and Liz add one more rear-facing seat. That makes five, so Cole faces front."
+    },
+    "hints": [
+      "Turn Nate and Al toward each other. See what Al’s direction means for Kay and Pete.",
+      "Kay and Miles match. Laura and Liz use one direction apiece. How many of the five rear-facing seats does that account for?"
+    ]
+  },
+  {
+    "id": 31,
+    "level": "Stretch",
+    "title": "The Ridge in Bloom",
+    "setup": "Purple flowers cover the ridge. The conductor knows the name of every one of them.",
+    "people": [
+      "Nina",
+      "Kurt",
+      "Betty",
+      "Kit",
+      "Cara",
+      "Luis",
+      "Fran",
+      "Wayne"
+    ],
+    "clues": [
+      {
+        "text": "Kurt and Kit sit back to back.",
+        "rule": [
+          "turn",
+          [
+            1,
+            3
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Kit and Luis face each other.",
+        "rule": [
+          "turn",
+          [
+            3,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Exactly five of the eight riders face the front.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          5
+        ]
+      },
+      {
+        "text": "Of Nina, Kurt, and Luis, only one faces the rear.",
+        "rule": [
+          "trio",
+          [
+            0,
+            1,
+            5
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Cara faces the opposite way from Wayne.",
+        "rule": [
+          "match",
+          [
+            4,
+            7
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Betty and Cara face the same way.",
+        "rule": [
+          "match",
+          [
+            2,
+            4
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Front",
+      "Rear",
+      "Front",
+      "Front",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "Wayne",
+      "why": "Kurt faces front and Kit faces rear. In the trio, Nina faces rear and Luis faces front. Cara and Wayne add one front. To reach five, both Fran and Betty must face front. Cara follows Betty, so Wayne faces rear."
+    },
+    "hints": [
+      "Find Kurt’s direction first. Then see what the group of Nina, Kurt and Luis tells you.",
+      "Cara and Wayne use one front and one rear. Count those two together before you decide about Betty."
+    ]
+  },
+  {
+    "id": 32,
+    "level": "Stretch",
+    "title": "A Mile of Windmills",
+    "setup": "Blades turn at different speeds along the ridge. One windmill stands perfectly still.",
+    "people": [
+      "Edna",
+      "Owen",
+      "Jan",
+      "Ellis",
+      "Sal",
+      "Bert",
+      "Rex",
+      "Kevin"
+    ],
+    "clues": [
+      {
+        "text": "Ellis has the aisle on the left.",
+        "rule": [
+          "side",
+          [
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Only two riders by the aisle face the front.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Jan faces the same way as Rex.",
+        "rule": [
+          "match",
+          [
+            2,
+            6
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Exactly four of the eight riders face the rear.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          4
+        ]
+      },
+      {
+        "text": "Edna faces the same way as Ellis.",
+        "rule": [
+          "match",
+          [
+            0,
+            3
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Of Edna, Bert, and Rex, only one faces the front.",
+        "rule": [
+          "trio",
+          [
+            0,
+            5,
+            6
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "target": "Jan",
+      "why": "Ellis faces rear, so Edna does too. Two of the four window riders must face front. If Jan and Rex both faced rear, only Sal could face front. Jan and Rex must face front."
+    },
+    "hints": [
+      "Compare the aisle count with the total count. How many window riders face front?",
+      "Edna matches Ellis. With Edna set, can Jan and Rex both look toward the rear?"
+    ]
+  },
+  {
+    "id": 33,
+    "level": "Stretch",
+    "title": "The Birthday Car",
+    "setup": "A small cake comes out of a hatbox. Everyone in the car knows whose birthday it is.",
+    "people": [
+      "Pearl",
+      "John",
+      "Eve",
+      "Troy",
+      "Mavis",
+      "Pat",
+      "Reed",
+      "Kate"
+    ],
+    "clues": [
+      {
+        "text": "Troy and Pat face each other.",
+        "rule": [
+          "turn",
+          [
+            3,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Troy faces the opposite way from Pearl.",
+        "rule": [
+          "match",
+          [
+            3,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Pearl and John face the same way.",
+        "rule": [
+          "match",
+          [
+            0,
+            1
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Of Troy, Mavis, and Kate, only one faces the front.",
+        "rule": [
+          "trio",
+          [
+            3,
+            4,
+            7
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Only two riders by the window face the front.",
+        "rule": [
+          "column",
+          [
+            0,
+            2,
+            4,
+            6
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Of John, Mavis, and Reed, only one faces the front.",
+        "rule": [
+          "trio",
+          [
+            1,
+            4,
+            6
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Front",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "target": "Kate",
+      "why": "Troy faces rear, so Pearl and John face front. In John’s trio, Mavis and Reed must face rear. With Troy and Mavis facing rear, Kate is the one facing front."
+    },
+    "hints": [
+      "Set Troy and Pat so they can see one another. Use Troy to settle Pearl, then John.",
+      "Read the trio containing John first. It tells you what Mavis does in the other trio."
+    ]
+  },
+  {
+    "id": 34,
+    "level": "Stretch",
+    "title": "A Flicker of Gold",
+    "setup": "The afternoon light catches the dome of a distant courthouse just before it slips behind the hills.",
+    "people": [
+      "Karen",
+      "Noah",
+      "Ada",
+      "Fern",
+      "Diane",
+      "Brook",
+      "Ava",
+      "Flora"
+    ],
+    "clues": [
+      {
+        "text": "Ada and Diane sit back to back.",
+        "rule": [
+          "turn",
+          [
+            2,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Flora and Diane face opposite directions.",
+        "rule": [
+          "match",
+          [
+            7,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Flora faces the opposite way from Brook.",
+        "rule": [
+          "match",
+          [
+            7,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Of Karen, Ada, and Fern, only one faces the front.",
+        "rule": [
+          "trio",
+          [
+            0,
+            2,
+            3
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Only five of the eight riders face the rear.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          3
+        ]
+      },
+      {
+        "text": "In this group, exactly two riders by the aisle face the front.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          2
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "target": "Noah",
+      "why": "Ada faces front, so Fern faces rear. Flora and Brook split their directions. The other front-facing aisle seat belongs to Noah."
+    },
+    "hints": [
+      "Ada is closer to the engine than Diane. Turn those two back to back.",
+      "After you set Fern from the trio, compare Flora and Brook. That pair supplies exactly one front-facing aisle seat."
+    ]
+  },
+  {
+    "id": 35,
+    "level": "Stretch",
+    "title": "Cherries in a Tin",
+    "setup": "A round tin of cherries goes from hand to hand. Eight stems land on a folded napkin.",
+    "people": [
+      "Leah",
+      "Jay",
+      "Holly",
+      "Val",
+      "Erin",
+      "Noel",
+      "Lyle",
+      "Finn"
+    ],
+    "clues": [
+      {
+        "text": "Finn and Val face opposite directions.",
+        "rule": [
+          "match",
+          [
+            7,
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Holly and Erin sit back to back.",
+        "rule": [
+          "turn",
+          [
+            2,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Jay faces the opposite way from Noel.",
+        "rule": [
+          "match",
+          [
+            1,
+            5
+          ],
+          0
+        ]
+      },
+      {
+        "text": "In this group, exactly two riders by the window face the front.",
+        "rule": [
+          "column",
+          [
+            0,
+            2,
+            4,
+            6
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Val and Lyle face opposite directions.",
+        "rule": [
+          "match",
+          [
+            3,
+            6
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Val and Noel sit back to back.",
+        "rule": [
+          "turn",
+          [
+            3,
+            5
+          ],
+          1
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "target": "Leah",
+      "why": "Holly and Val face front. Erin faces rear, and Lyle faces rear because Val faces front. Leah must fill the second front-facing window seat."
+    },
+    "hints": [
+      "The two back-to-back pairs give you Holly, Erin, Val and Noel.",
+      "Use Val’s direction to set Lyle. Now count the front-facing seats by the windows."
+    ]
+  },
+  {
+    "id": 36,
+    "level": "Stretch",
+    "title": "The Longest Tunnel",
+    "setup": "The lights come on in the car. For a little while, the windows turn into mirrors.",
+    "people": [
+      "Penny",
+      "Kent",
+      "Charley",
+      "Mona",
+      "Meg",
+      "Ross",
+      "Dinah",
+      "Neil"
+    ],
+    "clues": [
+      {
+        "text": "Dinah and Neil face the same way.",
+        "rule": [
+          "match",
+          [
+            6,
+            7
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Dinah faces the opposite way from Meg.",
+        "rule": [
+          "match",
+          [
+            6,
+            4
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Mona and Ross sit back to back.",
+        "rule": [
+          "turn",
+          [
+            3,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Of Penny, Meg, and Dinah, only one faces the rear.",
+        "rule": [
+          "trio",
+          [
+            0,
+            4,
+            6
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Only five of the eight riders face the front.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          5
+        ]
+      },
+      {
+        "text": "Exactly three riders by the aisle face the front.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          3
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Rear",
+      "Front",
+      "Rear",
+      "Rear",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "target": "Meg",
+      "why": "Mona faces front and Ross faces rear. All other aisle riders, including Neil, face front. Dinah follows Neil, so Meg faces rear."
+    },
+    "hints": [
+      "Find the aisle pair who sit back to back. One of them uses the only rear-facing aisle seat.",
+      "Neil’s arrow settles Dinah’s. Compare Meg with Dinah to finish the chain."
+    ]
+  },
+  {
+    "id": 37,
+    "level": "Stretch",
+    "title": "A Bridge of Lights",
+    "setup": "Little lamps along the footbridge blink on, one pair at a time. Their reflections tremble below.",
+    "people": [
+      "Elsie",
+      "Reid",
+      "Dena",
+      "Ian",
+      "Oscar",
+      "Blake",
+      "Wanda",
+      "Kirk"
+    ],
+    "clues": [
+      {
+        "text": "In this group, exactly five of the eight riders face the rear.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          3
+        ]
+      },
+      {
+        "text": "Oscar faces the opposite way from Elsie.",
+        "rule": [
+          "match",
+          [
+            4,
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Of Ian, Oscar, and Kirk, only one faces the rear.",
+        "rule": [
+          "trio",
+          [
+            3,
+            4,
+            7
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Blake and Kirk face each other.",
+        "rule": [
+          "turn",
+          [
+            5,
+            7
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Reid and Kirk face opposite directions.",
+        "rule": [
+          "match",
+          [
+            1,
+            7
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Dena and Oscar face each other.",
+        "rule": [
+          "turn",
+          [
+            2,
+            4
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front",
+      "Rear",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "Wanda",
+      "why": "Blake and Dena face rear, while Kirk and Oscar face front. Reid, Elsie and Ian must all face rear. Those are the five rear-facing riders. Wanda faces front."
+    },
+    "hints": [
+      "Two pairs face each other. Use Kirk to set Reid, and Oscar to set Elsie.",
+      "Of Ian, Oscar and Kirk, which two already face front? Count the rear-facing seats before turning Wanda."
+    ]
+  },
+  {
+    "id": 38,
+    "level": "Stretch",
+    "title": "The Lantern Man",
+    "setup": "An old friend of the crew waits outside his cottage with a green lantern and a sleepy dog.",
+    "people": [
+      "Marion",
+      "Jess",
+      "Bret",
+      "April",
+      "Judy",
+      "George",
+      "Morgan",
+      "Ramon"
+    ],
+    "clues": [
+      {
+        "text": "Only four of the eight riders face the rear.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          4
+        ]
+      },
+      {
+        "text": "Marion has the window on the right.",
+        "rule": [
+          "side",
+          [
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Judy and Bret face opposite directions.",
+        "rule": [
+          "match",
+          [
+            4,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Of Marion, Jess, and Judy, only one faces the rear.",
+        "rule": [
+          "trio",
+          [
+            0,
+            1,
+            4
+          ],
+          2
+        ]
+      },
+      {
+        "text": "April faces the opposite way from Bret.",
+        "rule": [
+          "match",
+          [
+            3,
+            2
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Only two riders by the aisle face the rear.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          2
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "orientations": [
+      "Rear",
+      "Front",
+      "Rear",
+      "Front",
+      "Front",
+      "Rear",
+      "Front",
+      "Rear"
+    ],
+    "deduction": {
+      "clues": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "George",
+      "why": "Marion faces rear, so Jess and Judy face front. Bret faces rear and April faces front. Jess and April take both front-facing aisle seats, leaving George facing rear."
+    },
+    "hints": [
+      "Put the window on Marion’s right. Now look for the one rear-facing rider in the group of three.",
+      "Once you have Judy, follow the clues to Bret and then April. Count the two aisle seats you’ve already set."
+    ]
+  },
+  {
+    "id": 39,
+    "level": "Stretch",
+    "title": "Lights Along the Pier",
+    "setup": "Supper is over. Across the harbor, a string of lights curves around the end of the pier.",
+    "people": [
+      "Allan",
+      "Mila",
+      "Trudy",
+      "Ezra",
+      "Ralph",
+      "Clyde",
+      "Jade",
+      "Eric"
+    ],
+    "clues": [
+      {
+        "text": "For this ride, exactly two riders by the aisle face the front.",
+        "rule": [
+          "column",
+          [
+            1,
+            3,
+            5,
+            7
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Of Allan, Ezra, and Jade, only one faces the rear.",
+        "rule": [
+          "trio",
+          [
+            0,
+            3,
+            6
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Mila and Ezra face opposite directions.",
+        "rule": [
+          "match",
+          [
+            1,
+            3
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Ralph and Jade face each other.",
+        "rule": [
+          "turn",
+          [
+            4,
+            6
+          ],
+          0
+        ]
+      },
+      {
+        "text": "Of Allan, Mila, and Trudy, only one faces the rear.",
+        "rule": [
+          "trio",
+          [
+            0,
+            1,
+            2
+          ],
+          2
+        ]
+      },
+      {
+        "text": "Ezra faces the opposite way from Eric.",
+        "rule": [
+          "match",
+          [
+            3,
+            7
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "orientations": [
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target": "Clyde",
+      "why": "Jade faces front. If Ezra faced front, Allan and Mila would both face rear, which their trio rules out. So Ezra faces rear. Mila and Eric face front, leaving Clyde facing rear."
+    },
+    "hints": [
+      "Use Ralph and Jade first. Then try Ezra facing front. What would that do to Allan and Mila?",
+      "If both Allan and Mila faced rear, their group with Trudy would have too many rear-facing seats. Try the other direction for Ezra."
+    ]
+  },
+  {
+    "id": 40,
+    "level": "Stretch",
+    "title": "The Last Platform",
+    "setup": "The conductor opens the last door. On the platform, someone holds a hand-lettered welcome sign.",
+    "people": [
+      "Pia",
+      "Bea",
+      "Carole",
+      "Kai",
+      "Tia",
+      "Jed",
+      "Agnes",
+      "Leo"
+    ],
+    "clues": [
+      {
+        "text": "Of Bea, Carole, and Jed, only one faces the front.",
+        "rule": [
+          "trio",
+          [
+            1,
+            2,
+            5
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Exactly three of the eight riders face the front.",
+        "rule": [
+          "all",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          3
+        ]
+      },
+      {
+        "text": "Jed faces the same way as Pia.",
+        "rule": [
+          "match",
+          [
+            5,
+            0
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Exactly three riders by the window face the rear.",
+        "rule": [
+          "column",
+          [
+            0,
+            2,
+            4,
+            6
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Agnes and Tia look in the same direction.",
+        "rule": [
+          "match",
+          [
+            6,
+            4
+          ],
+          1
+        ]
+      },
+      {
+        "text": "Jed and Leo face each other.",
+        "rule": [
+          "turn",
+          [
+            5,
+            7
+          ],
+          0
+        ]
+      }
+    ],
+    "answer": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "orientations": [
+      "Rear",
+      "Rear",
+      "Front",
+      "Front",
+      "Rear",
+      "Rear",
+      "Rear",
+      "Front"
+    ],
+    "deduction": {
+      "clues": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "target": "Kai",
+      "why": "Jed and Pia face rear. Leo faces front, and one of Bea and Carole faces front. Tia and Agnes must match, so they can’t take the single remaining front-facing seat. Kai takes it."
+    },
+    "hints": [
+      "Turn Jed and Leo toward each other. Pia matches Jed. Now consider Bea and Carole as a pair.",
+      "Bea and Carole supply one front-facing seat. Leo supplies another. Could Tia and Agnes take the last one if they have to agree?"
+    ]
+  }
+]
