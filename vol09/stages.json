@@ -1,0 +1,3288 @@
+[
+  {
+    "id": 1,
+    "title": "The Early Ferry",
+    "level": "Gentle",
+    "setup": "A foghorn sounds as the first fruit boat ties up.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Figs",
+        "lb": 2,
+        "text": "One crate of figs weighs 2 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Figs",
+          "Figs"
+        ],
+        "right": [
+          "Pears"
+        ],
+        "text": "Figs + Figs = Pears"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Figs",
+          "Pears"
+        ],
+        "right": [
+          "Plums"
+        ],
+        "text": "Figs + Pears = Plums"
+      }
+    ],
+    "order": [
+      "Pears",
+      "Plums"
+    ],
+    "choices": {
+      "Pears": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "Plums": [
+        3,
+        6,
+        7,
+        9
+      ]
+    },
+    "answer": {
+      "Figs": 2,
+      "Pears": 4,
+      "Plums": 6
+    }
+  },
+  {
+    "id": 2,
+    "title": "At the Mill Slip",
+    "level": "Gentle",
+    "setup": "A floury handprint marks the top of the ticket.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Oats",
+        "lb": 4,
+        "text": "One crate of oats weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Rice",
+          "Rice"
+        ],
+        "right": [
+          "Oats"
+        ],
+        "text": "Rice + Rice = Oats"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Oats",
+          "Rice"
+        ],
+        "right": [
+          "Corn"
+        ],
+        "text": "Oats + Rice = Corn"
+      }
+    ],
+    "order": [
+      "Rice",
+      "Corn"
+    ],
+    "choices": {
+      "Rice": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "Corn": [
+        2,
+        6,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "Oats": 4,
+      "Rice": 2,
+      "Corn": 6
+    }
+  },
+  {
+    "id": 3,
+    "title": "The Chandler’s Cart",
+    "level": "Gentle",
+    "setup": "The wheel of a little handcart catches in a knot of rope.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Wax",
+        "lb": 2,
+        "text": "One crate of wax weighs 2 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Oil"
+        ],
+        "right": [
+          "Wax",
+          "Wax"
+        ],
+        "text": "Oil = Wax + Wax"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Soap"
+        ],
+        "right": [
+          "Oil",
+          "Oil"
+        ],
+        "text": "Soap = Oil + Oil"
+      }
+    ],
+    "order": [
+      "Oil",
+      "Soap"
+    ],
+    "choices": {
+      "Oil": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "Soap": [
+        4,
+        7,
+        8,
+        11
+      ]
+    },
+    "answer": {
+      "Wax": 2,
+      "Oil": 4,
+      "Soap": 8
+    }
+  },
+  {
+    "id": 4,
+    "title": "A Green Awning",
+    "level": "Gentle",
+    "setup": "A sprig of mint pokes out through a wooden slat.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Mint",
+        "lb": 4,
+        "text": "One crate of mint weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Dill",
+          "Dill"
+        ],
+        "right": [
+          "Mint"
+        ],
+        "text": "Dill + Dill = Mint"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Sage",
+          "Sage"
+        ],
+        "right": [
+          "Dill"
+        ],
+        "text": "Sage + Sage = Dill"
+      }
+    ],
+    "order": [
+      "Dill",
+      "Sage"
+    ],
+    "choices": {
+      "Dill": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "Sage": [
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    "answer": {
+      "Mint": 4,
+      "Dill": 2,
+      "Sage": 1
+    }
+  },
+  {
+    "id": 5,
+    "title": "A Star on the Packing Desk",
+    "level": "Gentle",
+    "setup": "A stationer folds a paper star while the crew unloads.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Ink",
+        "lb": 6,
+        "text": "One crate of ink weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pens",
+          "Pens"
+        ],
+        "right": [
+          "Ink"
+        ],
+        "text": "Pens + Pens = Ink"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pens"
+        ],
+        "right": [
+          "Pads",
+          "Pads",
+          "Pads"
+        ],
+        "text": "Pens = Pads + Pads + Pads"
+      }
+    ],
+    "order": [
+      "Pens",
+      "Pads"
+    ],
+    "choices": {
+      "Pens": [
+        2,
+        3,
+        5,
+        8
+      ],
+      "Pads": [
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    "answer": {
+      "Ink": 6,
+      "Pens": 3,
+      "Pads": 1
+    }
+  },
+  {
+    "id": 6,
+    "title": "Along the Seawall",
+    "level": "Gentle",
+    "setup": "The tide leaves a ribbon of shells along the stones.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Felt",
+        "lb": 4,
+        "text": "One crate of felt weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Felt",
+          "Felt"
+        ],
+        "right": [
+          "Wool"
+        ],
+        "text": "Felt + Felt = Wool"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Wool"
+        ],
+        "right": [
+          "Felt",
+          "Yarn",
+          "Yarn"
+        ],
+        "text": "Wool = Felt + Yarn + Yarn"
+      }
+    ],
+    "order": [
+      "Wool",
+      "Yarn"
+    ],
+    "choices": {
+      "Wool": [
+        4,
+        5,
+        8,
+        11
+      ],
+      "Yarn": [
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    "answer": {
+      "Felt": 4,
+      "Wool": 8,
+      "Yarn": 2
+    }
+  },
+  {
+    "id": 7,
+    "title": "A Blue Saucer",
+    "level": "Gentle",
+    "setup": "The potter sets a sample on the windowsill.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Cups",
+        "lb": 4,
+        "text": "One crate of cups weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Jugs",
+          "Jugs"
+        ],
+        "right": [
+          "Cups"
+        ],
+        "text": "Jugs + Jugs = Cups"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pots"
+        ],
+        "right": [
+          "Cups",
+          "Jugs",
+          "Jugs"
+        ],
+        "text": "Pots = Cups + Jugs + Jugs"
+      }
+    ],
+    "order": [
+      "Jugs",
+      "Pots"
+    ],
+    "choices": {
+      "Jugs": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "Pots": [
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    "answer": {
+      "Cups": 4,
+      "Jugs": 2,
+      "Pots": 8
+    }
+  },
+  {
+    "id": 8,
+    "title": "The Brass Bell",
+    "level": "Gentle",
+    "setup": "A bell by the door rings once for each delivery.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Tins",
+        "lb": 1,
+        "text": "One crate of tins weighs 1 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Tins",
+          "Tins"
+        ],
+        "right": [
+          "Lids"
+        ],
+        "text": "Tins + Tins = Lids"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Lids",
+          "Lids",
+          "Lids"
+        ],
+        "right": [
+          "Jars"
+        ],
+        "text": "Lids + Lids + Lids = Jars"
+      }
+    ],
+    "order": [
+      "Lids",
+      "Jars"
+    ],
+    "choices": {
+      "Lids": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "Jars": [
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    "answer": {
+      "Tins": 1,
+      "Lids": 2,
+      "Jars": 6
+    }
+  },
+  {
+    "id": 9,
+    "title": "Just Before Lunch",
+    "level": "Gentle",
+    "setup": "The cook holds a basket open for the first load.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Kale",
+        "lb": 2,
+        "text": "One crate of kale weighs 2 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Kale",
+          "Kale"
+        ],
+        "right": [
+          "Peas"
+        ],
+        "text": "Kale + Kale = Peas"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Kale",
+          "Corn",
+          "Corn"
+        ],
+        "right": [
+          "Kale",
+          "Kale",
+          "Peas"
+        ],
+        "text": "Kale + Corn + Corn = Kale + Kale + Peas"
+      }
+    ],
+    "order": [
+      "Peas",
+      "Corn"
+    ],
+    "choices": {
+      "Peas": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "Corn": [
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    "answer": {
+      "Kale": 2,
+      "Peas": 4,
+      "Corn": 3
+    }
+  },
+  {
+    "id": 10,
+    "title": "The Basket Boat",
+    "level": "Gentle",
+    "setup": "A flatboat brings reeds from the bend in the river.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Cane",
+        "lb": 2,
+        "text": "One crate of cane weighs 2 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Flax"
+        ],
+        "right": [
+          "Cane",
+          "Cane",
+          "Cane"
+        ],
+        "text": "Flax = Cane + Cane + Cane"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Cane",
+          "Reeds"
+        ],
+        "right": [
+          "Flax",
+          "Flax"
+        ],
+        "text": "Cane + Reeds = Flax + Flax"
+      }
+    ],
+    "order": [
+      "Flax",
+      "Reeds"
+    ],
+    "choices": {
+      "Flax": [
+        2,
+        6,
+        8,
+        9
+      ],
+      "Reeds": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "answer": {
+      "Cane": 2,
+      "Flax": 6,
+      "Reeds": 10
+    }
+  },
+  {
+    "id": 11,
+    "title": "A Quiet Landing",
+    "level": "Gentle",
+    "setup": "The only sound is a mallet tapping the lid on a crate.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Pins",
+        "lb": 2,
+        "text": "One crate of pins weighs 2 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pins",
+          "Pins"
+        ],
+        "right": [
+          "Wire"
+        ],
+        "text": "Pins + Pins = Wire"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Iron",
+          "Iron"
+        ],
+        "right": [
+          "Wire",
+          "Wire",
+          "Wire"
+        ],
+        "text": "Iron + Iron = Wire + Wire + Wire"
+      }
+    ],
+    "order": [
+      "Wire",
+      "Iron"
+    ],
+    "choices": {
+      "Wire": [
+        3,
+        4,
+        5,
+        9
+      ],
+      "Iron": [
+        1,
+        2,
+        6,
+        11
+      ]
+    },
+    "answer": {
+      "Pins": 2,
+      "Wire": 4,
+      "Iron": 6
+    }
+  },
+  {
+    "id": 12,
+    "title": "The Wharf Baker’s Pencil",
+    "level": "Gentle",
+    "setup": "The baker tucks a loose pencil behind one ear.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Nuts",
+        "lb": 4,
+        "text": "One crate of nuts weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Nuts",
+          "Nuts",
+          "Nuts"
+        ],
+        "right": [
+          "Oats",
+          "Oats"
+        ],
+        "text": "Nuts + Nuts + Nuts = Oats + Oats"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Oats"
+        ],
+        "right": [
+          "Nuts",
+          "Figs"
+        ],
+        "text": "Oats = Nuts + Figs"
+      }
+    ],
+    "order": [
+      "Oats",
+      "Figs"
+    ],
+    "choices": {
+      "Oats": [
+        2,
+        6,
+        8,
+        11
+      ],
+      "Figs": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    "answer": {
+      "Nuts": 4,
+      "Oats": 6,
+      "Figs": 2
+    }
+  },
+  {
+    "id": 13,
+    "title": "The Spool Rack",
+    "level": "Gentle",
+    "setup": "A dyer lines up three swatches in the morning light.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Dye",
+        "lb": 3,
+        "text": "One crate of dye weighs 3 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Silk"
+        ],
+        "right": [
+          "Dye",
+          "Dye"
+        ],
+        "text": "Silk = Dye + Dye"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Silk"
+        ],
+        "right": [
+          "Lace",
+          "Lace",
+          "Lace"
+        ],
+        "text": "Silk = Lace + Lace + Lace"
+      }
+    ],
+    "order": [
+      "Silk",
+      "Lace"
+    ],
+    "choices": {
+      "Silk": [
+        3,
+        5,
+        6,
+        10
+      ],
+      "Lace": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    "answer": {
+      "Dye": 3,
+      "Silk": 6,
+      "Lace": 2
+    }
+  },
+  {
+    "id": 14,
+    "title": "The Last of the Mist",
+    "level": "Gentle",
+    "setup": "Sunlight reaches the far end of the vegetable shed.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Beets",
+        "lb": 6,
+        "text": "One crate of beets weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Leeks",
+          "Leeks",
+          "Leeks"
+        ],
+        "right": [
+          "Beets"
+        ],
+        "text": "Leeks + Leeks + Leeks = Beets"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Leeks",
+          "Peas"
+        ],
+        "right": [
+          "Beets",
+          "Beets"
+        ],
+        "text": "Leeks + Peas = Beets + Beets"
+      }
+    ],
+    "order": [
+      "Leeks",
+      "Peas"
+    ],
+    "choices": {
+      "Leeks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Peas": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "answer": {
+      "Beets": 6,
+      "Leeks": 2,
+      "Peas": 10
+    }
+  },
+  {
+    "id": 15,
+    "title": "The Garden Steps",
+    "level": "Steady",
+    "setup": "A gardener has left chalk arrows on the stone steps.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Pots",
+        "lb": 8,
+        "text": "One crate of pots weighs 8 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Peat",
+          "Peat"
+        ],
+        "right": [
+          "Pots",
+          "Pots",
+          "Pots"
+        ],
+        "text": "Peat + Peat = Pots + Pots + Pots"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pots",
+          "Pots",
+          "Pots"
+        ],
+        "right": [
+          "Peat",
+          "Sand",
+          "Sand"
+        ],
+        "text": "Pots + Pots + Pots = Peat + Sand + Sand"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Peat",
+          "Sand",
+          "Clay"
+        ],
+        "right": [
+          "Pots",
+          "Pots",
+          "Peat"
+        ],
+        "text": "Peat + Sand + Clay = Pots + Pots + Peat"
+      }
+    ],
+    "order": [
+      "Peat",
+      "Sand",
+      "Clay"
+    ],
+    "choices": {
+      "Peat": [
+        8,
+        9,
+        11,
+        12
+      ],
+      "Sand": [
+        2,
+        6,
+        7,
+        11
+      ],
+      "Clay": [
+        5,
+        10,
+        11,
+        12
+      ]
+    },
+    "answer": {
+      "Pots": 8,
+      "Peat": 12,
+      "Sand": 6,
+      "Clay": 10
+    }
+  },
+  {
+    "id": 16,
+    "title": "A Breeze Through the Spice Shed",
+    "level": "Steady",
+    "setup": "A breeze carries the scent of spices across the wharf.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Dill",
+        "lb": 4,
+        "text": "One crate of dill weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Sage"
+        ],
+        "right": [
+          "Dill",
+          "Mint"
+        ],
+        "text": "Sage = Dill + Mint"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Dill",
+          "Anise",
+          "Anise"
+        ],
+        "right": [
+          "Mint",
+          "Mint",
+          "Sage"
+        ],
+        "text": "Dill + Anise + Anise = Mint + Mint + Sage"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Mint",
+          "Mint"
+        ],
+        "right": [
+          "Dill"
+        ],
+        "text": "Mint + Mint = Dill"
+      }
+    ],
+    "order": [
+      "Mint",
+      "Sage",
+      "Anise"
+    ],
+    "choices": {
+      "Mint": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "Sage": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "Anise": [
+        1,
+        3,
+        6,
+        7
+      ]
+    },
+    "answer": {
+      "Dill": 4,
+      "Mint": 2,
+      "Sage": 6,
+      "Anise": 3
+    }
+  },
+  {
+    "id": 17,
+    "title": "The Fruit Shed Delivery",
+    "level": "Steady",
+    "setup": "A truck backs up to the narrow door of the fruit shed.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Limes",
+        "lb": 6,
+        "text": "One crate of limes weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Limes",
+          "Limes"
+        ],
+        "right": [
+          "Pears",
+          "Pears",
+          "Pears"
+        ],
+        "text": "Limes + Limes = Pears + Pears + Pears"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Limes",
+          "Pears",
+          "Pears"
+        ],
+        "right": [
+          "Pears",
+          "Kiwis",
+          "Kiwis"
+        ],
+        "text": "Limes + Pears + Pears = Pears + Kiwis + Kiwis"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Limes",
+          "Kiwis",
+          "Plums"
+        ],
+        "right": [
+          "Pears",
+          "Pears",
+          "Pears"
+        ],
+        "text": "Limes + Kiwis + Plums = Pears + Pears + Pears"
+      }
+    ],
+    "order": [
+      "Pears",
+      "Kiwis",
+      "Plums"
+    ],
+    "choices": {
+      "Pears": [
+        3,
+        4,
+        7,
+        8
+      ],
+      "Kiwis": [
+        4,
+        5,
+        7,
+        10
+      ],
+      "Plums": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    "answer": {
+      "Limes": 6,
+      "Pears": 4,
+      "Kiwis": 5,
+      "Plums": 1
+    }
+  },
+  {
+    "id": 18,
+    "title": "A Silver Thimble",
+    "level": "Steady",
+    "setup": "The tailor sets a shiny thimble beside the scales.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Pins",
+        "lb": 6,
+        "text": "One crate of pins weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pins",
+          "Pins"
+        ],
+        "right": [
+          "Silk"
+        ],
+        "text": "Pins + Pins = Silk"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pins",
+          "Pins",
+          "Silk"
+        ],
+        "right": [
+          "Yarn",
+          "Yarn",
+          "Yarn"
+        ],
+        "text": "Pins + Pins + Silk = Yarn + Yarn + Yarn"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Yarn",
+          "Lace"
+        ],
+        "right": [
+          "Pins",
+          "Pins",
+          "Pins"
+        ],
+        "text": "Yarn + Lace = Pins + Pins + Pins"
+      }
+    ],
+    "order": [
+      "Silk",
+      "Yarn",
+      "Lace"
+    ],
+    "choices": {
+      "Silk": [
+        7,
+        9,
+        10,
+        12
+      ],
+      "Yarn": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "Lace": [
+        7,
+        10,
+        11,
+        12
+      ]
+    },
+    "answer": {
+      "Pins": 6,
+      "Silk": 12,
+      "Yarn": 8,
+      "Lace": 10
+    }
+  },
+  {
+    "id": 19,
+    "title": "The Long Bench",
+    "level": "Steady",
+    "setup": "Four loads wait under the bench at the grain store.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Rice",
+        "lb": 2,
+        "text": "One crate of rice weighs 2 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Rice",
+          "Corn",
+          "Rye"
+        ],
+        "right": [
+          "Corn",
+          "Corn",
+          "Corn"
+        ],
+        "text": "Rice + Corn + Rye = Corn + Corn + Corn"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Rice",
+          "Rice"
+        ],
+        "right": [
+          "Corn"
+        ],
+        "text": "Rice + Rice = Corn"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Rice",
+          "Rice",
+          "Oats"
+        ],
+        "right": [
+          "Corn",
+          "Corn",
+          "Rye"
+        ],
+        "text": "Rice + Rice + Oats = Corn + Corn + Rye"
+      }
+    ],
+    "order": [
+      "Corn",
+      "Rye",
+      "Oats"
+    ],
+    "choices": {
+      "Corn": [
+        1,
+        4,
+        6,
+        9
+      ],
+      "Rye": [
+        6,
+        7,
+        10,
+        11
+      ],
+      "Oats": [
+        5,
+        10,
+        11,
+        12
+      ]
+    },
+    "answer": {
+      "Rice": 2,
+      "Corn": 4,
+      "Rye": 6,
+      "Oats": 10
+    }
+  },
+  {
+    "id": 20,
+    "title": "Level with the Pier",
+    "level": "Steady",
+    "setup": "The ferry deck is almost level with the pier.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Cork",
+        "lb": 3,
+        "text": "One crate of cork weighs 3 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Rope",
+          "Rope",
+          "Rope"
+        ],
+        "right": [
+          "Cork",
+          "Cork"
+        ],
+        "text": "Rope + Rope + Rope = Cork + Cork"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Rope",
+          "Rope",
+          "Wax"
+        ],
+        "right": [
+          "Cork",
+          "Cork",
+          "Cork"
+        ],
+        "text": "Rope + Rope + Wax = Cork + Cork + Cork"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Cork",
+          "Rope",
+          "Rope"
+        ],
+        "right": [
+          "Wax",
+          "Oil",
+          "Oil"
+        ],
+        "text": "Cork + Rope + Rope = Wax + Oil + Oil"
+      }
+    ],
+    "order": [
+      "Rope",
+      "Wax",
+      "Oil"
+    ],
+    "choices": {
+      "Rope": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "Wax": [
+        2,
+        4,
+        5,
+        9
+      ],
+      "Oil": [
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    "answer": {
+      "Cork": 3,
+      "Rope": 2,
+      "Wax": 5,
+      "Oil": 1
+    }
+  },
+  {
+    "id": 21,
+    "title": "A Cart for the Café",
+    "level": "Steady",
+    "setup": "The café owner brings a cart lined with folded towels.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Mugs",
+        "lb": 3,
+        "text": "One crate of mugs weighs 3 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Cups",
+          "Jars",
+          "Jugs"
+        ],
+        "right": [
+          "Mugs",
+          "Mugs",
+          "Mugs"
+        ],
+        "text": "Cups + Jars + Jugs = Mugs + Mugs + Mugs"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Mugs"
+        ],
+        "right": [
+          "Cups",
+          "Cups",
+          "Cups"
+        ],
+        "text": "Mugs = Cups + Cups + Cups"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Mugs",
+          "Jars",
+          "Jars"
+        ],
+        "right": [
+          "Mugs",
+          "Mugs",
+          "Cups"
+        ],
+        "text": "Mugs + Jars + Jars = Mugs + Mugs + Cups"
+      }
+    ],
+    "order": [
+      "Cups",
+      "Jars",
+      "Jugs"
+    ],
+    "choices": {
+      "Cups": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "Jars": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "Jugs": [
+        1,
+        3,
+        6,
+        7
+      ]
+    },
+    "answer": {
+      "Mugs": 3,
+      "Cups": 1,
+      "Jars": 2,
+      "Jugs": 6
+    }
+  },
+  {
+    "id": 22,
+    "title": "The Cloth Merchant",
+    "level": "Steady",
+    "setup": "A roll of striped cloth shades the counter from the sun.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Flax",
+        "lb": 6,
+        "text": "One crate of flax weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Flax",
+          "Flax",
+          "Wool"
+        ],
+        "right": [
+          "Silk",
+          "Silk"
+        ],
+        "text": "Flax + Flax + Wool = Silk + Silk"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Wool",
+          "Wool",
+          "Wool"
+        ],
+        "right": [
+          "Flax",
+          "Flax"
+        ],
+        "text": "Wool + Wool + Wool = Flax + Flax"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Flax",
+          "Silk"
+        ],
+        "right": [
+          "Wool",
+          "Felt"
+        ],
+        "text": "Flax + Silk = Wool + Felt"
+      }
+    ],
+    "order": [
+      "Wool",
+      "Silk",
+      "Felt"
+    ],
+    "choices": {
+      "Wool": [
+        4,
+        5,
+        8,
+        9
+      ],
+      "Silk": [
+        7,
+        8,
+        10,
+        11
+      ],
+      "Felt": [
+        7,
+        9,
+        10,
+        12
+      ]
+    },
+    "answer": {
+      "Flax": 6,
+      "Wool": 4,
+      "Silk": 8,
+      "Felt": 10
+    }
+  },
+  {
+    "id": 23,
+    "title": "Under the Crane",
+    "level": "Steady",
+    "setup": "A crane lowers a sling of hardware onto the planks.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Iron",
+        "lb": 8,
+        "text": "One crate of iron weighs 8 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Iron",
+          "Iron",
+          "Iron"
+        ],
+        "right": [
+          "Zinc",
+          "Lead",
+          "Lead"
+        ],
+        "text": "Iron + Iron + Iron = Zinc + Lead + Lead"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Lead"
+        ],
+        "right": [
+          "Zinc",
+          "Zinc",
+          "Wire"
+        ],
+        "text": "Lead = Zinc + Zinc + Wire"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Iron"
+        ],
+        "right": [
+          "Zinc",
+          "Zinc"
+        ],
+        "text": "Iron = Zinc + Zinc"
+      }
+    ],
+    "order": [
+      "Zinc",
+      "Lead",
+      "Wire"
+    ],
+    "choices": {
+      "Zinc": [
+        2,
+        4,
+        7,
+        9
+      ],
+      "Lead": [
+        5,
+        6,
+        10,
+        12
+      ],
+      "Wire": [
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    "answer": {
+      "Iron": 8,
+      "Zinc": 4,
+      "Lead": 10,
+      "Wire": 2
+    }
+  },
+  {
+    "id": 24,
+    "title": "The Narrow Canal",
+    "level": "Steady",
+    "setup": "A barge edges through the stone arch toward the pantry.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Jam",
+        "lb": 3,
+        "text": "One crate of jam weighs 3 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Jam",
+          "Nuts",
+          "Nuts"
+        ],
+        "right": [
+          "Figs",
+          "Figs",
+          "Figs"
+        ],
+        "text": "Jam + Nuts + Nuts = Figs + Figs + Figs"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Nuts",
+          "Rice"
+        ],
+        "right": [
+          "Figs",
+          "Figs"
+        ],
+        "text": "Nuts + Rice = Figs + Figs"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Nuts"
+        ],
+        "right": [
+          "Jam",
+          "Jam"
+        ],
+        "text": "Nuts = Jam + Jam"
+      }
+    ],
+    "order": [
+      "Nuts",
+      "Figs",
+      "Rice"
+    ],
+    "choices": {
+      "Nuts": [
+        3,
+        4,
+        6,
+        11
+      ],
+      "Figs": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "Rice": [
+        1,
+        4,
+        6,
+        9
+      ]
+    },
+    "answer": {
+      "Jam": 3,
+      "Nuts": 6,
+      "Figs": 5,
+      "Rice": 4
+    }
+  },
+  {
+    "id": 25,
+    "title": "The Orange Pennant",
+    "level": "Steady",
+    "setup": "A bright pennant marks the stall with fresh greens.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Kale",
+        "lb": 4,
+        "text": "One crate of kale weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Kale",
+          "Kale",
+          "Kale"
+        ],
+        "right": [
+          "Leeks",
+          "Leeks"
+        ],
+        "text": "Kale + Kale + Kale = Leeks + Leeks"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Kale",
+          "Mint",
+          "Mint"
+        ],
+        "right": [
+          "Leeks"
+        ],
+        "text": "Kale + Mint + Mint = Leeks"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Leeks",
+          "Leeks",
+          "Mint"
+        ],
+        "right": [
+          "Kale",
+          "Kale",
+          "Peas"
+        ],
+        "text": "Leeks + Leeks + Mint = Kale + Kale + Peas"
+      }
+    ],
+    "order": [
+      "Leeks",
+      "Mint",
+      "Peas"
+    ],
+    "choices": {
+      "Leeks": [
+        4,
+        6,
+        9,
+        11
+      ],
+      "Mint": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "Peas": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    "answer": {
+      "Kale": 4,
+      "Leeks": 6,
+      "Mint": 1,
+      "Peas": 5
+    }
+  },
+  {
+    "id": 26,
+    "title": "Ink on the Ledger",
+    "level": "Steady",
+    "setup": "A drop of blue ink spreads across the clerk’s thumb.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Pens",
+        "lb": 6,
+        "text": "One crate of pens weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pads"
+        ],
+        "right": [
+          "Pens",
+          "Pens"
+        ],
+        "text": "Pads = Pens + Pens"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pens",
+          "Pads",
+          "Pads"
+        ],
+        "right": [
+          "Ink",
+          "Ink",
+          "Ink"
+        ],
+        "text": "Pens + Pads + Pads = Ink + Ink + Ink"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pens",
+          "Pens",
+          "Pens"
+        ],
+        "right": [
+          "Ink",
+          "Gum",
+          "Gum"
+        ],
+        "text": "Pens + Pens + Pens = Ink + Gum + Gum"
+      }
+    ],
+    "order": [
+      "Pads",
+      "Ink",
+      "Gum"
+    ],
+    "choices": {
+      "Pads": [
+        8,
+        10,
+        11,
+        12
+      ],
+      "Ink": [
+        5,
+        7,
+        10,
+        12
+      ],
+      "Gum": [
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "answer": {
+      "Pens": 6,
+      "Pads": 12,
+      "Ink": 10,
+      "Gum": 4
+    }
+  },
+  {
+    "id": 27,
+    "title": "By the Boat Shed",
+    "level": "Steady",
+    "setup": "The builder waves from the hull of a little skiff.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Oars",
+        "lb": 6,
+        "text": "One crate of oars weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Oars",
+          "Oars",
+          "Cork"
+        ],
+        "right": [
+          "Tar",
+          "Tar"
+        ],
+        "text": "Oars + Oars + Cork = Tar + Tar"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Cork",
+          "Tar",
+          "Tar"
+        ],
+        "right": [
+          "Rope",
+          "Rope"
+        ],
+        "text": "Cork + Tar + Tar = Rope + Rope"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Cork",
+          "Cork",
+          "Cork"
+        ],
+        "right": [
+          "Oars",
+          "Oars"
+        ],
+        "text": "Cork + Cork + Cork = Oars + Oars"
+      }
+    ],
+    "order": [
+      "Cork",
+      "Tar",
+      "Rope"
+    ],
+    "choices": {
+      "Cork": [
+        1,
+        4,
+        8,
+        9
+      ],
+      "Tar": [
+        6,
+        7,
+        8,
+        11
+      ],
+      "Rope": [
+        6,
+        8,
+        10,
+        11
+      ]
+    },
+    "answer": {
+      "Oars": 6,
+      "Cork": 4,
+      "Tar": 8,
+      "Rope": 10
+    }
+  },
+  {
+    "id": 28,
+    "title": "The Noon Crossing",
+    "level": "Steady",
+    "setup": "The ferry whistle sends a flock of gulls into the air.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Soap",
+        "lb": 1,
+        "text": "One crate of soap weighs 1 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Soap",
+          "Soap"
+        ],
+        "right": [
+          "Oil"
+        ],
+        "text": "Soap + Soap = Oil"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Tins",
+          "Tins"
+        ],
+        "right": [
+          "Oil",
+          "Wax",
+          "Wax"
+        ],
+        "text": "Tins + Tins = Oil + Wax + Wax"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Soap",
+          "Wax"
+        ],
+        "right": [
+          "Oil",
+          "Oil"
+        ],
+        "text": "Soap + Wax = Oil + Oil"
+      }
+    ],
+    "order": [
+      "Oil",
+      "Wax",
+      "Tins"
+    ],
+    "choices": {
+      "Oil": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Wax": [
+        3,
+        4,
+        7,
+        8
+      ],
+      "Tins": [
+        1,
+        4,
+        5,
+        7
+      ]
+    },
+    "answer": {
+      "Soap": 1,
+      "Oil": 2,
+      "Wax": 3,
+      "Tins": 4
+    }
+  },
+  {
+    "id": 29,
+    "title": "A Van from the Farm",
+    "level": "Stretch",
+    "setup": "A straw hat hangs from the mirror of the farm van.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Beets",
+        "lb": 4,
+        "text": "One crate of beets weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Beets",
+          "Beets",
+          "Beets"
+        ],
+        "right": [
+          "Leeks",
+          "Leeks"
+        ],
+        "text": "Beets + Beets + Beets = Leeks + Leeks"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Beets",
+          "Peas",
+          "Peas"
+        ],
+        "right": [
+          "Leeks",
+          "Leeks",
+          "Kale"
+        ],
+        "text": "Beets + Peas + Peas = Leeks + Leeks + Kale"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Leeks",
+          "Peas",
+          "Kale"
+        ],
+        "right": [
+          "Leeks",
+          "Leeks",
+          "Corn"
+        ],
+        "text": "Leeks + Peas + Kale = Leeks + Leeks + Corn"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Beets",
+          "Peas",
+          "Peas"
+        ],
+        "right": [
+          "Beets",
+          "Beets",
+          "Leeks"
+        ],
+        "text": "Beets + Peas + Peas = Beets + Beets + Leeks"
+      }
+    ],
+    "order": [
+      "Leeks",
+      "Peas",
+      "Kale",
+      "Corn"
+    ],
+    "choices": {
+      "Leeks": [
+        2,
+        6,
+        8,
+        9
+      ],
+      "Peas": [
+        3,
+        4,
+        5,
+        10
+      ],
+      "Kale": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "Corn": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    "answer": {
+      "Beets": 4,
+      "Leeks": 6,
+      "Peas": 5,
+      "Kale": 2,
+      "Corn": 1
+    }
+  },
+  {
+    "id": 30,
+    "title": "The Weaver’s Load",
+    "level": "Stretch",
+    "setup": "A weaver counts the bundles by the stripes on their ties.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Lace",
+        "lb": 12,
+        "text": "One crate of lace weighs 12 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Flax",
+          "Wool",
+          "Wool"
+        ],
+        "right": [
+          "Yarn",
+          "Yarn",
+          "Silk"
+        ],
+        "text": "Flax + Wool + Wool = Yarn + Yarn + Silk"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Yarn",
+          "Yarn",
+          "Flax"
+        ],
+        "right": [
+          "Silk"
+        ],
+        "text": "Yarn + Yarn + Flax = Silk"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Yarn",
+          "Yarn",
+          "Yarn"
+        ],
+        "right": [
+          "Lace"
+        ],
+        "text": "Yarn + Yarn + Yarn = Lace"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Silk",
+          "Silk"
+        ],
+        "right": [
+          "Lace",
+          "Yarn",
+          "Yarn"
+        ],
+        "text": "Silk + Silk = Lace + Yarn + Yarn"
+      }
+    ],
+    "order": [
+      "Yarn",
+      "Silk",
+      "Flax",
+      "Wool"
+    ],
+    "choices": {
+      "Yarn": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "Silk": [
+        5,
+        7,
+        8,
+        10
+      ],
+      "Flax": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "Wool": [
+        4,
+        5,
+        8,
+        12
+      ]
+    },
+    "answer": {
+      "Lace": 12,
+      "Yarn": 4,
+      "Silk": 10,
+      "Flax": 2,
+      "Wool": 8
+    }
+  },
+  {
+    "id": 31,
+    "title": "Afloat at Anchor",
+    "level": "Stretch",
+    "setup": "A skiff brings supplies from a ship anchored in the bay.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Tar",
+        "lb": 12,
+        "text": "One crate of tar weighs 12 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Rope",
+          "Rope",
+          "Rope"
+        ],
+        "right": [
+          "Tar",
+          "Oars",
+          "Oars"
+        ],
+        "text": "Rope + Rope + Rope = Tar + Oars + Oars"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Tar"
+        ],
+        "right": [
+          "Oars",
+          "Oars"
+        ],
+        "text": "Tar = Oars + Oars"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Oars",
+          "Oars",
+          "Oil"
+        ],
+        "right": [
+          "Rope",
+          "Rope"
+        ],
+        "text": "Oars + Oars + Oil = Rope + Rope"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Tar",
+          "Oil"
+        ],
+        "right": [
+          "Oars",
+          "Rope",
+          "Cork"
+        ],
+        "text": "Tar + Oil = Oars + Rope + Cork"
+      }
+    ],
+    "order": [
+      "Oars",
+      "Rope",
+      "Oil",
+      "Cork"
+    ],
+    "choices": {
+      "Oars": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "Rope": [
+        6,
+        8,
+        11,
+        12
+      ],
+      "Oil": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "Cork": [
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    "answer": {
+      "Tar": 12,
+      "Oars": 6,
+      "Rope": 8,
+      "Oil": 4,
+      "Cork": 2
+    }
+  },
+  {
+    "id": 32,
+    "title": "The Orchard Run",
+    "level": "Stretch",
+    "setup": "The fruit seller cuts a pear into thin slices to share.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Plums",
+        "lb": 4,
+        "text": "One crate of plums weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Figs",
+          "Kiwis",
+          "Kiwis"
+        ],
+        "right": [
+          "Plums",
+          "Pears",
+          "Limes"
+        ],
+        "text": "Figs + Kiwis + Kiwis = Plums + Pears + Limes"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Plums",
+          "Figs",
+          "Figs"
+        ],
+        "right": [
+          "Plums",
+          "Plums",
+          "Pears"
+        ],
+        "text": "Plums + Figs + Figs = Plums + Plums + Pears"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Plums",
+          "Plums",
+          "Plums"
+        ],
+        "right": [
+          "Pears",
+          "Pears"
+        ],
+        "text": "Plums + Plums + Plums = Pears + Pears"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Plums",
+          "Plums",
+          "Plums"
+        ],
+        "right": [
+          "Pears",
+          "Figs",
+          "Limes"
+        ],
+        "text": "Plums + Plums + Plums = Pears + Figs + Limes"
+      }
+    ],
+    "order": [
+      "Pears",
+      "Figs",
+      "Limes",
+      "Kiwis"
+    ],
+    "choices": {
+      "Pears": [
+        1,
+        6,
+        8,
+        9
+      ],
+      "Figs": [
+        5,
+        7,
+        9,
+        10
+      ],
+      "Limes": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "Kiwis": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    "answer": {
+      "Plums": 4,
+      "Pears": 6,
+      "Figs": 5,
+      "Limes": 1,
+      "Kiwis": 3
+    }
+  },
+  {
+    "id": 33,
+    "title": "A Pocket of Seeds",
+    "level": "Stretch",
+    "setup": "The grocer shakes a few grains from a coat pocket.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Rye",
+        "lb": 4,
+        "text": "One crate of rye weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Corn",
+          "Corn",
+          "Corn"
+        ],
+        "right": [
+          "Oats",
+          "Rice",
+          "Nuts"
+        ],
+        "text": "Corn + Corn + Corn = Oats + Rice + Nuts"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Rye",
+          "Rye",
+          "Rye"
+        ],
+        "right": [
+          "Rice",
+          "Corn",
+          "Corn"
+        ],
+        "text": "Rye + Rye + Rye = Rice + Corn + Corn"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Oats",
+          "Oats",
+          "Rice"
+        ],
+        "right": [
+          "Rye",
+          "Rye",
+          "Oats"
+        ],
+        "text": "Oats + Oats + Rice = Rye + Rye + Oats"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Rye"
+        ],
+        "right": [
+          "Oats",
+          "Oats"
+        ],
+        "text": "Rye = Oats + Oats"
+      }
+    ],
+    "order": [
+      "Oats",
+      "Rice",
+      "Corn",
+      "Nuts"
+    ],
+    "choices": {
+      "Oats": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "Rice": [
+        2,
+        6,
+        7,
+        9
+      ],
+      "Corn": [
+        1,
+        3,
+        5,
+        8
+      ],
+      "Nuts": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    "answer": {
+      "Rye": 4,
+      "Oats": 2,
+      "Rice": 6,
+      "Corn": 3,
+      "Nuts": 1
+    }
+  },
+  {
+    "id": 34,
+    "title": "A Shelf for Samples",
+    "level": "Stretch",
+    "setup": "A potter makes room for a new shape of jug.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Pots",
+        "lb": 4,
+        "text": "One crate of pots weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pots",
+          "Pots",
+          "Jugs"
+        ],
+        "right": [
+          "Clay",
+          "Clay",
+          "Clay"
+        ],
+        "text": "Pots + Pots + Jugs = Clay + Clay + Clay"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pots",
+          "Pots",
+          "Cups"
+        ],
+        "right": [
+          "Clay",
+          "Jugs"
+        ],
+        "text": "Pots + Pots + Cups = Clay + Jugs"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Mugs",
+          "Mugs"
+        ],
+        "right": [
+          "Clay",
+          "Jugs",
+          "Cups"
+        ],
+        "text": "Mugs + Mugs = Clay + Jugs + Cups"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Clay",
+          "Clay"
+        ],
+        "right": [
+          "Pots",
+          "Pots",
+          "Pots"
+        ],
+        "text": "Clay + Clay = Pots + Pots + Pots"
+      }
+    ],
+    "order": [
+      "Clay",
+      "Jugs",
+      "Cups",
+      "Mugs"
+    ],
+    "choices": {
+      "Clay": [
+        1,
+        6,
+        8,
+        9
+      ],
+      "Jugs": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "Cups": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "Mugs": [
+        7,
+        9,
+        11,
+        12
+      ]
+    },
+    "answer": {
+      "Pots": 4,
+      "Clay": 6,
+      "Jugs": 10,
+      "Cups": 8,
+      "Mugs": 12
+    }
+  },
+  {
+    "id": 35,
+    "title": "The Rivet Shop",
+    "level": "Stretch",
+    "setup": "A hammer swings twice and the last rivet is in place.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Zinc",
+        "lb": 4,
+        "text": "One crate of zinc weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Iron",
+          "Lead",
+          "Lead"
+        ],
+        "right": [
+          "Zinc",
+          "Zinc",
+          "Pins"
+        ],
+        "text": "Iron + Lead + Lead = Zinc + Zinc + Pins"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Zinc",
+          "Zinc",
+          "Wire"
+        ],
+        "right": [
+          "Wire",
+          "Wire",
+          "Iron"
+        ],
+        "text": "Zinc + Zinc + Wire = Wire + Wire + Iron"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Zinc",
+          "Zinc",
+          "Zinc"
+        ],
+        "right": [
+          "Wire",
+          "Wire"
+        ],
+        "text": "Zinc + Zinc + Zinc = Wire + Wire"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Iron",
+          "Iron",
+          "Lead"
+        ],
+        "right": [
+          "Wire",
+          "Wire"
+        ],
+        "text": "Iron + Iron + Lead = Wire + Wire"
+      }
+    ],
+    "order": [
+      "Wire",
+      "Iron",
+      "Lead",
+      "Pins"
+    ],
+    "choices": {
+      "Wire": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "Iron": [
+        1,
+        2,
+        5,
+        7
+      ],
+      "Lead": [
+        6,
+        7,
+        8,
+        12
+      ],
+      "Pins": [
+        5,
+        9,
+        10,
+        12
+      ]
+    },
+    "answer": {
+      "Zinc": 4,
+      "Wire": 6,
+      "Iron": 2,
+      "Lead": 8,
+      "Pins": 10
+    }
+  },
+  {
+    "id": 36,
+    "title": "The Packed Picnic",
+    "level": "Stretch",
+    "setup": "A checkered cloth flutters from the picnic basket.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Jars",
+        "lb": 6,
+        "text": "One crate of jars weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Jars",
+          "Jam",
+          "Jam"
+        ],
+        "right": [
+          "Jars",
+          "Jars",
+          "Cups"
+        ],
+        "text": "Jars + Jam + Jam = Jars + Jars + Cups"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Jars",
+          "Figs",
+          "Figs"
+        ],
+        "right": [
+          "Jars",
+          "Jam",
+          "Cups"
+        ],
+        "text": "Jars + Figs + Figs = Jars + Jam + Cups"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Jars",
+          "Jars"
+        ],
+        "right": [
+          "Jam",
+          "Jam",
+          "Jam"
+        ],
+        "text": "Jars + Jars = Jam + Jam + Jam"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Jam",
+          "Cups",
+          "Cups"
+        ],
+        "right": [
+          "Figs",
+          "Nuts"
+        ],
+        "text": "Jam + Cups + Cups = Figs + Nuts"
+      }
+    ],
+    "order": [
+      "Jam",
+      "Cups",
+      "Figs",
+      "Nuts"
+    ],
+    "choices": {
+      "Jam": [
+        2,
+        4,
+        8,
+        9
+      ],
+      "Cups": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "Figs": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "Nuts": [
+        2,
+        4,
+        5,
+        9
+      ]
+    },
+    "answer": {
+      "Jars": 6,
+      "Jam": 4,
+      "Cups": 2,
+      "Figs": 3,
+      "Nuts": 5
+    }
+  },
+  {
+    "id": 37,
+    "title": "A Change of Tide",
+    "level": "Stretch",
+    "setup": "One boat slips out as the next catches the turning tide.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Reeds",
+        "lb": 6,
+        "text": "One crate of reeds weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Flax",
+          "Cork",
+          "Dye"
+        ],
+        "right": [
+          "Reeds",
+          "Cane"
+        ],
+        "text": "Flax + Cork + Dye = Reeds + Cane"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Reeds",
+          "Cork",
+          "Cork"
+        ],
+        "right": [
+          "Flax",
+          "Flax"
+        ],
+        "text": "Reeds + Cork + Cork = Flax + Flax"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Reeds",
+          "Flax",
+          "Flax"
+        ],
+        "right": [
+          "Reeds",
+          "Reeds",
+          "Cane"
+        ],
+        "text": "Reeds + Flax + Flax = Reeds + Reeds + Cane"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Cane",
+          "Cane",
+          "Cane"
+        ],
+        "right": [
+          "Reeds"
+        ],
+        "text": "Cane + Cane + Cane = Reeds"
+      }
+    ],
+    "order": [
+      "Cane",
+      "Flax",
+      "Cork",
+      "Dye"
+    ],
+    "choices": {
+      "Cane": [
+        2,
+        5,
+        6,
+        7
+      ],
+      "Flax": [
+        2,
+        4,
+        6,
+        7
+      ],
+      "Cork": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Dye": [
+        3,
+        6,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "Reeds": 6,
+      "Cane": 2,
+      "Flax": 4,
+      "Cork": 1,
+      "Dye": 3
+    }
+  },
+  {
+    "id": 38,
+    "title": "A Lamp in the Loft",
+    "level": "Stretch",
+    "setup": "The clerk lights a lamp above the last stack of supplies.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Oil",
+        "lb": 4,
+        "text": "One crate of oil weighs 4 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Oil",
+          "Oil"
+        ],
+        "right": [
+          "Wax"
+        ],
+        "text": "Oil + Oil = Wax"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Wax",
+          "Tins",
+          "Tins"
+        ],
+        "right": [
+          "Oil",
+          "Oil",
+          "Soap"
+        ],
+        "text": "Wax + Tins + Tins = Oil + Oil + Soap"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Oil",
+          "Wax",
+          "Wax"
+        ],
+        "right": [
+          "Wax",
+          "Tins",
+          "Tins"
+        ],
+        "text": "Oil + Wax + Wax = Wax + Tins + Tins"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Wax",
+          "Tins",
+          "Lids"
+        ],
+        "right": [
+          "Oil",
+          "Soap"
+        ],
+        "text": "Wax + Tins + Lids = Oil + Soap"
+      }
+    ],
+    "order": [
+      "Wax",
+      "Tins",
+      "Soap",
+      "Lids"
+    ],
+    "choices": {
+      "Wax": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "Tins": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "Soap": [
+        7,
+        9,
+        10,
+        12
+      ],
+      "Lids": [
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    "answer": {
+      "Oil": 4,
+      "Wax": 8,
+      "Tins": 6,
+      "Soap": 12,
+      "Lids": 2
+    }
+  },
+  {
+    "id": 39,
+    "title": "The Lantern Ferry",
+    "level": "Stretch",
+    "setup": "Light spills from the cabin as the evening boat arrives.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Felt",
+        "lb": 6,
+        "text": "One crate of felt weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Wool",
+          "Yarn",
+          "Yarn"
+        ],
+        "right": [
+          "Felt",
+          "Felt",
+          "Felt"
+        ],
+        "text": "Wool + Yarn + Yarn = Felt + Felt + Felt"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Yarn",
+          "Yarn"
+        ],
+        "right": [
+          "Wool",
+          "Wool",
+          "Silk"
+        ],
+        "text": "Yarn + Yarn = Wool + Wool + Silk"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Yarn",
+          "Yarn",
+          "Dye"
+        ],
+        "right": [
+          "Felt",
+          "Wool",
+          "Silk"
+        ],
+        "text": "Yarn + Yarn + Dye = Felt + Wool + Silk"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Wool",
+          "Wool",
+          "Wool"
+        ],
+        "right": [
+          "Felt"
+        ],
+        "text": "Wool + Wool + Wool = Felt"
+      }
+    ],
+    "order": [
+      "Wool",
+      "Yarn",
+      "Silk",
+      "Dye"
+    ],
+    "choices": {
+      "Wool": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "Yarn": [
+        6,
+        8,
+        9,
+        12
+      ],
+      "Silk": [
+        8,
+        9,
+        11,
+        12
+      ],
+      "Dye": [
+        1,
+        4,
+        5,
+        8
+      ]
+    },
+    "answer": {
+      "Felt": 6,
+      "Wool": 2,
+      "Yarn": 8,
+      "Silk": 12,
+      "Dye": 4
+    }
+  },
+  {
+    "id": 40,
+    "title": "The Last Gull on the Rail",
+    "level": "Stretch",
+    "setup": "A gull settles on the empty rail beside the last delivery.",
+    "clues": [
+      {
+        "kind": "ticket",
+        "crate": "Mint",
+        "lb": 6,
+        "text": "One crate of mint weighs 6 lb."
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pears",
+          "Rice",
+          "Oil"
+        ],
+        "right": [
+          "Mint",
+          "Jars"
+        ],
+        "text": "Pears + Rice + Oil = Mint + Jars"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Mint",
+          "Mint"
+        ],
+        "right": [
+          "Pears",
+          "Pears",
+          "Pears"
+        ],
+        "text": "Mint + Mint = Pears + Pears + Pears"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pears",
+          "Pears",
+          "Pears"
+        ],
+        "right": [
+          "Mint",
+          "Rice",
+          "Rice"
+        ],
+        "text": "Pears + Pears + Pears = Mint + Rice + Rice"
+      },
+      {
+        "kind": "scale",
+        "left": [
+          "Pears",
+          "Rice",
+          "Rice"
+        ],
+        "right": [
+          "Mint",
+          "Rice",
+          "Oil"
+        ],
+        "text": "Pears + Rice + Rice = Mint + Rice + Oil"
+      }
+    ],
+    "order": [
+      "Pears",
+      "Rice",
+      "Oil",
+      "Jars"
+    ],
+    "choices": {
+      "Pears": [
+        4,
+        6,
+        7,
+        9
+      ],
+      "Rice": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "Oil": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "Jars": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    "answer": {
+      "Mint": 6,
+      "Pears": 4,
+      "Rice": 3,
+      "Oil": 1,
+      "Jars": 2
+    }
+  }
+]
