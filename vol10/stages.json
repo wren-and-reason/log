@@ -1,0 +1,2860 @@
+[
+  {
+    "id": 1,
+    "title": "Three Glass Birds",
+    "level": "Gentle",
+    "source": "Display sketch",
+    "reference": "A finch, a swan and a duck stood in a row on the mantel, one in each spot.",
+    "items": [
+      "Duck",
+      "Finch",
+      "Swan"
+    ],
+    "slots": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "clues": [
+      {
+        "text": "The finch stood to the left of the swan.",
+        "rule": [
+          "before",
+          "Finch",
+          "Swan"
+        ]
+      },
+      {
+        "text": "The duck stood to the right of the finch.",
+        "rule": [
+          "before",
+          "Finch",
+          "Duck"
+        ]
+      },
+      {
+        "text": "The swan occupied the center spot.",
+        "rule": [
+          "at",
+          "Swan",
+          2
+        ]
+      },
+      {
+        "text": "The finch was in the center.",
+        "rule": [
+          "at",
+          "Finch",
+          2
+        ]
+      }
+    ],
+    "hint": "Which two birds claim the same spot?",
+    "answer": {
+      "line": 4,
+      "order": [
+        "Finch",
+        "Swan",
+        "Duck"
+      ],
+      "explanation": "Either the finch or the swan has the wrong spot. With both other birds to its right, the finch must be on the left."
+    }
+  },
+  {
+    "id": 2,
+    "title": "Stubs from June",
+    "level": "Gentle",
+    "source": "Ticket stubs",
+    "reference": "The museum held one event each night on June 6, 7 and 8. The stubs list a reading, a concert and a film.",
+    "items": [
+      "Concert",
+      "Film",
+      "Reading"
+    ],
+    "slots": [
+      "June 6",
+      "June 7",
+      "June 8"
+    ],
+    "clues": [
+      {
+        "text": "The concert opened the series on June 6.",
+        "rule": [
+          "at",
+          "Concert",
+          1
+        ]
+      },
+      {
+        "text": "The film came before the reading.",
+        "rule": [
+          "before",
+          "Film",
+          "Reading"
+        ]
+      },
+      {
+        "text": "The reading wasn’t on June 8.",
+        "rule": [
+          "not_at",
+          "Reading",
+          3
+        ]
+      },
+      {
+        "text": "The concert took place after the film.",
+        "rule": [
+          "before",
+          "Film",
+          "Concert"
+        ]
+      }
+    ],
+    "hint": "Can the concert open the series if the film has to come before it?",
+    "answer": {
+      "line": 1,
+      "order": [
+        "Film",
+        "Reading",
+        "Concert"
+      ],
+      "explanation": "The two notes about the concert conflict. The reading has to follow the film and still avoid June 8. That puts the concert on June 8."
+    }
+  },
+  {
+    "id": 3,
+    "title": "The Brass Tags",
+    "level": "Gentle",
+    "source": "Key cabinet",
+    "reference": "Three hooks numbered 1 through 3 held the gate, attic and vault keys, one per hook.",
+    "items": [
+      "Attic",
+      "Gate",
+      "Vault"
+    ],
+    "slots": [
+      "Hook 1",
+      "Hook 2",
+      "Hook 3"
+    ],
+    "clues": [
+      {
+        "text": "The attic key had a lower hook number than the vault key.",
+        "rule": [
+          "before",
+          "Attic",
+          "Vault"
+        ]
+      },
+      {
+        "text": "The vault key wasn’t on hook 3.",
+        "rule": [
+          "not_at",
+          "Vault",
+          3
+        ]
+      },
+      {
+        "text": "The gate key hung on hook 1.",
+        "rule": [
+          "at",
+          "Gate",
+          1
+        ]
+      },
+      {
+        "text": "The gate key wasn’t on hook 1.",
+        "rule": [
+          "not_at",
+          "Gate",
+          1
+        ]
+      }
+    ],
+    "hint": "Set the two notes about the gate aside for a moment.",
+    "answer": {
+      "line": 3,
+      "order": [
+        "Attic",
+        "Vault",
+        "Gate"
+      ],
+      "explanation": "The two gate notes disagree. The vault key needs a lower number for the attic key and can’t take 3. It goes on 2, leaving hook 3 for the gate."
+    }
+  },
+  {
+    "id": 4,
+    "title": "A Box of Negatives",
+    "level": "Gentle",
+    "source": "Film sleeve",
+    "reference": "The first three frames show a barn, a canoe and a mill, once each.",
+    "items": [
+      "Barn",
+      "Canoe",
+      "Mill"
+    ],
+    "slots": [
+      "Frame 1",
+      "Frame 2",
+      "Frame 3"
+    ],
+    "clues": [
+      {
+        "text": "The barn appears after the canoe.",
+        "rule": [
+          "before",
+          "Canoe",
+          "Barn"
+        ]
+      },
+      {
+        "text": "The canoe fills the third frame.",
+        "rule": [
+          "at",
+          "Canoe",
+          3
+        ]
+      },
+      {
+        "text": "The barn appears before the mill.",
+        "rule": [
+          "before",
+          "Barn",
+          "Mill"
+        ]
+      },
+      {
+        "text": "The canoe appears before the mill.",
+        "rule": [
+          "before",
+          "Canoe",
+          "Mill"
+        ]
+      }
+    ],
+    "hint": "Count how many other frames would have to follow the canoe.",
+    "answer": {
+      "line": 2,
+      "order": [
+        "Canoe",
+        "Barn",
+        "Mill"
+      ],
+      "explanation": "Putting the canoe last would contradict two other notes. It comes first, with the barn between it and the mill."
+    }
+  },
+  {
+    "id": 5,
+    "title": "Three Names in Ink",
+    "level": "Gentle",
+    "source": "Signature page",
+    "reference": "Lea, Nell and Hugh each signed one of the first three lines.",
+    "items": [
+      "Hugh",
+      "Lea",
+      "Nell"
+    ],
+    "slots": [
+      "Line 1",
+      "Line 2",
+      "Line 3"
+    ],
+    "clues": [
+      {
+        "text": "Hugh signed above Nell.",
+        "rule": [
+          "before",
+          "Hugh",
+          "Nell"
+        ]
+      },
+      {
+        "text": "Lea skipped the first line.",
+        "rule": [
+          "not_at",
+          "Lea",
+          1
+        ]
+      },
+      {
+        "text": "Nell signed the second line.",
+        "rule": [
+          "at",
+          "Nell",
+          2
+        ]
+      },
+      {
+        "text": "Lea signed the top line.",
+        "rule": [
+          "at",
+          "Lea",
+          1
+        ]
+      }
+    ],
+    "hint": "Two notes disagree about Lea. Where must Hugh sign?",
+    "answer": {
+      "line": 4,
+      "order": [
+        "Hugh",
+        "Nell",
+        "Lea"
+      ],
+      "explanation": "One note about Lea is false. Nell takes the middle line, so Hugh goes above her. Lea signed line 3."
+    }
+  },
+  {
+    "id": 6,
+    "title": "A Row of Fans",
+    "level": "Gentle",
+    "source": "Case inventory",
+    "reference": "Three fans, one each of silk, lace and paper, filled cases 4, 5 and 6, one per case.",
+    "items": [
+      "Lace",
+      "Paper",
+      "Silk"
+    ],
+    "slots": [
+      "Case 4",
+      "Case 5",
+      "Case 6"
+    ],
+    "clues": [
+      {
+        "text": "The lace fan wasn’t in case 6.",
+        "rule": [
+          "not_at",
+          "Lace",
+          3
+        ]
+      },
+      {
+        "text": "The silk fan’s case number was one higher than the paper fan’s.",
+        "rule": [
+          "immediately_before",
+          "Paper",
+          "Silk"
+        ]
+      },
+      {
+        "text": "The paper fan was in case 4.",
+        "rule": [
+          "at",
+          "Paper",
+          1
+        ]
+      },
+      {
+        "text": "The paper fan wasn’t in case 4.",
+        "rule": [
+          "not_at",
+          "Paper",
+          1
+        ]
+      }
+    ],
+    "hint": "What happens to the lace fan if paper takes case 4?",
+    "answer": {
+      "line": 3,
+      "order": [
+        "Lace",
+        "Paper",
+        "Silk"
+      ],
+      "explanation": "One paper note must be wrong. Starting with paper in case 4 would put silk in 5 and lace in 6, a second error. Paper goes in case 5."
+    }
+  },
+  {
+    "id": 7,
+    "title": "Bell Foundry Gifts",
+    "level": "Gentle",
+    "source": "Gift ledger",
+    "reference": "The foundry gave a mold, a clapper and a bell in 1920, 1921 and 1922, one gift per year.",
+    "items": [
+      "Bell",
+      "Clapper",
+      "Mold"
+    ],
+    "slots": [
+      "1920",
+      "1921",
+      "1922"
+    ],
+    "clues": [
+      {
+        "text": "The bell arrived in 1920.",
+        "rule": [
+          "at",
+          "Bell",
+          1
+        ]
+      },
+      {
+        "text": "The clapper didn’t arrive in 1921.",
+        "rule": [
+          "not_at",
+          "Clapper",
+          2
+        ]
+      },
+      {
+        "text": "The mold arrived before the bell.",
+        "rule": [
+          "before",
+          "Mold",
+          "Bell"
+        ]
+      },
+      {
+        "text": "The clapper came a year after the bell.",
+        "rule": [
+          "immediately_before",
+          "Bell",
+          "Clapper"
+        ]
+      }
+    ],
+    "hint": "A gift that follows another one can’t be first.",
+    "answer": {
+      "line": 1,
+      "order": [
+        "Mold",
+        "Bell",
+        "Clapper"
+      ],
+      "explanation": "The bell’s 1920 date clashes with the earlier mold. If the bell came in 1920, the clapper would also break its date rule. The bell arrived in 1921."
+    }
+  },
+  {
+    "id": 8,
+    "title": "Three Postmarks",
+    "level": "Gentle",
+    "source": "Postmarks",
+    "reference": "The letters from Kent, Dover and York bear three different dates, March 1, 2 and 3.",
+    "items": [
+      "Dover",
+      "Kent",
+      "York"
+    ],
+    "slots": [
+      "March 1",
+      "March 2",
+      "March 3"
+    ],
+    "clues": [
+      {
+        "text": "The Dover letter was mailed the day after the Kent letter.",
+        "rule": [
+          "immediately_before",
+          "Kent",
+          "Dover"
+        ]
+      },
+      {
+        "text": "The York letter bears a March 2 postmark.",
+        "rule": [
+          "at",
+          "York",
+          2
+        ]
+      },
+      {
+        "text": "York’s letter was mailed before Kent’s.",
+        "rule": [
+          "before",
+          "York",
+          "Kent"
+        ]
+      },
+      {
+        "text": "York’s letter went out before Dover’s.",
+        "rule": [
+          "before",
+          "York",
+          "Dover"
+        ]
+      }
+    ],
+    "hint": "Try placing the Kent and Dover letters together.",
+    "answer": {
+      "line": 2,
+      "order": [
+        "York",
+        "Kent",
+        "Dover"
+      ],
+      "explanation": "York in the middle conflicts with at least one of the two earlier-than notes. It also leaves both ends for Kent and Dover, who need consecutive days. York’s date was March 1."
+    }
+  },
+  {
+    "id": 9,
+    "title": "The Ticket Punches",
+    "level": "Gentle",
+    "source": "Loan book",
+    "reference": "Three stations borrowed the same ticket punch for one month each. The loans covered May, June and July.",
+    "items": [
+      "Ash",
+      "Elm",
+      "Oak"
+    ],
+    "slots": [
+      "May",
+      "June",
+      "July"
+    ],
+    "clues": [
+      {
+        "text": "Ash had the punch the month after Elm.",
+        "rule": [
+          "immediately_before",
+          "Elm",
+          "Ash"
+        ]
+      },
+      {
+        "text": "Ash didn’t have it in June.",
+        "rule": [
+          "not_at",
+          "Ash",
+          2
+        ]
+      },
+      {
+        "text": "The Oak loan ended just before the Ash loan began.",
+        "rule": [
+          "immediately_before",
+          "Oak",
+          "Ash"
+        ]
+      },
+      {
+        "text": "Oak borrowed the punch before Elm.",
+        "rule": [
+          "before",
+          "Oak",
+          "Elm"
+        ]
+      }
+    ],
+    "hint": "Which two stations are both supposed to come right before Ash?",
+    "answer": {
+      "line": 3,
+      "order": [
+        "Oak",
+        "Elm",
+        "Ash"
+      ],
+      "explanation": "One of the two claims about the preceding month must be wrong. Ash can’t be first or second. Oak comes before Elm, so Elm held the punch just before Ash."
+    }
+  },
+  {
+    "id": 10,
+    "title": "Parcel Labels",
+    "level": "Gentle",
+    "source": "Mail log",
+    "reference": "Three parcels from the coast, the hills and the valley arrived on April 7, 8 and 9, one per day.",
+    "items": [
+      "Coast",
+      "Hills",
+      "Valley"
+    ],
+    "slots": [
+      "April 7",
+      "April 8",
+      "April 9"
+    ],
+    "clues": [
+      {
+        "text": "The valley parcel missed the first delivery on April 7.",
+        "rule": [
+          "not_at",
+          "Valley",
+          1
+        ]
+      },
+      {
+        "text": "The coastal parcel didn’t arrive on April 9.",
+        "rule": [
+          "not_at",
+          "Coast",
+          3
+        ]
+      },
+      {
+        "text": "The coastal parcel arrived a day after the parcel from the hills.",
+        "rule": [
+          "immediately_before",
+          "Hills",
+          "Coast"
+        ]
+      },
+      {
+        "text": "The coastal parcel arrived a day after the valley parcel.",
+        "rule": [
+          "immediately_before",
+          "Valley",
+          "Coast"
+        ]
+      }
+    ],
+    "hint": "Which two claims put parcels on the very same day?",
+    "answer": {
+      "line": 4,
+      "order": [
+        "Hills",
+        "Coast",
+        "Valley"
+      ],
+      "explanation": "The coastal parcel can’t arrive one day after two different deliveries. It has to arrive second, on April 8. Only the parcel from the hills could arrive on April 7."
+    }
+  },
+  {
+    "id": 11,
+    "title": "The Brass Telescope",
+    "level": "Gentle",
+    "source": "Exhibit schedule",
+    "reference": "The Blue, Red and Gold Rooms each displayed the telescope for one month. It went to a different room each month from July through September.",
+    "items": [
+      "Blue",
+      "Gold",
+      "Red"
+    ],
+    "slots": [
+      "July",
+      "August",
+      "September"
+    ],
+    "clues": [
+      {
+        "text": "The Blue Room’s turn came the month after the Red Room’s.",
+        "rule": [
+          "immediately_before",
+          "Red",
+          "Blue"
+        ]
+      },
+      {
+        "text": "The Red Room didn’t host it in July.",
+        "rule": [
+          "not_at",
+          "Red",
+          1
+        ]
+      },
+      {
+        "text": "The Blue Room didn’t host it in September.",
+        "rule": [
+          "not_at",
+          "Blue",
+          3
+        ]
+      },
+      {
+        "text": "The Gold Room displayed it in August.",
+        "rule": [
+          "at",
+          "Gold",
+          2
+        ]
+      }
+    ],
+    "hint": "Try fitting two consecutive months around August.",
+    "answer": {
+      "line": 1,
+      "order": [
+        "Blue",
+        "Gold",
+        "Red"
+      ],
+      "explanation": "The Gold Room in August rules out consecutive turns for Red and Blue. Putting Red before Blue in consecutive months would also force Red into July or Blue into September. Blue came first and Red last."
+    }
+  },
+  {
+    "id": 12,
+    "title": "Miners’ Pickaxes",
+    "level": "Gentle",
+    "source": "Catalog numbers",
+    "reference": "Three pickaxes from shafts 2, 5 and 9 received catalog numbers 31, 32 and 33 in some order, one each.",
+    "items": [
+      "Shaft 2",
+      "Shaft 5",
+      "Shaft 9"
+    ],
+    "slots": [
+      "No. 31",
+      "No. 32",
+      "No. 33"
+    ],
+    "clues": [
+      {
+        "text": "The pickaxe from shaft 2 was number 33.",
+        "rule": [
+          "at",
+          "Shaft 2",
+          3
+        ]
+      },
+      {
+        "text": "Shaft 2’s pickaxe had a lower number than shaft 5’s.",
+        "rule": [
+          "before",
+          "Shaft 2",
+          "Shaft 5"
+        ]
+      },
+      {
+        "text": "Shaft 5’s pickaxe wasn’t number 32.",
+        "rule": [
+          "not_at",
+          "Shaft 5",
+          2
+        ]
+      },
+      {
+        "text": "The pickaxe from shaft 5 had a lower catalog number than the one from shaft 9.",
+        "rule": [
+          "before",
+          "Shaft 5",
+          "Shaft 9"
+        ]
+      }
+    ],
+    "hint": "Test the note about number 33 against the two comparisons.",
+    "answer": {
+      "line": 2,
+      "order": [
+        "Shaft 5",
+        "Shaft 9",
+        "Shaft 2"
+      ],
+      "explanation": "Shaft 2 can’t have both the highest number and a lower number than shaft 5. In the latter case, shaft 5 would fall between shafts 2 and 9, breaking its rule about 32. Shaft 2 had the higher number."
+    }
+  },
+  {
+    "id": 13,
+    "title": "The Wax Cylinders",
+    "level": "Gentle",
+    "source": "Listening log",
+    "reference": "The curator played three recordings once each, in three consecutive slots. They captured rain, a whistle and a lullaby.",
+    "items": [
+      "Lullaby",
+      "Rain",
+      "Whistle"
+    ],
+    "slots": [
+      "First",
+      "Second",
+      "Third"
+    ],
+    "clues": [
+      {
+        "text": "The whistle sounded before the lullaby.",
+        "rule": [
+          "before",
+          "Whistle",
+          "Lullaby"
+        ]
+      },
+      {
+        "text": "The lullaby played second.",
+        "rule": [
+          "at",
+          "Lullaby",
+          2
+        ]
+      },
+      {
+        "text": "The whistle came immediately after the rain.",
+        "rule": [
+          "immediately_before",
+          "Rain",
+          "Whistle"
+        ]
+      },
+      {
+        "text": "Rain wasn’t the first sound.",
+        "rule": [
+          "not_at",
+          "Rain",
+          1
+        ]
+      }
+    ],
+    "hint": "Can a pair of consecutive sounds fit on either side of the lullaby?",
+    "answer": {
+      "line": 3,
+      "order": [
+        "Whistle",
+        "Lullaby",
+        "Rain"
+      ],
+      "explanation": "The middle lullaby and the rain–whistle pair can’t both fit. For the pair to fit without rain coming first, the whistle would come last, after the lullaby. The whistle played first."
+    }
+  },
+  {
+    "id": 14,
+    "title": "Portrait Loans",
+    "level": "Gentle",
+    "source": "Loan receipts",
+    "reference": "The portrait went to three libraries, one each in 1946, 1947 and 1948. The receipts list Brook, Pine and Glen.",
+    "items": [
+      "Brook",
+      "Glen",
+      "Pine"
+    ],
+    "slots": [
+      "1946",
+      "1947",
+      "1948"
+    ],
+    "clues": [
+      {
+        "text": "Glen borrowed it the year after Brook.",
+        "rule": [
+          "immediately_before",
+          "Brook",
+          "Glen"
+        ]
+      },
+      {
+        "text": "Brook didn’t borrow it in 1946.",
+        "rule": [
+          "not_at",
+          "Brook",
+          1
+        ]
+      },
+      {
+        "text": "Pine didn’t borrow the portrait in 1948.",
+        "rule": [
+          "not_at",
+          "Pine",
+          3
+        ]
+      },
+      {
+        "text": "Pine borrowed it the year after Brook.",
+        "rule": [
+          "immediately_before",
+          "Brook",
+          "Pine"
+        ]
+      }
+    ],
+    "hint": "Where can the Brook–Pine pair fit if Brook can’t go first?",
+    "answer": {
+      "line": 4,
+      "order": [
+        "Pine",
+        "Brook",
+        "Glen"
+      ],
+      "explanation": "Glen and Pine can’t both follow Brook by one year. Brook must be in 1947. Since Pine can’t take 1948, it borrowed the portrait a year before Brook."
+    }
+  },
+  {
+    "id": 15,
+    "title": "The Seed Drawers",
+    "level": "Steady",
+    "source": "Cabinet plan",
+    "reference": "Four sample packets occupy drawers 1 through 4, one per drawer. The labels read dill, mint, sage and flax.",
+    "items": [
+      "Dill",
+      "Flax",
+      "Mint",
+      "Sage"
+    ],
+    "slots": [
+      "Drawer 1",
+      "Drawer 2",
+      "Drawer 3",
+      "Drawer 4"
+    ],
+    "clues": [
+      {
+        "text": "Sage is in drawer 1.",
+        "rule": [
+          "at",
+          "Sage",
+          1
+        ]
+      },
+      {
+        "text": "Dill is in drawer 3.",
+        "rule": [
+          "at",
+          "Dill",
+          3
+        ]
+      },
+      {
+        "text": "Sage and flax have consecutive drawer numbers.",
+        "rule": [
+          "adjacent",
+          "Sage",
+          "Flax"
+        ]
+      },
+      {
+        "text": "Mint’s drawer number is one higher than flax’s.",
+        "rule": [
+          "immediately_before",
+          "Flax",
+          "Mint"
+        ]
+      },
+      {
+        "text": "Flax and dill are not in consecutive drawers.",
+        "rule": [
+          "apart",
+          "Flax",
+          "Dill"
+        ]
+      }
+    ],
+    "hint": "If dill is in drawer 3, which drawer would flax need to avoid its neighbors?",
+    "answer": {
+      "line": 2,
+      "order": [
+        "Sage",
+        "Flax",
+        "Mint",
+        "Dill"
+      ],
+      "explanation": "With dill in 3, only drawer 1 would leave a gap between dill and flax. Sage also claims 1. Either way, sage and mint would both need to be next to flax, which is impossible with dill in 3. Dill belongs in drawer 4."
+    }
+  },
+  {
+    "id": 16,
+    "title": "Pins in a Tray",
+    "level": "Steady",
+    "source": "Jeweler’s sketch",
+    "reference": "The lily, fern, rose and ivy pins lay in a single row, one to a slot. Read the tray from left to right.",
+    "items": [
+      "Fern",
+      "Ivy",
+      "Lily",
+      "Rose"
+    ],
+    "slots": [
+      "Slot 1",
+      "Slot 2",
+      "Slot 3",
+      "Slot 4"
+    ],
+    "clues": [
+      {
+        "text": "The ivy pin lay next to the fern.",
+        "rule": [
+          "adjacent",
+          "Ivy",
+          "Fern"
+        ]
+      },
+      {
+        "text": "The lily lay just to the right of the rose.",
+        "rule": [
+          "immediately_before",
+          "Rose",
+          "Lily"
+        ]
+      },
+      {
+        "text": "The rose wasn’t at the left end.",
+        "rule": [
+          "not_at",
+          "Rose",
+          1
+        ]
+      },
+      {
+        "text": "The fern and the rose were neighbors.",
+        "rule": [
+          "adjacent",
+          "Fern",
+          "Rose"
+        ]
+      },
+      {
+        "text": "The lily lay immediately to the right of the ivy pin.",
+        "rule": [
+          "immediately_before",
+          "Ivy",
+          "Lily"
+        ]
+      }
+    ],
+    "hint": "Which pin could be the lily’s one neighbor on the left?",
+    "answer": {
+      "line": 5,
+      "order": [
+        "Ivy",
+        "Fern",
+        "Rose",
+        "Lily"
+      ],
+      "explanation": "The two claims about the lily’s left neighbor disagree. If ivy were there, the row would run rose, fern, ivy, lily. That puts the rose at the left end. The lily followed the rose."
+    }
+  },
+  {
+    "id": 17,
+    "title": "The Listening Booth",
+    "level": "Steady",
+    "source": "Broadcast log",
+    "reference": "The booth played one interview each hour from 1 to 4 p.m. The speakers were a baker, a diver, a dancer and a pilot.",
+    "items": [
+      "Baker",
+      "Dancer",
+      "Diver",
+      "Pilot"
+    ],
+    "slots": [
+      "1 p.m.",
+      "2 p.m.",
+      "3 p.m.",
+      "4 p.m."
+    ],
+    "clues": [
+      {
+        "text": "The dancer spoke at 4 p.m.",
+        "rule": [
+          "at",
+          "Dancer",
+          4
+        ]
+      },
+      {
+        "text": "The pilot wasn’t on at 3 p.m.",
+        "rule": [
+          "not_at",
+          "Pilot",
+          3
+        ]
+      },
+      {
+        "text": "The baker came on an hour after the diver.",
+        "rule": [
+          "immediately_before",
+          "Diver",
+          "Baker"
+        ]
+      },
+      {
+        "text": "The dancer spoke before the pilot.",
+        "rule": [
+          "before",
+          "Dancer",
+          "Pilot"
+        ]
+      },
+      {
+        "text": "The baker and pilot had consecutive time slots.",
+        "rule": [
+          "adjacent",
+          "Baker",
+          "Pilot"
+        ]
+      }
+    ],
+    "hint": "If the dancer closed the program, where could the pilot fit?",
+    "answer": {
+      "line": 1,
+      "order": [
+        "Dancer",
+        "Diver",
+        "Baker",
+        "Pilot"
+      ],
+      "explanation": "A dancer at 4 p.m. can’t speak before the pilot. That leaves only one way to keep the diver and baker together, in that order, with the pilot beside the baker. The pilot would be on at 3 p.m., a second error. The dancer spoke at 1 p.m."
+    }
+  },
+  {
+    "id": 18,
+    "title": "Volumes in Calfskin",
+    "level": "Steady",
+    "source": "Bindery slip",
+    "reference": "Four books came back from the bindery, one each Monday through Thursday. The slip lists a diary, a lexicon, an atlas and a hymnal.",
+    "items": [
+      "Atlas",
+      "Diary",
+      "Hymnal",
+      "Lexicon"
+    ],
+    "slots": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "clues": [
+      {
+        "text": "The diary and lexicon arrived on consecutive days.",
+        "rule": [
+          "adjacent",
+          "Diary",
+          "Lexicon"
+        ]
+      },
+      {
+        "text": "The atlas came on Tuesday.",
+        "rule": [
+          "at",
+          "Atlas",
+          2
+        ]
+      },
+      {
+        "text": "The hymnal came two days after the diary.",
+        "rule": [
+          "two_before",
+          "Diary",
+          "Hymnal"
+        ]
+      },
+      {
+        "text": "The lexicon came two days after the atlas.",
+        "rule": [
+          "two_before",
+          "Atlas",
+          "Lexicon"
+        ]
+      },
+      {
+        "text": "The hymnal and lexicon didn’t arrive on consecutive days.",
+        "rule": [
+          "apart",
+          "Hymnal",
+          "Lexicon"
+        ]
+      }
+    ],
+    "hint": "If the atlas arrived on Tuesday, what dates are left for the diary and hymnal?",
+    "answer": {
+      "line": 3,
+      "order": [
+        "Hymnal",
+        "Atlas",
+        "Diary",
+        "Lexicon"
+      ],
+      "explanation": "A diary on Monday and hymnal on Wednesday leave the lexicon next to the hymnal. A diary on Tuesday and hymnal on Thursday displace the atlas. Either way, with the lexicon two days after the atlas, a second note fails. The hymnal came two days before the diary."
+    }
+  },
+  {
+    "id": 19,
+    "title": "Ink on Linen",
+    "level": "Steady",
+    "source": "Order book",
+    "reference": "The workshop printed four patterns in four straight years, from 1931 through 1934. The designs were waves, bells, reeds and stars, one per year.",
+    "items": [
+      "Bells",
+      "Reeds",
+      "Stars",
+      "Waves"
+    ],
+    "slots": [
+      "1931",
+      "1932",
+      "1933",
+      "1934"
+    ],
+    "clues": [
+      {
+        "text": "The stars predated the reeds.",
+        "rule": [
+          "before",
+          "Stars",
+          "Reeds"
+        ]
+      },
+      {
+        "text": "The waves came two years after the bells.",
+        "rule": [
+          "two_before",
+          "Bells",
+          "Waves"
+        ]
+      },
+      {
+        "text": "The reeds weren’t printed in 1933.",
+        "rule": [
+          "not_at",
+          "Reeds",
+          3
+        ]
+      },
+      {
+        "text": "The reeds appeared before the bells.",
+        "rule": [
+          "before",
+          "Reeds",
+          "Bells"
+        ]
+      },
+      {
+        "text": "The waves appeared before the reeds.",
+        "rule": [
+          "before",
+          "Waves",
+          "Reeds"
+        ]
+      }
+    ],
+    "hint": "What does a two-year gap do to the possible years for the bells?",
+    "answer": {
+      "line": 4,
+      "order": [
+        "Bells",
+        "Stars",
+        "Waves",
+        "Reeds"
+      ],
+      "explanation": "Reeds before bells would force reeds ahead of waves or require dropping the two-year gap. With the gap, reeds must come first, before stars too. Without it, reeds would need to follow waves and stars but precede bells, taking the excluded year. Reeds came last."
+    }
+  },
+  {
+    "id": 20,
+    "title": "The Bell Tower Clock",
+    "level": "Steady",
+    "source": "Repair log",
+    "reference": "Four parts were replaced, one each in 1901, 1902, 1903 and 1904. They were the dial, spring, hammer and chain.",
+    "items": [
+      "Chain",
+      "Dial",
+      "Hammer",
+      "Spring"
+    ],
+    "slots": [
+      "1901",
+      "1902",
+      "1903",
+      "1904"
+    ],
+    "clues": [
+      {
+        "text": "The spring was replaced before the chain.",
+        "rule": [
+          "before",
+          "Spring",
+          "Chain"
+        ]
+      },
+      {
+        "text": "The new spring went in during 1903.",
+        "rule": [
+          "at",
+          "Spring",
+          3
+        ]
+      },
+      {
+        "text": "The dial was replaced before the chain.",
+        "rule": [
+          "before",
+          "Dial",
+          "Chain"
+        ]
+      },
+      {
+        "text": "The hammer was replaced in 1904.",
+        "rule": [
+          "at",
+          "Hammer",
+          4
+        ]
+      },
+      {
+        "text": "The hammer was replaced two years after the dial.",
+        "rule": [
+          "two_before",
+          "Dial",
+          "Hammer"
+        ]
+      }
+    ],
+    "hint": "Try putting the spring in 1903. What would have to happen in 1904?",
+    "answer": {
+      "line": 2,
+      "order": [
+        "Spring",
+        "Dial",
+        "Chain",
+        "Hammer"
+      ],
+      "explanation": "If the spring went in during 1903 and the chain followed, the hammer would lose 1904. It couldn’t fit two years after the dial either. Keeping the hammer in 1904 leaves 1902 for the dial and 1901 for the chain, too early. The spring went in during 1901."
+    }
+  },
+  {
+    "id": 21,
+    "title": "The Survey Crew",
+    "level": "Steady",
+    "source": "Field notes",
+    "reference": "Four surveyors each filled one notebook. The covers have numbers 7 through 10 and the name of Ellis, May, Cole or Tran.",
+    "items": [
+      "Cole",
+      "Ellis",
+      "May",
+      "Tran"
+    ],
+    "slots": [
+      "No. 7",
+      "No. 8",
+      "No. 9",
+      "No. 10"
+    ],
+    "clues": [
+      {
+        "text": "May’s and Ellis’s numbers differed by two.",
+        "rule": [
+          "two_apart",
+          "May",
+          "Ellis"
+        ]
+      },
+      {
+        "text": "May’s number was one higher than Cole’s.",
+        "rule": [
+          "immediately_before",
+          "Cole",
+          "May"
+        ]
+      },
+      {
+        "text": "Cole and Ellis didn’t use consecutive numbers.",
+        "rule": [
+          "apart",
+          "Cole",
+          "Ellis"
+        ]
+      },
+      {
+        "text": "Cole used number 7.",
+        "rule": [
+          "at",
+          "Cole",
+          1
+        ]
+      },
+      {
+        "text": "May’s number was one higher than Tran’s.",
+        "rule": [
+          "immediately_before",
+          "Tran",
+          "May"
+        ]
+      }
+    ],
+    "hint": "Only one notebook could carry the number just below May’s.",
+    "answer": {
+      "line": 5,
+      "order": [
+        "Cole",
+        "May",
+        "Tran",
+        "Ellis"
+      ],
+      "explanation": "Two surveyors claim the number just below May’s. Cole has 7, ruling out 8 for Ellis. The gap of two can’t use 7, so it must run from 8 to 10. That gives May 8 and Ellis 10. May followed Cole."
+    }
+  },
+  {
+    "id": 22,
+    "title": "Night at the Observatory",
+    "level": "Steady",
+    "source": "Visitor register",
+    "reference": "Four clubs visited on different nights, August 10 through 13. The entries name Delta, Hale, Vega and Luna.",
+    "items": [
+      "Delta",
+      "Hale",
+      "Luna",
+      "Vega"
+    ],
+    "slots": [
+      "Aug 10",
+      "Aug 11",
+      "Aug 12",
+      "Aug 13"
+    ],
+    "clues": [
+      {
+        "text": "Luna didn’t visit on August 10.",
+        "rule": [
+          "not_at",
+          "Luna",
+          1
+        ]
+      },
+      {
+        "text": "Delta visited the night after Hale.",
+        "rule": [
+          "immediately_before",
+          "Hale",
+          "Delta"
+        ]
+      },
+      {
+        "text": "Two days separated the dates for Hale and Luna.",
+        "rule": [
+          "two_apart",
+          "Hale",
+          "Luna"
+        ]
+      },
+      {
+        "text": "The dates for Vega and Hale differed by two days.",
+        "rule": [
+          "two_apart",
+          "Vega",
+          "Hale"
+        ]
+      },
+      {
+        "text": "Delta visited on August 12.",
+        "rule": [
+          "at",
+          "Delta",
+          3
+        ]
+      }
+    ],
+    "hint": "Can two clubs each be two days away from Hale in a four-day span?",
+    "answer": {
+      "line": 4,
+      "order": [
+        "Vega",
+        "Hale",
+        "Delta",
+        "Luna"
+      ],
+      "explanation": "Only one club can be two days from Hale. If it were Vega, Delta’s date would leave August 10 for Luna. Instead Hale visited on the 11th, just one day after Vega."
+    }
+  },
+  {
+    "id": 23,
+    "title": "Pewter Measures",
+    "level": "Steady",
+    "source": "Gift receipts",
+    "reference": "Four donors each gave a measure in a different year, from 1953 through 1956. The names are Finch, Rios, Kerr and Lowe.",
+    "items": [
+      "Finch",
+      "Kerr",
+      "Lowe",
+      "Rios"
+    ],
+    "slots": [
+      "1953",
+      "1954",
+      "1955",
+      "1956"
+    ],
+    "clues": [
+      {
+        "text": "Finch donated two years after Kerr.",
+        "rule": [
+          "two_before",
+          "Kerr",
+          "Finch"
+        ]
+      },
+      {
+        "text": "Kerr’s gift wasn’t from 1954.",
+        "rule": [
+          "not_at",
+          "Kerr",
+          2
+        ]
+      },
+      {
+        "text": "Rios and Finch donated in consecutive years.",
+        "rule": [
+          "adjacent",
+          "Rios",
+          "Finch"
+        ]
+      },
+      {
+        "text": "Lowe donated before Kerr.",
+        "rule": [
+          "before",
+          "Lowe",
+          "Kerr"
+        ]
+      },
+      {
+        "text": "Rios made the first gift.",
+        "rule": [
+          "at",
+          "Rios",
+          1
+        ]
+      }
+    ],
+    "hint": "Which two years could Kerr have taken if Finch gave a measure two years later?",
+    "answer": {
+      "line": 1,
+      "order": [
+        "Rios",
+        "Finch",
+        "Lowe",
+        "Kerr"
+      ],
+      "explanation": "Kerr in 1953 would take Rios’s place and leave no earlier slot for Lowe. Kerr in 1954 would break the date restriction and force Rios out of first place or away from Finch. Finch gave a measure two years before Kerr."
+    }
+  },
+  {
+    "id": 24,
+    "title": "The Moving Picture Show",
+    "level": "Steady",
+    "source": "Film reel",
+    "reference": "A forge, a garden, a train and a quarry each appeared once in a reel of four scenes.",
+    "items": [
+      "Forge",
+      "Garden",
+      "Quarry",
+      "Train"
+    ],
+    "slots": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+    ],
+    "clues": [
+      {
+        "text": "The quarry and train were shown back to back.",
+        "rule": [
+          "adjacent",
+          "Quarry",
+          "Train"
+        ]
+      },
+      {
+        "text": "The forge and quarry were consecutive scenes.",
+        "rule": [
+          "adjacent",
+          "Forge",
+          "Quarry"
+        ]
+      },
+      {
+        "text": "The garden appeared second.",
+        "rule": [
+          "at",
+          "Garden",
+          2
+        ]
+      },
+      {
+        "text": "The garden appeared before the train.",
+        "rule": [
+          "before",
+          "Garden",
+          "Train"
+        ]
+      },
+      {
+        "text": "The forge came right after the garden.",
+        "rule": [
+          "immediately_before",
+          "Garden",
+          "Forge"
+        ]
+      }
+    ],
+    "hint": "Can the quarry sit between two neighbors with the garden in second place?",
+    "answer": {
+      "line": 3,
+      "order": [
+        "Garden",
+        "Forge",
+        "Quarry",
+        "Train"
+      ],
+      "explanation": "The two pairs involving the quarry need three scenes in a row. A garden in second place breaks that run. Then the forge would have to follow the garden and the train would come last, leaving the quarry first, away from both. The garden appeared first."
+    }
+  },
+  {
+    "id": 25,
+    "title": "Tapes from the Attic",
+    "level": "Steady",
+    "source": "Tape boxes",
+    "reference": "Box numbers 1 through 4 each mark one reel. The recordings feature a choir, a parade, a storm and a carousel.",
+    "items": [
+      "Carousel",
+      "Choir",
+      "Parade",
+      "Storm"
+    ],
+    "slots": [
+      "Box 1",
+      "Box 2",
+      "Box 3",
+      "Box 4"
+    ],
+    "clues": [
+      {
+        "text": "The parade and storm aren’t in consecutive boxes.",
+        "rule": [
+          "apart",
+          "Parade",
+          "Storm"
+        ]
+      },
+      {
+        "text": "The choir’s box number is one higher than the carousel’s.",
+        "rule": [
+          "immediately_before",
+          "Carousel",
+          "Choir"
+        ]
+      },
+      {
+        "text": "The choir isn’t in box 2.",
+        "rule": [
+          "not_at",
+          "Choir",
+          2
+        ]
+      },
+      {
+        "text": "The carousel’s box number is two higher than the parade’s.",
+        "rule": [
+          "two_before",
+          "Parade",
+          "Carousel"
+        ]
+      },
+      {
+        "text": "The choir isn’t in box 3.",
+        "rule": [
+          "not_at",
+          "Choir",
+          3
+        ]
+      }
+    ],
+    "hint": "Try the choir at either end. Which end allows a lower number for the carousel?",
+    "answer": {
+      "line": 1,
+      "order": [
+        "Parade",
+        "Storm",
+        "Carousel",
+        "Choir"
+      ],
+      "explanation": "Outside boxes 2 and 3, the choir must take 1 or 4. Box 1 would break its link to the carousel and put the parade beside the storm. In 2 or 3, the choir would need room for a carousel one number lower and a parade three lower. Only box 4 works. The parade and storm are in boxes 1 and 2."
+    }
+  },
+  {
+    "id": 26,
+    "title": "Paint on Porcelain",
+    "level": "Steady",
+    "source": "Artist’s journal",
+    "reference": "A painter decorated a cup, plate, bowl and vase on four successive days, one piece a day, starting Friday.",
+    "items": [
+      "Bowl",
+      "Cup",
+      "Plate",
+      "Vase"
+    ],
+    "slots": [
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+    ],
+    "clues": [
+      {
+        "text": "The plate was painted before the cup.",
+        "rule": [
+          "before",
+          "Plate",
+          "Cup"
+        ]
+      },
+      {
+        "text": "The bowl was painted on Monday.",
+        "rule": [
+          "at",
+          "Bowl",
+          4
+        ]
+      },
+      {
+        "text": "The vase and cup were painted on consecutive days.",
+        "rule": [
+          "adjacent",
+          "Vase",
+          "Cup"
+        ]
+      },
+      {
+        "text": "The vase was painted on Saturday.",
+        "rule": [
+          "at",
+          "Vase",
+          2
+        ]
+      },
+      {
+        "text": "The bowl came before the plate.",
+        "rule": [
+          "before",
+          "Bowl",
+          "Plate"
+        ]
+      }
+    ],
+    "hint": "Can a piece painted on the last day come before anything else?",
+    "answer": {
+      "line": 5,
+      "order": [
+        "Plate",
+        "Vase",
+        "Cup",
+        "Bowl"
+      ],
+      "explanation": "The two notes about the bowl disagree. With the vase on Saturday, the cup must be on Sunday to leave room for the earlier plate. That puts the plate on Friday and the bowl after it, on Monday."
+    }
+  },
+  {
+    "id": 27,
+    "title": "A Map in Four Parts",
+    "level": "Steady",
+    "source": "Restoration diary",
+    "reference": "The north, south, east and west sheets were cleaned one at a time over four days, March 12 through 15. Each took a day.",
+    "items": [
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "slots": [
+      "Mar 12",
+      "Mar 13",
+      "Mar 14",
+      "Mar 15"
+    ],
+    "clues": [
+      {
+        "text": "The north sheet was cleaned the day after the west sheet.",
+        "rule": [
+          "immediately_before",
+          "West",
+          "North"
+        ]
+      },
+      {
+        "text": "East came before north.",
+        "rule": [
+          "before",
+          "East",
+          "North"
+        ]
+      },
+      {
+        "text": "South came before east.",
+        "rule": [
+          "before",
+          "South",
+          "East"
+        ]
+      },
+      {
+        "text": "The north sheet was cleaned on March 13.",
+        "rule": [
+          "at",
+          "North",
+          2
+        ]
+      },
+      {
+        "text": "East came before west.",
+        "rule": [
+          "before",
+          "East",
+          "West"
+        ]
+      }
+    ],
+    "hint": "How much can fit ahead of a sheet cleaned on day two?",
+    "answer": {
+      "line": 4,
+      "order": [
+        "South",
+        "East",
+        "West",
+        "North"
+      ],
+      "explanation": "North on day two would put west first, before east. If west went elsewhere, east would still need to fit before north and after south. Neither works with just one error. North was cleaned on March 15."
+    }
+  },
+  {
+    "id": 28,
+    "title": "Four Signed Proofs",
+    "level": "Steady",
+    "source": "Printer’s notes",
+    "reference": "The printer numbered four proofs 1 through 4. Each bears a different signature, from Lane, Holt, Shaw or Wood.",
+    "items": [
+      "Holt",
+      "Lane",
+      "Shaw",
+      "Wood"
+    ],
+    "slots": [
+      "Proof 1",
+      "Proof 2",
+      "Proof 3",
+      "Proof 4"
+    ],
+    "clues": [
+      {
+        "text": "Shaw’s and Holt’s proof numbers differed by two.",
+        "rule": [
+          "two_apart",
+          "Shaw",
+          "Holt"
+        ]
+      },
+      {
+        "text": "Lane signed the proof numbered one higher than Holt’s.",
+        "rule": [
+          "immediately_before",
+          "Holt",
+          "Lane"
+        ]
+      },
+      {
+        "text": "Wood’s proof number was two higher than Holt’s.",
+        "rule": [
+          "two_before",
+          "Holt",
+          "Wood"
+        ]
+      },
+      {
+        "text": "Shaw signed a lower number than Wood.",
+        "rule": [
+          "before",
+          "Shaw",
+          "Wood"
+        ]
+      },
+      {
+        "text": "Wood didn’t sign proof 4.",
+        "rule": [
+          "not_at",
+          "Wood",
+          4
+        ]
+      }
+    ],
+    "hint": "Could two different signatures both be two numbers away from Holt’s?",
+    "answer": {
+      "line": 3,
+      "order": [
+        "Shaw",
+        "Wood",
+        "Holt",
+        "Lane"
+      ],
+      "explanation": "Only one number is two away from Holt’s. If Wood were two above Holt, Wood would have 3 and Holt 1. Lane would take 2, leaving Shaw above Wood at 4. Wood actually signed proof 2, one below Holt’s."
+    }
+  },
+  {
+    "id": 29,
+    "title": "Medallions on Loan",
+    "level": "Stretch",
+    "source": "Travel schedule",
+    "reference": "Five museums each hosted a medallion for one year, from 1971 to 1975. The stops were Hart, Gale, Swan, Bass and Knox.",
+    "items": [
+      "Bass",
+      "Gale",
+      "Hart",
+      "Knox",
+      "Swan"
+    ],
+    "slots": [
+      "1971",
+      "1972",
+      "1973",
+      "1974",
+      "1975"
+    ],
+    "clues": [
+      {
+        "text": "Bass had it in 1973.",
+        "rule": [
+          "at",
+          "Bass",
+          3
+        ]
+      },
+      {
+        "text": "Swan received it two years after Gale.",
+        "rule": [
+          "two_before",
+          "Gale",
+          "Swan"
+        ]
+      },
+      {
+        "text": "Hart hosted the medallion before Bass.",
+        "rule": [
+          "before",
+          "Hart",
+          "Bass"
+        ]
+      },
+      {
+        "text": "Gale hosted it in 1975.",
+        "rule": [
+          "at",
+          "Gale",
+          5
+        ]
+      },
+      {
+        "text": "Knox received it before Swan.",
+        "rule": [
+          "before",
+          "Knox",
+          "Swan"
+        ]
+      },
+      {
+        "text": "The dates for Knox and Bass differed by two years.",
+        "rule": [
+          "two_apart",
+          "Knox",
+          "Bass"
+        ]
+      }
+    ],
+    "hint": "If Gale was two years before Swan, how late could Gale’s turn be?",
+    "answer": {
+      "line": 2,
+      "order": [
+        "Knox",
+        "Hart",
+        "Bass",
+        "Swan",
+        "Gale"
+      ],
+      "explanation": "Gale can’t close the tour and still precede Swan. Putting Gale first leaves no room for Swan in Bass’s year. Putting Gale second leaves Knox and Hart competing for the first year. The third year belongs to Bass. Gale came in 1975, a year after Swan."
+    }
+  },
+  {
+    "id": 30,
+    "title": "Five Silk Ribbons",
+    "level": "Stretch",
+    "source": "Weaver’s samples",
+    "reference": "Five ribbons lie in slots 1 through 5, one per slot. Their colors are plum, gray, ivory, blue and rose.",
+    "items": [
+      "Blue",
+      "Gray",
+      "Ivory",
+      "Plum",
+      "Rose"
+    ],
+    "slots": [
+      "Slot 1",
+      "Slot 2",
+      "Slot 3",
+      "Slot 4",
+      "Slot 5"
+    ],
+    "clues": [
+      {
+        "text": "Gray is two slots to the right of blue.",
+        "rule": [
+          "two_before",
+          "Blue",
+          "Gray"
+        ]
+      },
+      {
+        "text": "Plum and blue lie side by side.",
+        "rule": [
+          "adjacent",
+          "Plum",
+          "Blue"
+        ]
+      },
+      {
+        "text": "Rose is in slot 4.",
+        "rule": [
+          "at",
+          "Rose",
+          4
+        ]
+      },
+      {
+        "text": "Gray isn’t in slot 5.",
+        "rule": [
+          "not_at",
+          "Gray",
+          5
+        ]
+      },
+      {
+        "text": "One slot separates ivory from blue.",
+        "rule": [
+          "two_apart",
+          "Ivory",
+          "Blue"
+        ]
+      },
+      {
+        "text": "Plum and gray aren’t neighbors.",
+        "rule": [
+          "apart",
+          "Plum",
+          "Gray"
+        ]
+      }
+    ],
+    "hint": "Can blue have a ribbon two places away on each side?",
+    "answer": {
+      "line": 4,
+      "order": [
+        "Ivory",
+        "Plum",
+        "Blue",
+        "Rose",
+        "Gray"
+      ],
+      "explanation": "Two different ribbons must be two places from blue. That puts blue in 3 and gray in 5. If just the gray gap holds, gray in 3 or 4 would touch plum or displace rose. If only the ivory gap holds, the two neighbor rules and rose in 4 still leave gray in 5."
+    }
+  },
+  {
+    "id": 31,
+    "title": "The Dollhouse Rooms",
+    "level": "Stretch",
+    "source": "Floor plan",
+    "reference": "Five miniature rooms line one hall, in a row. The plan names a den, a kitchen, a study, a nursery and a parlor.",
+    "items": [
+      "Den",
+      "Kitchen",
+      "Nursery",
+      "Parlor",
+      "Study"
+    ],
+    "slots": [
+      "Room 1",
+      "Room 2",
+      "Room 3",
+      "Room 4",
+      "Room 5"
+    ],
+    "clues": [
+      {
+        "text": "The den is immediately right of the nursery.",
+        "rule": [
+          "immediately_before",
+          "Nursery",
+          "Den"
+        ]
+      },
+      {
+        "text": "The parlor is immediately right of the den.",
+        "rule": [
+          "immediately_before",
+          "Den",
+          "Parlor"
+        ]
+      },
+      {
+        "text": "The parlor and kitchen aren’t next to each other.",
+        "rule": [
+          "apart",
+          "Parlor",
+          "Kitchen"
+        ]
+      },
+      {
+        "text": "The study is to the left of the nursery.",
+        "rule": [
+          "before",
+          "Study",
+          "Nursery"
+        ]
+      },
+      {
+        "text": "The kitchen is two rooms to the right of the den.",
+        "rule": [
+          "two_before",
+          "Den",
+          "Kitchen"
+        ]
+      },
+      {
+        "text": "The study isn’t next to the kitchen.",
+        "rule": [
+          "apart",
+          "Study",
+          "Kitchen"
+        ]
+      }
+    ],
+    "hint": "Build the row around the den. Which rooms are one and two places to its right?",
+    "answer": {
+      "line": 3,
+      "order": [
+        "Study",
+        "Nursery",
+        "Den",
+        "Parlor",
+        "Kitchen"
+      ],
+      "explanation": "One step from the den brings you to the parlor, two to the kitchen. Dropping either distance still puts the study, nursery and den in the first three rooms. Otherwise the study would have to sit beside the kitchen. The parlor is just left of the kitchen."
+    }
+  },
+  {
+    "id": 32,
+    "title": "The Music Hall Posters",
+    "level": "Stretch",
+    "source": "Opening dates",
+    "reference": "Five acts opened on successive evenings, April 1 through 5, one per evening. The posters name a duo, a mime, a poet, a juggler and a trio.",
+    "items": [
+      "Duo",
+      "Juggler",
+      "Mime",
+      "Poet",
+      "Trio"
+    ],
+    "slots": [
+      "Apr 1",
+      "Apr 2",
+      "Apr 3",
+      "Apr 4",
+      "Apr 5"
+    ],
+    "clues": [
+      {
+        "text": "The juggler opened two nights after the mime.",
+        "rule": [
+          "two_before",
+          "Mime",
+          "Juggler"
+        ]
+      },
+      {
+        "text": "The poet opened before the trio.",
+        "rule": [
+          "before",
+          "Poet",
+          "Trio"
+        ]
+      },
+      {
+        "text": "The poet and mime didn’t open on consecutive nights.",
+        "rule": [
+          "apart",
+          "Poet",
+          "Mime"
+        ]
+      },
+      {
+        "text": "The duo opened the night after the mime.",
+        "rule": [
+          "immediately_before",
+          "Mime",
+          "Duo"
+        ]
+      },
+      {
+        "text": "The trio didn’t open on April 5.",
+        "rule": [
+          "not_at",
+          "Trio",
+          5
+        ]
+      },
+      {
+        "text": "The duo opened the night after the juggler.",
+        "rule": [
+          "immediately_before",
+          "Juggler",
+          "Duo"
+        ]
+      }
+    ],
+    "hint": "Only one act can open the night before the duo.",
+    "answer": {
+      "line": 6,
+      "order": [
+        "Poet",
+        "Trio",
+        "Mime",
+        "Duo",
+        "Juggler"
+      ],
+      "explanation": "The duo’s two opening notes disagree. If the juggler came right before the duo, the mime would have to open on the first or second night. Either way, the earlier of the two remaining nights falls next to the mime. The poet can’t take that night and still meet the spacing rule. The duo followed the mime."
+    }
+  },
+  {
+    "id": 33,
+    "title": "Specimens in Amber",
+    "level": "Stretch",
+    "source": "Museum row",
+    "reference": "Five mounts stand in a row, one per spot, from left to right. Each holds an ant, a leaf, a fly, a seed or a petal, with no repeats.",
+    "items": [
+      "Ant",
+      "Fly",
+      "Leaf",
+      "Petal",
+      "Seed"
+    ],
+    "slots": [
+      "Spot 1",
+      "Spot 2",
+      "Spot 3",
+      "Spot 4",
+      "Spot 5"
+    ],
+    "clues": [
+      {
+        "text": "The seed sits two places to the right of the ant.",
+        "rule": [
+          "two_before",
+          "Ant",
+          "Seed"
+        ]
+      },
+      {
+        "text": "The leaf and ant aren’t neighbors.",
+        "rule": [
+          "apart",
+          "Leaf",
+          "Ant"
+        ]
+      },
+      {
+        "text": "The leaf isn’t fourth from the left.",
+        "rule": [
+          "not_at",
+          "Leaf",
+          4
+        ]
+      },
+      {
+        "text": "The ant sits just to the right of the petal.",
+        "rule": [
+          "immediately_before",
+          "Petal",
+          "Ant"
+        ]
+      },
+      {
+        "text": "The seed and petal are side by side.",
+        "rule": [
+          "adjacent",
+          "Seed",
+          "Petal"
+        ]
+      },
+      {
+        "text": "The fly is at the right end.",
+        "rule": [
+          "at",
+          "Fly",
+          5
+        ]
+      }
+    ],
+    "hint": "If the seed is two spots right of the ant, can it also be next to the petal?",
+    "answer": {
+      "line": 1,
+      "order": [
+        "Leaf",
+        "Seed",
+        "Petal",
+        "Ant",
+        "Fly"
+      ],
+      "explanation": "With the seed two spots right of the ant, the two notes about the petal can’t both hold. But the fly at the right end then forces the ant into spot 1 or 2, leaving the leaf next to it or fourth. The seed is two places left of the ant."
+    }
+  },
+  {
+    "id": 34,
+    "title": "The Orchard Calendar",
+    "level": "Stretch",
+    "source": "Planting ledger",
+    "reference": "One tree went into the courtyard each year from 1911 to 1915. The ledger lists a pear, a plum, a peach, a cherry and an apple.",
+    "items": [
+      "Apple",
+      "Cherry",
+      "Peach",
+      "Pear",
+      "Plum"
+    ],
+    "slots": [
+      "1911",
+      "1912",
+      "1913",
+      "1914",
+      "1915"
+    ],
+    "clues": [
+      {
+        "text": "The apple came before the pear.",
+        "rule": [
+          "before",
+          "Apple",
+          "Pear"
+        ]
+      },
+      {
+        "text": "The cherry and plum were planted two years apart.",
+        "rule": [
+          "two_apart",
+          "Cherry",
+          "Plum"
+        ]
+      },
+      {
+        "text": "The peach came before the apple.",
+        "rule": [
+          "before",
+          "Peach",
+          "Apple"
+        ]
+      },
+      {
+        "text": "The cherry was planted two years after the peach.",
+        "rule": [
+          "two_before",
+          "Peach",
+          "Cherry"
+        ]
+      },
+      {
+        "text": "The apple and cherry weren’t planted in consecutive years.",
+        "rule": [
+          "apart",
+          "Apple",
+          "Cherry"
+        ]
+      },
+      {
+        "text": "The plum went in last.",
+        "rule": [
+          "at",
+          "Plum",
+          5
+        ]
+      }
+    ],
+    "hint": "Place the plum, then count back in two-year steps.",
+    "answer": {
+      "line": 5,
+      "order": [
+        "Peach",
+        "Apple",
+        "Cherry",
+        "Pear",
+        "Plum"
+      ],
+      "explanation": "The two gaps place peach, cherry and plum in the odd years. The apple must then be next to the cherry. Even dropping one gap leaves the other gap and the peach–apple–pear order, which still put the apple next to the cherry. The apple came a year earlier."
+    }
+  },
+  {
+    "id": 35,
+    "title": "Foundry Whistles",
+    "level": "Stretch",
+    "source": "Sound catalog",
+    "reference": "Tracks 1 through 5 each feature one whistle. The sample names are Break, Fog, Shift, Lunch and Gate, each used once.",
+    "items": [
+      "Break",
+      "Fog",
+      "Gate",
+      "Lunch",
+      "Shift"
+    ],
+    "slots": [
+      "Track 1",
+      "Track 2",
+      "Track 3",
+      "Track 4",
+      "Track 5"
+    ],
+    "clues": [
+      {
+        "text": "Break plays before Shift.",
+        "rule": [
+          "before",
+          "Break",
+          "Shift"
+        ]
+      },
+      {
+        "text": "Break and Fog are on consecutive tracks.",
+        "rule": [
+          "adjacent",
+          "Break",
+          "Fog"
+        ]
+      },
+      {
+        "text": "Fog and Lunch are on neighboring tracks.",
+        "rule": [
+          "adjacent",
+          "Fog",
+          "Lunch"
+        ]
+      },
+      {
+        "text": "Gate plays before Break.",
+        "rule": [
+          "before",
+          "Gate",
+          "Break"
+        ]
+      },
+      {
+        "text": "Shift plays just after Lunch.",
+        "rule": [
+          "immediately_before",
+          "Lunch",
+          "Shift"
+        ]
+      },
+      {
+        "text": "Fog is on track 1.",
+        "rule": [
+          "at",
+          "Fog",
+          1
+        ]
+      }
+    ],
+    "hint": "If Fog opens the recording, which other sounds claim track 2?",
+    "answer": {
+      "line": 6,
+      "order": [
+        "Gate",
+        "Break",
+        "Fog",
+        "Lunch",
+        "Shift"
+      ],
+      "explanation": "An opening Fog leaves only one neighbor for Break and Lunch. Break in second place has no room for an earlier Gate. Lunch in second would put Shift third and Break too late. Fog belongs on track 3."
+    }
+  },
+  {
+    "id": 36,
+    "title": "The Tea Service",
+    "level": "Stretch",
+    "source": "Packing list",
+    "reference": "Five pieces occupied compartments 1 through 5, one each. The list names a tray, a strainer, a pot, a cup and a bowl.",
+    "items": [
+      "Bowl",
+      "Cup",
+      "Pot",
+      "Strainer",
+      "Tray"
+    ],
+    "slots": [
+      "Space 1",
+      "Space 2",
+      "Space 3",
+      "Space 4",
+      "Space 5"
+    ],
+    "clues": [
+      {
+        "text": "The tray occupied compartment 2.",
+        "rule": [
+          "at",
+          "Tray",
+          2
+        ]
+      },
+      {
+        "text": "The pot was one number higher than the cup.",
+        "rule": [
+          "immediately_before",
+          "Cup",
+          "Pot"
+        ]
+      },
+      {
+        "text": "The strainer occupied compartment 4.",
+        "rule": [
+          "at",
+          "Strainer",
+          4
+        ]
+      },
+      {
+        "text": "The tray was one number higher than the strainer.",
+        "rule": [
+          "immediately_before",
+          "Strainer",
+          "Tray"
+        ]
+      },
+      {
+        "text": "The strainer had a lower number than the pot.",
+        "rule": [
+          "before",
+          "Strainer",
+          "Pot"
+        ]
+      },
+      {
+        "text": "The bowl and pot didn’t have consecutive numbers.",
+        "rule": [
+          "apart",
+          "Bowl",
+          "Pot"
+        ]
+      }
+    ],
+    "hint": "Try setting the strainer in compartment 4. Which pieces would need number 5?",
+    "answer": {
+      "line": 3,
+      "order": [
+        "Strainer",
+        "Tray",
+        "Bowl",
+        "Cup",
+        "Pot"
+      ],
+      "explanation": "With the strainer in 4, either the tray’s number or its link to the strainer must fail. That leaves the later pot in 5, forcing the cup into the strainer’s space. The strainer belongs in 1."
+    }
+  },
+  {
+    "id": 37,
+    "title": "The Carpenter’s Chest",
+    "level": "Stretch",
+    "source": "Tool register",
+    "reference": "Five tools were checked in, one each day from Monday to Friday. They were a plane, a saw, a level, a brace and a ruler.",
+    "items": [
+      "Brace",
+      "Level",
+      "Plane",
+      "Ruler",
+      "Saw"
+    ],
+    "slots": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "clues": [
+      {
+        "text": "The level arrived before the brace.",
+        "rule": [
+          "before",
+          "Level",
+          "Brace"
+        ]
+      },
+      {
+        "text": "The brace arrived a day after the ruler.",
+        "rule": [
+          "immediately_before",
+          "Ruler",
+          "Brace"
+        ]
+      },
+      {
+        "text": "The saw arrived two days after the brace.",
+        "rule": [
+          "two_before",
+          "Brace",
+          "Saw"
+        ]
+      },
+      {
+        "text": "The ruler arrived before the level.",
+        "rule": [
+          "before",
+          "Ruler",
+          "Level"
+        ]
+      },
+      {
+        "text": "The plane and saw arrived on consecutive days.",
+        "rule": [
+          "adjacent",
+          "Plane",
+          "Saw"
+        ]
+      },
+      {
+        "text": "The ruler didn’t arrive on Monday.",
+        "rule": [
+          "not_at",
+          "Ruler",
+          1
+        ]
+      }
+    ],
+    "hint": "Can the level fit between two tools that arrived a day apart?",
+    "answer": {
+      "line": 4,
+      "order": [
+        "Level",
+        "Ruler",
+        "Brace",
+        "Plane",
+        "Saw"
+      ],
+      "explanation": "If the ruler arrived before the level, one of the brace notes would have to give. With the ruler no earlier than Tuesday and the saw two days after the brace, the brace can’t wait for both tools. Putting it right after the ruler also fills Thursday and Friday with the plane and saw. The level arrived first."
+    }
+  },
+  {
+    "id": 38,
+    "title": "The Buttons on Velvet",
+    "level": "Stretch",
+    "source": "Collector’s card",
+    "reference": "A row has five buttons, one of each kind. From left to right the spots are numbered 1 through 5. The materials are glass, shell, wood, brass and bone.",
+    "items": [
+      "Bone",
+      "Brass",
+      "Glass",
+      "Shell",
+      "Wood"
+    ],
+    "slots": [
+      "Spot 1",
+      "Spot 2",
+      "Spot 3",
+      "Spot 4",
+      "Spot 5"
+    ],
+    "clues": [
+      {
+        "text": "Glass and wood aren’t neighbors.",
+        "rule": [
+          "apart",
+          "Glass",
+          "Wood"
+        ]
+      },
+      {
+        "text": "Bone and wood are two spots apart.",
+        "rule": [
+          "two_apart",
+          "Bone",
+          "Wood"
+        ]
+      },
+      {
+        "text": "Brass and wood aren’t neighbors.",
+        "rule": [
+          "apart",
+          "Brass",
+          "Wood"
+        ]
+      },
+      {
+        "text": "Brass is in spot 1.",
+        "rule": [
+          "at",
+          "Brass",
+          1
+        ]
+      },
+      {
+        "text": "Shell and wood are two spots apart.",
+        "rule": [
+          "two_apart",
+          "Shell",
+          "Wood"
+        ]
+      },
+      {
+        "text": "Shell sits immediately to the right of bone.",
+        "rule": [
+          "immediately_before",
+          "Bone",
+          "Shell"
+        ]
+      }
+    ],
+    "hint": "Can two neighboring buttons both be two places from wood?",
+    "answer": {
+      "line": 5,
+      "order": [
+        "Brass",
+        "Glass",
+        "Bone",
+        "Shell",
+        "Wood"
+      ],
+      "explanation": "Both gaps would put wood in 3, with bone and shell at opposite ends, displacing brass and separating the pair. With brass first, glass and brass both away from wood, and shell just after bone, wood must be last. Shell is right beside it."
+    }
+  },
+  {
+    "id": 39,
+    "title": "Wildflower Studies",
+    "level": "Stretch",
+    "source": "Gallery guide",
+    "reference": "Five prints hung in a row, in positions 1 through 5 from left to right. The flowers were a poppy, an iris, a lily, a daisy and a violet.",
+    "items": [
+      "Daisy",
+      "Iris",
+      "Lily",
+      "Poppy",
+      "Violet"
+    ],
+    "slots": [
+      "Print 1",
+      "Print 2",
+      "Print 3",
+      "Print 4",
+      "Print 5"
+    ],
+    "clues": [
+      {
+        "text": "The daisy was two places to the right of the violet.",
+        "rule": [
+          "two_before",
+          "Violet",
+          "Daisy"
+        ]
+      },
+      {
+        "text": "The violet hung in position 4.",
+        "rule": [
+          "at",
+          "Violet",
+          4
+        ]
+      },
+      {
+        "text": "The violet hung to the left of the poppy.",
+        "rule": [
+          "before",
+          "Violet",
+          "Poppy"
+        ]
+      },
+      {
+        "text": "The daisy hung immediately to the right of the iris.",
+        "rule": [
+          "immediately_before",
+          "Iris",
+          "Daisy"
+        ]
+      },
+      {
+        "text": "The daisy and lily hung two places apart.",
+        "rule": [
+          "two_apart",
+          "Daisy",
+          "Lily"
+        ]
+      },
+      {
+        "text": "The lily wasn’t the leftmost print.",
+        "rule": [
+          "not_at",
+          "Lily",
+          1
+        ]
+      }
+    ],
+    "hint": "If the violet is fourth, which print must be fifth?",
+    "answer": {
+      "line": 2,
+      "order": [
+        "Violet",
+        "Iris",
+        "Daisy",
+        "Poppy",
+        "Lily"
+      ],
+      "explanation": "A fourth-place violet leaves no room for a daisy two places to its right. The poppy would take fifth, leaving the iris and daisy together in the first three spots. Only a lily in first could make the required gap, and that spot is ruled out. The violet hung first."
+    }
+  },
+  {
+    "id": 40,
+    "title": "The Last Freight Car",
+    "level": "Stretch",
+    "source": "Shipping log",
+    "reference": "Five trunks were unloaded one at a time. The luggage labels read Flint, Mason, West, North and Clay, one name per trunk.",
+    "items": [
+      "Clay",
+      "Flint",
+      "Mason",
+      "North",
+      "West"
+    ],
+    "slots": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth",
+      "Fifth"
+    ],
+    "clues": [
+      {
+        "text": "One trunk came off between Mason and West.",
+        "rule": [
+          "two_apart",
+          "Mason",
+          "West"
+        ]
+      },
+      {
+        "text": "West came off immediately after Flint.",
+        "rule": [
+          "immediately_before",
+          "Flint",
+          "West"
+        ]
+      },
+      {
+        "text": "Mason and Flint didn’t come off in consecutive turns.",
+        "rule": [
+          "apart",
+          "Mason",
+          "Flint"
+        ]
+      },
+      {
+        "text": "Clay and Flint were unloaded back to back.",
+        "rule": [
+          "adjacent",
+          "Clay",
+          "Flint"
+        ]
+      },
+      {
+        "text": "Mason wasn’t last.",
+        "rule": [
+          "not_at",
+          "Mason",
+          5
+        ]
+      },
+      {
+        "text": "North and Clay came off in consecutive turns.",
+        "rule": [
+          "adjacent",
+          "North",
+          "Clay"
+        ]
+      }
+    ],
+    "hint": "Could North, Clay and Flint stay together if Mason and West were two turns apart?",
+    "answer": {
+      "line": 1,
+      "order": [
+        "Mason",
+        "North",
+        "Clay",
+        "Flint",
+        "West"
+      ],
+      "explanation": "The two neighbor notes put North, Clay and Flint in a run of three. That leaves no way for Mason and West to be two turns apart. If only North stays next to Clay, the gap puts Mason beside Flint. If only Flint stays next to Clay, the three trunks Clay, Flint and West come off in a row, leaving Mason no room for that gap. Mason came off first and West last."
+    }
+  }
+]
