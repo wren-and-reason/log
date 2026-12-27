@@ -1,0 +1,2231 @@
+[
+  {
+    "id": 1,
+    "level": "Gentle",
+    "start": "RING",
+    "goal": "SANK",
+    "bank": [
+      "HANG",
+      "RANG",
+      "RINK",
+      "SING",
+      "RANK",
+      "HAND",
+      "SAND",
+      "SANG"
+    ],
+    "steps": 5,
+    "clues": [
+      "Take exactly 5 steps to reach SANK.",
+      "Keep RINK off your route.",
+      "Step 3 changes the fourth letter."
+    ],
+    "rules": [
+      [
+        "steps",
+        5
+      ],
+      [
+        "skip",
+        "RINK"
+      ],
+      [
+        "pos",
+        3,
+        4
+      ]
+    ],
+    "solution": [
+      "RING",
+      "RANG",
+      "HANG",
+      "HAND",
+      "SAND",
+      "SANK"
+    ],
+    "title": "First Ferry",
+    "postcard": "The first ferry carries one red tractor and a wedding cake."
+  },
+  {
+    "id": 2,
+    "level": "Gentle",
+    "start": "WAKE",
+    "goal": "BARD",
+    "bank": [
+      "WARE",
+      "BARE",
+      "BALE",
+      "SALE",
+      "SAKE",
+      "BAKE",
+      "WARD",
+      "BALD"
+    ],
+    "steps": 5,
+    "clues": [
+      "Take exactly 5 steps to reach BARD.",
+      "On step 5, change the third letter.",
+      "Be sure to use SALE."
+    ],
+    "rules": [
+      [
+        "steps",
+        5
+      ],
+      [
+        "pos",
+        5,
+        3
+      ],
+      [
+        "use",
+        "SALE"
+      ]
+    ],
+    "solution": [
+      "WAKE",
+      "SAKE",
+      "SALE",
+      "BALE",
+      "BALD",
+      "BARD"
+    ],
+    "title": "The Rope Rail",
+    "postcard": "A strand of rope has worked loose. A sparrow is busy with the rest."
+  },
+  {
+    "id": 3,
+    "level": "Gentle",
+    "start": "GALE",
+    "goal": "FINS",
+    "bank": [
+      "PINE",
+      "PINS",
+      "PANE",
+      "PILE",
+      "PANS",
+      "PALE",
+      "FANS",
+      "PALS"
+    ],
+    "steps": 5,
+    "clues": [
+      "The full trip takes exactly 5 steps.",
+      "Leave PANE out of the ladder.",
+      "Be sure to use FANS."
+    ],
+    "rules": [
+      [
+        "steps",
+        5
+      ],
+      [
+        "skip",
+        "PANE"
+      ],
+      [
+        "use",
+        "FANS"
+      ]
+    ],
+    "solution": [
+      "GALE",
+      "PALE",
+      "PALS",
+      "PANS",
+      "FANS",
+      "FINS"
+    ],
+    "title": "A Brass Bell",
+    "postcard": "A school of tiny fish scatters at the clang of the ship’s bell."
+  },
+  {
+    "id": 4,
+    "level": "Gentle",
+    "start": "POST",
+    "goal": "CAPE",
+    "bank": [
+      "CASE",
+      "CART",
+      "CARE",
+      "PORT",
+      "PART",
+      "COST",
+      "CAST",
+      "PAST"
+    ],
+    "steps": 5,
+    "clues": [
+      "Reach CAPE in exactly 5 steps.",
+      "Keep PART off your route.",
+      "Step 1 changes the second letter."
+    ],
+    "rules": [
+      [
+        "steps",
+        5
+      ],
+      [
+        "skip",
+        "PART"
+      ],
+      [
+        "pos",
+        1,
+        2
+      ]
+    ],
+    "solution": [
+      "POST",
+      "PAST",
+      "CAST",
+      "CART",
+      "CARE",
+      "CAPE"
+    ],
+    "title": "By the Buoys",
+    "postcard": "A row of orange buoys bobs like apples in a tub."
+  },
+  {
+    "id": 5,
+    "level": "Gentle",
+    "start": "PILE",
+    "goal": "HULL",
+    "bank": [
+      "PULL",
+      "HALL",
+      "TILE",
+      "TILL",
+      "PALE",
+      "PILL",
+      "TALL",
+      "TALE"
+    ],
+    "steps": 5,
+    "clues": [
+      "The full trip takes exactly 5 steps.",
+      "Pass through TILE on the way to HULL.",
+      "Step 3 changes the second letter."
+    ],
+    "rules": [
+      [
+        "steps",
+        5
+      ],
+      [
+        "use",
+        "TILE"
+      ],
+      [
+        "pos",
+        3,
+        2
+      ]
+    ],
+    "solution": [
+      "PILE",
+      "TILE",
+      "TILL",
+      "TALL",
+      "HALL",
+      "HULL"
+    ],
+    "title": "Wings at Dawn",
+    "postcard": "A heron skims the water, trailing two long legs."
+  },
+  {
+    "id": 6,
+    "level": "Gentle",
+    "start": "WIND",
+    "goal": "GILL",
+    "bank": [
+      "MILL",
+      "MIND",
+      "WILD",
+      "MINK",
+      "MILK",
+      "WINK",
+      "MILD",
+      "WILL"
+    ],
+    "steps": 5,
+    "clues": [
+      "The full trip takes exactly 5 steps.",
+      "Use MILK somewhere along the way.",
+      "Step 1 changes the first letter."
+    ],
+    "rules": [
+      [
+        "steps",
+        5
+      ],
+      [
+        "use",
+        "MILK"
+      ],
+      [
+        "pos",
+        1,
+        1
+      ]
+    ],
+    "solution": [
+      "WIND",
+      "MIND",
+      "MINK",
+      "MILK",
+      "MILL",
+      "GILL"
+    ],
+    "title": "The Bait Shop",
+    "postcard": "The bait shop has a new sign. The worm on it wears a top hat."
+  },
+  {
+    "id": 7,
+    "level": "Gentle",
+    "start": "MAST",
+    "goal": "BOAT",
+    "bank": [
+      "MOAT",
+      "BOLT",
+      "MELT",
+      "MEAT",
+      "BELT",
+      "BEAT",
+      "MALT",
+      "MOST"
+    ],
+    "steps": 5,
+    "clues": [
+      "Take exactly 5 steps to reach BOAT.",
+      "Use BELT somewhere along the way.",
+      "Keep BEAT off your route."
+    ],
+    "rules": [
+      [
+        "steps",
+        5
+      ],
+      [
+        "use",
+        "BELT"
+      ],
+      [
+        "skip",
+        "BEAT"
+      ]
+    ],
+    "solution": [
+      "MAST",
+      "MALT",
+      "MELT",
+      "BELT",
+      "BOLT",
+      "BOAT"
+    ],
+    "title": "A Blue Awning",
+    "postcard": "Light through the awning turns the white roses blue."
+  },
+  {
+    "id": 8,
+    "level": "Gentle",
+    "start": "STAY",
+    "goal": "TEES",
+    "bank": [
+      "TEAM",
+      "SEES",
+      "TEAS",
+      "SWAM",
+      "SEEM",
+      "SEAS",
+      "SWAY",
+      "SEAM"
+    ],
+    "steps": 6,
+    "clues": [
+      "Take exactly 6 steps to reach TEES.",
+      "Step 6 changes the first letter.",
+      "Leave SEEM in the bank."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "pos",
+        6,
+        1
+      ],
+      [
+        "skip",
+        "SEEM"
+      ]
+    ],
+    "solution": [
+      "STAY",
+      "SWAY",
+      "SWAM",
+      "SEAM",
+      "SEAS",
+      "SEES",
+      "TEES"
+    ],
+    "title": "Flags in the Fog",
+    "postcard": "For a moment the pennants seem to float without a mast."
+  },
+  {
+    "id": 9,
+    "level": "Gentle",
+    "start": "COIL",
+    "goal": "ROOT",
+    "bank": [
+      "HOOK",
+      "HOOT",
+      "ROOK",
+      "COOT",
+      "COOL",
+      "COOK",
+      "ROOF",
+      "HOOF"
+    ],
+    "steps": 6,
+    "clues": [
+      "The full trip takes exactly 6 steps.",
+      "Use HOOK somewhere along the way.",
+      "Leave ROOK out of the ladder."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "use",
+        "HOOK"
+      ],
+      [
+        "skip",
+        "ROOK"
+      ]
+    ],
+    "solution": [
+      "COIL",
+      "COOL",
+      "COOK",
+      "HOOK",
+      "HOOF",
+      "ROOF",
+      "ROOT"
+    ],
+    "title": "The Oar Rack",
+    "postcard": "The shortest oar on the rack has a pair of initials carved in it."
+  },
+  {
+    "id": 10,
+    "level": "Gentle",
+    "start": "BAIT",
+    "goal": "GULL",
+    "bank": [
+      "FULL",
+      "WAIT",
+      "BALL",
+      "WALL",
+      "BAIL",
+      "FALL",
+      "BULL",
+      "WAIL"
+    ],
+    "steps": 6,
+    "clues": [
+      "Reach GULL in exactly 6 steps.",
+      "Make a stop at FALL.",
+      "Use WAIT somewhere along the way."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "use",
+        "FALL"
+      ],
+      [
+        "use",
+        "WAIT"
+      ]
+    ],
+    "solution": [
+      "BAIT",
+      "WAIT",
+      "WAIL",
+      "WALL",
+      "FALL",
+      "FULL",
+      "GULL"
+    ],
+    "title": "At the Slip",
+    "postcard": "A little tug slips neatly between two tall ships."
+  },
+  {
+    "id": 11,
+    "level": "Gentle",
+    "start": "RIDE",
+    "goal": "WAVE",
+    "bank": [
+      "ROPE",
+      "CAPE",
+      "COVE",
+      "RODE",
+      "RIPE",
+      "COPE",
+      "CODE",
+      "CAVE"
+    ],
+    "steps": 6,
+    "clues": [
+      "The full trip takes exactly 6 steps.",
+      "Leave COVE in the bank.",
+      "Make a stop at RIPE."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "skip",
+        "COVE"
+      ],
+      [
+        "use",
+        "RIPE"
+      ]
+    ],
+    "solution": [
+      "RIDE",
+      "RIPE",
+      "ROPE",
+      "COPE",
+      "CAPE",
+      "CAVE",
+      "WAVE"
+    ],
+    "title": "The Net Shed",
+    "postcard": "The net maker can tie a knot without looking up from the ball game."
+  },
+  {
+    "id": 12,
+    "level": "Gentle",
+    "start": "FOLD",
+    "goal": "HOOK",
+    "bank": [
+      "FOOD",
+      "HOLD",
+      "MOOD",
+      "HOOD",
+      "NOON",
+      "NOOK",
+      "MOON",
+      "MOLD"
+    ],
+    "steps": 6,
+    "clues": [
+      "The full trip takes exactly 6 steps.",
+      "Skip HOLD on this trip.",
+      "Make a stop at MOLD."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "skip",
+        "HOLD"
+      ],
+      [
+        "use",
+        "MOLD"
+      ]
+    ],
+    "solution": [
+      "FOLD",
+      "MOLD",
+      "MOOD",
+      "MOON",
+      "NOON",
+      "NOOK",
+      "HOOK"
+    ],
+    "title": "A Fresh Coat",
+    "postcard": "Someone has painted the dinghy the exact yellow of a lemon."
+  },
+  {
+    "id": 13,
+    "level": "Gentle",
+    "start": "RAMP",
+    "goal": "BASS",
+    "bank": [
+      "DAMS",
+      "RAYS",
+      "PASS",
+      "RAMS",
+      "DAYS",
+      "DAMP",
+      "BAYS",
+      "PAYS"
+    ],
+    "steps": 6,
+    "clues": [
+      "Take exactly 6 steps to reach BASS.",
+      "Include PASS in your ladder.",
+      "Make a stop at DAMP."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "use",
+        "PASS"
+      ],
+      [
+        "use",
+        "DAMP"
+      ]
+    ],
+    "solution": [
+      "RAMP",
+      "DAMP",
+      "DAMS",
+      "DAYS",
+      "PAYS",
+      "PASS",
+      "BASS"
+    ],
+    "title": "Low Water Mark",
+    "postcard": "The tide has left a fine lace of foam on the sand."
+  },
+  {
+    "id": 14,
+    "level": "Gentle",
+    "start": "TOLL",
+    "goal": "SETS",
+    "bank": [
+      "TELL",
+      "DOLL",
+      "SEAS",
+      "SEAL",
+      "DEAL",
+      "TEAL",
+      "DELL",
+      "SELL"
+    ],
+    "steps": 6,
+    "clues": [
+      "The full trip takes exactly 6 steps.",
+      "Step 4 changes the first letter.",
+      "Use DOLL somewhere along the way."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "pos",
+        4,
+        1
+      ],
+      [
+        "use",
+        "DOLL"
+      ]
+    ],
+    "solution": [
+      "TOLL",
+      "DOLL",
+      "DELL",
+      "DEAL",
+      "SEAL",
+      "SEAS",
+      "SETS"
+    ],
+    "title": "A Sail at Noon",
+    "postcard": "A white sail catches the breeze just as the lunch crowd arrives."
+  },
+  {
+    "id": 15,
+    "level": "Steady",
+    "start": "DOCK",
+    "goal": "SUNG",
+    "bank": [
+      "SACK",
+      "ROCK",
+      "SUNK",
+      "SANG",
+      "SANK",
+      "RUNG",
+      "RANG",
+      "RANK",
+      "RACK"
+    ],
+    "steps": 6,
+    "clues": [
+      "Reach SUNG in exactly 6 steps.",
+      "At step 5, the second letter is A.",
+      "Use SANK somewhere along the way.",
+      "Be sure to use RANK."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "at",
+        5,
+        2,
+        "A"
+      ],
+      [
+        "use",
+        "SANK"
+      ],
+      [
+        "use",
+        "RANK"
+      ]
+    ],
+    "solution": [
+      "DOCK",
+      "ROCK",
+      "RACK",
+      "RANK",
+      "SANK",
+      "SANG",
+      "SUNG"
+    ],
+    "title": "The Dock Clock",
+    "postcard": "Both hands of the dock clock point straight out to sea."
+  },
+  {
+    "id": 16,
+    "level": "Steady",
+    "start": "DOCK",
+    "goal": "LOON",
+    "bank": [
+      "ROOM",
+      "BOOM",
+      "BOOK",
+      "BOON",
+      "ROCK",
+      "LOOK",
+      "ROOK",
+      "LOOM",
+      "LOCK"
+    ],
+    "steps": 6,
+    "clues": [
+      "Reach LOON in exactly 6 steps.",
+      "The word at step 5 starts with L.",
+      "Make a stop at ROOK.",
+      "The word at step 4 starts with B."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "at",
+        5,
+        1,
+        "L"
+      ],
+      [
+        "use",
+        "ROOK"
+      ],
+      [
+        "at",
+        4,
+        1,
+        "B"
+      ]
+    ],
+    "solution": [
+      "DOCK",
+      "ROCK",
+      "ROOK",
+      "BOOK",
+      "BOOM",
+      "LOOM",
+      "LOON"
+    ],
+    "title": "Two Red Kites",
+    "postcard": "Two red kites cross. Their owners trade places on the beach."
+  },
+  {
+    "id": 17,
+    "level": "Steady",
+    "start": "GALE",
+    "goal": "ROPE",
+    "bank": [
+      "SALE",
+      "ROLE",
+      "HOME",
+      "SAME",
+      "HOPE",
+      "HOLE",
+      "SOME",
+      "SOLE",
+      "GAME"
+    ],
+    "steps": 6,
+    "clues": [
+      "The full trip takes exactly 6 steps.",
+      "At step 2, the second letter is A.",
+      "The word at step 4 starts with H.",
+      "Include SALE in your ladder."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "at",
+        2,
+        2,
+        "A"
+      ],
+      [
+        "at",
+        4,
+        1,
+        "H"
+      ],
+      [
+        "use",
+        "SALE"
+      ]
+    ],
+    "solution": [
+      "GALE",
+      "SALE",
+      "SAME",
+      "SOME",
+      "HOME",
+      "HOPE",
+      "ROPE"
+    ],
+    "title": "A Cork Float",
+    "postcard": "A cork float nods once, then disappears."
+  },
+  {
+    "id": 18,
+    "level": "Steady",
+    "start": "CART",
+    "goal": "WAVE",
+    "bank": [
+      "HAVE",
+      "TARP",
+      "HARE",
+      "TART",
+      "CAVE",
+      "HARP",
+      "WARE",
+      "CARE",
+      "CARP"
+    ],
+    "steps": 6,
+    "clues": [
+      "The full trip takes exactly 6 steps.",
+      "The word at step 3 starts with H.",
+      "Skip HAVE on this trip.",
+      "Include WARE in your ladder."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "at",
+        3,
+        1,
+        "H"
+      ],
+      [
+        "skip",
+        "HAVE"
+      ],
+      [
+        "use",
+        "WARE"
+      ]
+    ],
+    "solution": [
+      "CART",
+      "TART",
+      "TARP",
+      "HARP",
+      "HARE",
+      "WARE",
+      "WAVE"
+    ],
+    "title": "Along the Jetty",
+    "postcard": "Water slips between the stones with a sound like hushed applause."
+  },
+  {
+    "id": 19,
+    "level": "Steady",
+    "start": "CAST",
+    "goal": "PILE",
+    "bank": [
+      "VASE",
+      "PALE",
+      "PANE",
+      "VINE",
+      "VAST",
+      "VANE",
+      "CANE",
+      "CASE",
+      "PINE"
+    ],
+    "steps": 6,
+    "clues": [
+      "Take exactly 6 steps to reach PILE.",
+      "Step 6 changes the third letter.",
+      "Leave VINE out of the ladder.",
+      "Include CASE in your ladder."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "pos",
+        6,
+        3
+      ],
+      [
+        "skip",
+        "VINE"
+      ],
+      [
+        "use",
+        "CASE"
+      ]
+    ],
+    "solution": [
+      "CAST",
+      "CASE",
+      "VASE",
+      "VANE",
+      "PANE",
+      "PINE",
+      "PILE"
+    ],
+    "title": "A Gull’s Shadow",
+    "postcard": "The gull flies over the boat. Its shadow sails across the deck."
+  },
+  {
+    "id": 20,
+    "level": "Steady",
+    "start": "LURE",
+    "goal": "COVE",
+    "bank": [
+      "TONE",
+      "DONE",
+      "DOVE",
+      "CONE",
+      "LONE",
+      "LOVE",
+      "LORE",
+      "TORE",
+      "CORE"
+    ],
+    "steps": 6,
+    "clues": [
+      "Reach COVE in exactly 6 steps.",
+      "At step 2, the third letter is R.",
+      "Be sure to use DOVE.",
+      "Leave CORE in the bank."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "at",
+        2,
+        3,
+        "R"
+      ],
+      [
+        "use",
+        "DOVE"
+      ],
+      [
+        "skip",
+        "CORE"
+      ]
+    ],
+    "solution": [
+      "LURE",
+      "LORE",
+      "TORE",
+      "TONE",
+      "DONE",
+      "DOVE",
+      "COVE"
+    ],
+    "title": "Names on Bows",
+    "postcard": "All three boats in this family are named for flowers."
+  },
+  {
+    "id": 21,
+    "level": "Steady",
+    "start": "GULF",
+    "goal": "BELL",
+    "bank": [
+      "GILL",
+      "FILL",
+      "FELL",
+      "FULL",
+      "PULL",
+      "PILL",
+      "BULL",
+      "BILL",
+      "GULL"
+    ],
+    "steps": 6,
+    "clues": [
+      "Take exactly 6 steps to reach BELL.",
+      "The word at step 4 starts with F.",
+      "Skip FULL on this trip.",
+      "Leave BILL in the bank."
+    ],
+    "rules": [
+      [
+        "steps",
+        6
+      ],
+      [
+        "at",
+        4,
+        1,
+        "F"
+      ],
+      [
+        "skip",
+        "FULL"
+      ],
+      [
+        "skip",
+        "BILL"
+      ]
+    ],
+    "solution": [
+      "GULF",
+      "GULL",
+      "PULL",
+      "PILL",
+      "FILL",
+      "FELL",
+      "BELL"
+    ],
+    "title": "The Slipway",
+    "postcard": "Two wet tire tracks run straight down into the bay."
+  },
+  {
+    "id": 22,
+    "level": "Steady",
+    "start": "DECK",
+    "goal": "PACK",
+    "bank": [
+      "DOCK",
+      "TUCK",
+      "LACK",
+      "LUCK",
+      "TACK",
+      "TICK",
+      "DUCK",
+      "PECK",
+      "LOCK",
+      "PICK"
+    ],
+    "steps": 7,
+    "clues": [
+      "Take exactly 7 steps to reach PACK.",
+      "Keep DUCK off your route.",
+      "Step 5 changes the second letter.",
+      "Pass through LUCK on the way to PACK."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "skip",
+        "DUCK"
+      ],
+      [
+        "pos",
+        5,
+        2
+      ],
+      [
+        "use",
+        "LUCK"
+      ]
+    ],
+    "solution": [
+      "DECK",
+      "DOCK",
+      "LOCK",
+      "LUCK",
+      "TUCK",
+      "TICK",
+      "PICK",
+      "PACK"
+    ],
+    "title": "A Bell Offshore",
+    "postcard": "A bell sounds out in the mist. The lighthouse keeper looks up."
+  },
+  {
+    "id": 23,
+    "level": "Steady",
+    "start": "LAKE",
+    "goal": "GATE",
+    "bank": [
+      "WAKE",
+      "LATE",
+      "MAKE",
+      "GAZE",
+      "HAVE",
+      "WAVE",
+      "MAZE",
+      "MATE",
+      "GAVE",
+      "HAZE"
+    ],
+    "steps": 7,
+    "clues": [
+      "Take exactly 7 steps to reach GATE.",
+      "Leave MAKE out of the ladder.",
+      "Use WAKE somewhere along the way.",
+      "Skip GAZE on this trip."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "skip",
+        "MAKE"
+      ],
+      [
+        "use",
+        "WAKE"
+      ],
+      [
+        "skip",
+        "GAZE"
+      ]
+    ],
+    "solution": [
+      "LAKE",
+      "WAKE",
+      "WAVE",
+      "HAVE",
+      "HAZE",
+      "MAZE",
+      "MATE",
+      "GATE"
+    ],
+    "title": "Chalk on Slate",
+    "postcard": "The chalk sign promises pie. A second hand has added “and ice cream.”"
+  },
+  {
+    "id": 24,
+    "level": "Steady",
+    "start": "ROAD",
+    "goal": "KEEL",
+    "bank": [
+      "PEEK",
+      "PEAL",
+      "READ",
+      "LEAD",
+      "LEAK",
+      "PEEL",
+      "LOAD",
+      "REAL",
+      "REEL",
+      "PEAK"
+    ],
+    "steps": 7,
+    "clues": [
+      "The full trip takes exactly 7 steps.",
+      "Include PEAL in your ladder.",
+      "On step 4, change the first letter.",
+      "At step 1, the second letter is O."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "use",
+        "PEAL"
+      ],
+      [
+        "pos",
+        4,
+        1
+      ],
+      [
+        "at",
+        1,
+        2,
+        "O"
+      ]
+    ],
+    "solution": [
+      "ROAD",
+      "LOAD",
+      "LEAD",
+      "LEAK",
+      "PEAK",
+      "PEAL",
+      "PEEL",
+      "KEEL"
+    ],
+    "title": "The Harbor Map",
+    "postcard": "A red star on the map marks a good spot to watch seals."
+  },
+  {
+    "id": 25,
+    "level": "Steady",
+    "start": "NETS",
+    "goal": "LOWS",
+    "bank": [
+      "LOTS",
+      "NUTS",
+      "PUTS",
+      "LOGS",
+      "LETS",
+      "DOTS",
+      "DOGS",
+      "LEGS",
+      "PETS",
+      "POTS"
+    ],
+    "steps": 7,
+    "clues": [
+      "Take exactly 7 steps to reach LOWS.",
+      "At step 4, the third letter is T.",
+      "Step 4 changes the first letter.",
+      "At step 3, the second letter is O."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "at",
+        4,
+        3,
+        "T"
+      ],
+      [
+        "pos",
+        4,
+        1
+      ],
+      [
+        "at",
+        3,
+        2,
+        "O"
+      ]
+    ],
+    "solution": [
+      "NETS",
+      "NUTS",
+      "PUTS",
+      "POTS",
+      "DOTS",
+      "DOGS",
+      "LOGS",
+      "LOWS"
+    ],
+    "title": "The Pilot Boat",
+    "postcard": "The pilot boat draws alongside a ship as tall as a hotel."
+  },
+  {
+    "id": 26,
+    "level": "Steady",
+    "start": "COAT",
+    "goal": "NEXT",
+    "bank": [
+      "BOAT",
+      "BOLT",
+      "BEST",
+      "NEAT",
+      "TEXT",
+      "TEST",
+      "BELT",
+      "NEST",
+      "COLT",
+      "BEAT"
+    ],
+    "steps": 7,
+    "clues": [
+      "Take exactly 7 steps to reach NEXT.",
+      "The word at step 3 starts with B.",
+      "On step 7, change the first letter.",
+      "Include BOAT in your ladder."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "at",
+        3,
+        1,
+        "B"
+      ],
+      [
+        "pos",
+        7,
+        1
+      ],
+      [
+        "use",
+        "BOAT"
+      ]
+    ],
+    "solution": [
+      "COAT",
+      "BOAT",
+      "BOLT",
+      "BELT",
+      "BEST",
+      "TEST",
+      "TEXT",
+      "NEXT"
+    ],
+    "title": "On the Breakwater",
+    "postcard": "Every stone on the breakwater has a warm side and a cool side."
+  },
+  {
+    "id": 27,
+    "level": "Steady",
+    "start": "WALK",
+    "goal": "GILL",
+    "bank": [
+      "TALL",
+      "DILL",
+      "TELL",
+      "TILL",
+      "CELL",
+      "DELL",
+      "WELL",
+      "TALK",
+      "WALL",
+      "CALL"
+    ],
+    "steps": 7,
+    "clues": [
+      "Take exactly 7 steps to reach GILL.",
+      "The word at step 3 starts with C.",
+      "At step 2, the second letter is A.",
+      "Leave TELL out of the ladder."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "at",
+        3,
+        1,
+        "C"
+      ],
+      [
+        "at",
+        2,
+        2,
+        "A"
+      ],
+      [
+        "skip",
+        "TELL"
+      ]
+    ],
+    "solution": [
+      "WALK",
+      "TALK",
+      "TALL",
+      "CALL",
+      "CELL",
+      "DELL",
+      "DILL",
+      "GILL"
+    ],
+    "title": "Small Whitecaps",
+    "postcard": "The breeze picks up, and little whitecaps appear all across the bay."
+  },
+  {
+    "id": 28,
+    "level": "Steady",
+    "start": "BAYS",
+    "goal": "MOTH",
+    "bank": [
+      "MATS",
+      "BASH",
+      "MATH",
+      "PAYS",
+      "PASS",
+      "BATH",
+      "BATS",
+      "BOTH",
+      "MASH",
+      "BASS"
+    ],
+    "steps": 7,
+    "clues": [
+      "The full trip takes exactly 7 steps.",
+      "The word at step 4 starts with B.",
+      "Be sure to use BOTH.",
+      "Skip BATS on this trip."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "at",
+        4,
+        1,
+        "B"
+      ],
+      [
+        "use",
+        "BOTH"
+      ],
+      [
+        "skip",
+        "BATS"
+      ]
+    ],
+    "solution": [
+      "BAYS",
+      "PAYS",
+      "PASS",
+      "BASS",
+      "BASH",
+      "BATH",
+      "BOTH",
+      "MOTH"
+    ],
+    "title": "Incoming Tide",
+    "postcard": "The tide fills the last footprint at the foot of the stairs."
+  },
+  {
+    "id": 29,
+    "level": "Stretch",
+    "start": "ROPE",
+    "goal": "CAME",
+    "bank": [
+      "CAPE",
+      "CAVE",
+      "DONE",
+      "COVE",
+      "DOME",
+      "CANE",
+      "COME",
+      "CONE",
+      "DOVE",
+      "COPE"
+    ],
+    "steps": 7,
+    "clues": [
+      "Reach CAME in exactly 7 steps.",
+      "Leave DOME out of the ladder.",
+      "Step 5 changes the first letter.",
+      "Be sure to use COME.",
+      "At step 4, the third letter is N."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "skip",
+        "DOME"
+      ],
+      [
+        "pos",
+        5,
+        1
+      ],
+      [
+        "use",
+        "COME"
+      ],
+      [
+        "at",
+        4,
+        3,
+        "N"
+      ]
+    ],
+    "solution": [
+      "ROPE",
+      "COPE",
+      "COVE",
+      "DOVE",
+      "DONE",
+      "CONE",
+      "COME",
+      "CAME"
+    ],
+    "title": "A Ship’s Wake",
+    "postcard": "A ship is out of sight by the time its wake reaches the beach."
+  },
+  {
+    "id": 30,
+    "level": "Stretch",
+    "start": "KEEL",
+    "goal": "REAP",
+    "bank": [
+      "HEAR",
+      "HEAP",
+      "HEEL",
+      "PEEL",
+      "REAL",
+      "REAR",
+      "PEAR",
+      "HEAL",
+      "PEAL",
+      "REEL"
+    ],
+    "steps": 7,
+    "clues": [
+      "Reach REAP in exactly 7 steps.",
+      "Step 4 changes the fourth letter.",
+      "Use REAL somewhere along the way.",
+      "Leave PEEL out of the ladder.",
+      "Be sure to use PEAL."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "pos",
+        4,
+        4
+      ],
+      [
+        "use",
+        "REAL"
+      ],
+      [
+        "skip",
+        "PEEL"
+      ],
+      [
+        "use",
+        "PEAL"
+      ]
+    ],
+    "solution": [
+      "KEEL",
+      "REEL",
+      "REAL",
+      "PEAL",
+      "PEAR",
+      "HEAR",
+      "HEAP",
+      "REAP"
+    ],
+    "title": "The West Light",
+    "postcard": "The western windows of the lighthouse flash a brilliant gold."
+  },
+  {
+    "id": 31,
+    "level": "Stretch",
+    "start": "WAKE",
+    "goal": "CAPE",
+    "bank": [
+      "WAGE",
+      "SAKE",
+      "TAKE",
+      "CAKE",
+      "CAGE",
+      "TAME",
+      "SAME",
+      "SAGE",
+      "CAME",
+      "TAPE"
+    ],
+    "steps": 7,
+    "clues": [
+      "Take exactly 7 steps to reach CAPE.",
+      "At step 5, the third letter is M.",
+      "Leave SAME in the bank.",
+      "Use SAKE somewhere along the way.",
+      "At step 4, the third letter is K."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "at",
+        5,
+        3,
+        "M"
+      ],
+      [
+        "skip",
+        "SAME"
+      ],
+      [
+        "use",
+        "SAKE"
+      ],
+      [
+        "at",
+        4,
+        3,
+        "K"
+      ]
+    ],
+    "solution": [
+      "WAKE",
+      "WAGE",
+      "SAGE",
+      "SAKE",
+      "TAKE",
+      "TAME",
+      "CAME",
+      "CAPE"
+    ],
+    "title": "An Old Skiff",
+    "postcard": "The old skiff is home to a pot of bright red geraniums."
+  },
+  {
+    "id": 32,
+    "level": "Stretch",
+    "start": "GULL",
+    "goal": "HULL",
+    "bank": [
+      "BILL",
+      "DILL",
+      "GILL",
+      "BULL",
+      "WELL",
+      "HILL",
+      "BELL",
+      "WILL",
+      "DULL",
+      "DELL"
+    ],
+    "steps": 7,
+    "clues": [
+      "Take exactly 7 steps to reach HULL.",
+      "Keep DELL off your route.",
+      "Make a stop at BELL.",
+      "At step 5, the second letter is I.",
+      "Be sure to use DILL."
+    ],
+    "rules": [
+      [
+        "steps",
+        7
+      ],
+      [
+        "skip",
+        "DELL"
+      ],
+      [
+        "use",
+        "BELL"
+      ],
+      [
+        "at",
+        5,
+        2,
+        "I"
+      ],
+      [
+        "use",
+        "DILL"
+      ]
+    ],
+    "solution": [
+      "GULL",
+      "BULL",
+      "BELL",
+      "WELL",
+      "WILL",
+      "DILL",
+      "DULL",
+      "HULL"
+    ],
+    "title": "A Late Catch",
+    "postcard": "At the last cast of the day, a blue cap comes up on the hook."
+  },
+  {
+    "id": 33,
+    "level": "Stretch",
+    "start": "LURE",
+    "goal": "FOLD",
+    "bank": [
+      "FOOD",
+      "HOSE",
+      "HOOD",
+      "HOOT",
+      "FOOT",
+      "HOST",
+      "LOSE",
+      "HOLE",
+      "HOLD",
+      "LOST",
+      "LORE"
+    ],
+    "steps": 8,
+    "clues": [
+      "Reach FOLD in exactly 8 steps.",
+      "Pass through HOLD on the way to FOLD.",
+      "Make a stop at HOST.",
+      "At step 6, the third letter is O.",
+      "Be sure to use HOSE."
+    ],
+    "rules": [
+      [
+        "steps",
+        8
+      ],
+      [
+        "use",
+        "HOLD"
+      ],
+      [
+        "use",
+        "HOST"
+      ],
+      [
+        "at",
+        6,
+        3,
+        "O"
+      ],
+      [
+        "use",
+        "HOSE"
+      ]
+    ],
+    "solution": [
+      "LURE",
+      "LORE",
+      "LOSE",
+      "HOSE",
+      "HOST",
+      "HOOT",
+      "HOOD",
+      "HOLD",
+      "FOLD"
+    ],
+    "title": "The Channel Mark",
+    "postcard": "A cormorant has claimed the top of the channel marker."
+  },
+  {
+    "id": 34,
+    "level": "Stretch",
+    "start": "DIVE",
+    "goal": "TOTE",
+    "bank": [
+      "COVE",
+      "DINE",
+      "DOVE",
+      "DIME",
+      "DONE",
+      "COME",
+      "NONE",
+      "CONE",
+      "NOTE",
+      "DOME",
+      "TONE"
+    ],
+    "steps": 8,
+    "clues": [
+      "Reach TOTE in exactly 8 steps.",
+      "At step 3, the third letter is M.",
+      "On step 8, change the first letter.",
+      "Include DOVE in your ladder.",
+      "At step 4, the second letter is O."
+    ],
+    "rules": [
+      [
+        "steps",
+        8
+      ],
+      [
+        "at",
+        3,
+        3,
+        "M"
+      ],
+      [
+        "pos",
+        8,
+        1
+      ],
+      [
+        "use",
+        "DOVE"
+      ],
+      [
+        "at",
+        4,
+        2,
+        "O"
+      ]
+    ],
+    "solution": [
+      "DIVE",
+      "DOVE",
+      "COVE",
+      "COME",
+      "DOME",
+      "DONE",
+      "NONE",
+      "NOTE",
+      "TOTE"
+    ],
+    "title": "Supper Bells",
+    "postcard": "Through an open window comes the clatter of spoons and bowls."
+  },
+  {
+    "id": 35,
+    "level": "Stretch",
+    "start": "TIME",
+    "goal": "TABS",
+    "bank": [
+      "TILE",
+      "CAPE",
+      "TALE",
+      "CANS",
+      "TAME",
+      "CAPS",
+      "CABS",
+      "CAME",
+      "TAPE",
+      "TAPS",
+      "CANE"
+    ],
+    "steps": 8,
+    "clues": [
+      "The full trip takes exactly 8 steps.",
+      "The word at step 2 starts with T.",
+      "Make a stop at TAPE.",
+      "The word at step 6 ends in S.",
+      "On step 4, change the first letter."
+    ],
+    "rules": [
+      [
+        "steps",
+        8
+      ],
+      [
+        "at",
+        2,
+        1,
+        "T"
+      ],
+      [
+        "use",
+        "TAPE"
+      ],
+      [
+        "at",
+        6,
+        4,
+        "S"
+      ],
+      [
+        "pos",
+        4,
+        1
+      ]
+    ],
+    "solution": [
+      "TIME",
+      "TILE",
+      "TALE",
+      "TAPE",
+      "CAPE",
+      "CANE",
+      "CANS",
+      "CABS",
+      "TABS"
+    ],
+    "title": "The Ticket Booth",
+    "postcard": "The ticket clerk saves the very last stub for a young collector."
+  },
+  {
+    "id": 36,
+    "level": "Stretch",
+    "start": "BOOT",
+    "goal": "HOOT",
+    "bank": [
+      "LOON",
+      "COOK",
+      "COOP",
+      "LOOK",
+      "COOT",
+      "NOOK",
+      "LOOP",
+      "BOON",
+      "NOON",
+      "BOOK",
+      "HOOK"
+    ],
+    "steps": 8,
+    "clues": [
+      "The full trip takes exactly 8 steps.",
+      "Use LOON somewhere along the way.",
+      "Skip LOOK on this trip.",
+      "Include NOOK in your ladder.",
+      "The word at step 5 ends in N."
+    ],
+    "rules": [
+      [
+        "steps",
+        8
+      ],
+      [
+        "use",
+        "LOON"
+      ],
+      [
+        "skip",
+        "LOOK"
+      ],
+      [
+        "use",
+        "NOOK"
+      ],
+      [
+        "at",
+        5,
+        4,
+        "N"
+      ]
+    ],
+    "solution": [
+      "BOOT",
+      "COOT",
+      "COOP",
+      "LOOP",
+      "LOON",
+      "NOON",
+      "NOOK",
+      "HOOK",
+      "HOOT"
+    ],
+    "title": "Masts at Dusk",
+    "postcard": "The evening sky shows through a fine web of ropes."
+  },
+  {
+    "id": 37,
+    "level": "Stretch",
+    "start": "ROCK",
+    "goal": "RING",
+    "bank": [
+      "RUNG",
+      "DUNK",
+      "DUCK",
+      "SINK",
+      "SING",
+      "SUNK",
+      "DESK",
+      "DOCK",
+      "DUSK",
+      "RINK",
+      "DECK",
+      "SUNG"
+    ],
+    "steps": 9,
+    "clues": [
+      "The full trip takes exactly 9 steps.",
+      "Leave RUNG in the bank.",
+      "Make a stop at SINK.",
+      "The word at step 5 ends in K.",
+      "Pass through SING on the way to RING."
+    ],
+    "rules": [
+      [
+        "steps",
+        9
+      ],
+      [
+        "skip",
+        "RUNG"
+      ],
+      [
+        "use",
+        "SINK"
+      ],
+      [
+        "at",
+        5,
+        4,
+        "K"
+      ],
+      [
+        "use",
+        "SING"
+      ]
+    ],
+    "solution": [
+      "ROCK",
+      "DOCK",
+      "DECK",
+      "DESK",
+      "DUSK",
+      "DUNK",
+      "SUNK",
+      "SINK",
+      "SING",
+      "RING"
+    ],
+    "title": "The Last Launch",
+    "postcard": "One late passenger boards with a cello in a case."
+  },
+  {
+    "id": 38,
+    "level": "Stretch",
+    "start": "TUNA",
+    "goal": "DARK",
+    "bank": [
+      "DUNK",
+      "LUCK",
+      "BUNK",
+      "BARK",
+      "DUNE",
+      "LARK",
+      "BANK",
+      "DUCK",
+      "LACK",
+      "BUCK",
+      "BACK",
+      "TUNE"
+    ],
+    "steps": 9,
+    "clues": [
+      "Reach DARK in exactly 9 steps.",
+      "At step 6, the third letter is C.",
+      "Use BUCK somewhere along the way.",
+      "Keep LUCK off your route.",
+      "Make a stop at BUNK."
+    ],
+    "rules": [
+      [
+        "steps",
+        9
+      ],
+      [
+        "at",
+        6,
+        3,
+        "C"
+      ],
+      [
+        "use",
+        "BUCK"
+      ],
+      [
+        "skip",
+        "LUCK"
+      ],
+      [
+        "use",
+        "BUNK"
+      ]
+    ],
+    "solution": [
+      "TUNA",
+      "TUNE",
+      "DUNE",
+      "DUNK",
+      "BUNK",
+      "BUCK",
+      "BACK",
+      "LACK",
+      "LARK",
+      "DARK"
+    ],
+    "title": "A Cabin Lamp",
+    "postcard": "The lamp in the cabin swings gently over an open book."
+  },
+  {
+    "id": 39,
+    "level": "Stretch",
+    "start": "RAIL",
+    "goal": "BUNK",
+    "bank": [
+      "LAID",
+      "HAIR",
+      "BAND",
+      "SAIL",
+      "SAID",
+      "BANK",
+      "HAIL",
+      "SAND",
+      "LAIR",
+      "LAND",
+      "SANK",
+      "SUNK"
+    ],
+    "steps": 9,
+    "clues": [
+      "The full trip takes exactly 9 steps.",
+      "Be sure to use BANK.",
+      "The word at step 6 starts with S.",
+      "The word at step 7 ends in K.",
+      "On step 5, change the first letter."
+    ],
+    "rules": [
+      [
+        "steps",
+        9
+      ],
+      [
+        "use",
+        "BANK"
+      ],
+      [
+        "at",
+        6,
+        1,
+        "S"
+      ],
+      [
+        "at",
+        7,
+        4,
+        "K"
+      ],
+      [
+        "pos",
+        5,
+        1
+      ]
+    ],
+    "solution": [
+      "RAIL",
+      "HAIL",
+      "HAIR",
+      "LAIR",
+      "LAID",
+      "SAID",
+      "SAND",
+      "SANK",
+      "BANK",
+      "BUNK"
+    ],
+    "title": "Moon on the Bay",
+    "postcard": "The moon lays a silver path all the way to the landing."
+  },
+  {
+    "id": 40,
+    "level": "Stretch",
+    "start": "DAWN",
+    "goal": "MATE",
+    "bank": [
+      "DARE",
+      "RAKE",
+      "WAKE",
+      "WARN",
+      "DARN",
+      "WARE",
+      "RATE",
+      "RARE",
+      "YAWN",
+      "MAKE",
+      "YARN",
+      "MARE"
+    ],
+    "steps": 9,
+    "clues": [
+      "Take exactly 9 steps to reach MATE.",
+      "Use WAKE somewhere along the way.",
+      "Include MARE in your ladder.",
+      "On step 3, change the first letter.",
+      "The word at step 2 ends in N."
+    ],
+    "rules": [
+      [
+        "steps",
+        9
+      ],
+      [
+        "use",
+        "WAKE"
+      ],
+      [
+        "use",
+        "MARE"
+      ],
+      [
+        "pos",
+        3,
+        1
+      ],
+      [
+        "at",
+        2,
+        4,
+        "N"
+      ]
+    ],
+    "solution": [
+      "DAWN",
+      "YAWN",
+      "YARN",
+      "WARN",
+      "WARE",
+      "WAKE",
+      "RAKE",
+      "RARE",
+      "MARE",
+      "MATE"
+    ],
+    "title": "A Light for Home",
+    "postcard": "A porch light blinks twice across the water. Someone waves back."
+  }
+]
