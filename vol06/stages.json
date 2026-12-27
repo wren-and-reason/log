@@ -1,0 +1,4801 @@
+[
+  {
+    "id": 1,
+    "title": "Pies Behind the Screen",
+    "setup": "The first four pies are cooling behind a little screen door. Which baker gets each ribbon?",
+    "people": [
+      "Ed",
+      "Mel",
+      "Alice",
+      "Amy"
+    ],
+    "items": [
+      "Apple pie",
+      "Peach pie",
+      "Cherry pie",
+      "Pear pie"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          3,
+          5
+        ],
+        "text": "Amy brought the peach pie."
+      },
+      {
+        "rule": [
+          "=",
+          6,
+          10
+        ],
+        "text": "The cherry pie won the white ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          3,
+          11
+        ],
+        "text": "Amy took the green ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          7,
+          9
+        ],
+        "text": "The red ribbon went to the pear pie."
+      },
+      {
+        "rule": [
+          "=",
+          2,
+          10
+        ],
+        "text": "The white ribbon went to Alice."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          9
+        ],
+        "text": "Ed took the red ribbon."
+      }
+    ],
+    "answer": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Mel",
+        "entry": "Apple pie"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Ed",
+        "entry": "Pear pie"
+      },
+      {
+        "ribbon": "White",
+        "person": "Alice",
+        "entry": "Cherry pie"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Amy",
+        "entry": "Peach pie"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Under the Quilt Tent",
+    "setup": "A breeze lifts the corners of four quilts. The judges have clipped a ribbon to each one.",
+    "people": [
+      "Faith",
+      "Saul",
+      "Jay",
+      "Piper"
+    ],
+    "items": [
+      "Star quilt",
+      "Log cabin",
+      "Pinwheel",
+      "Hexagon"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          2,
+          7
+        ],
+        "text": "Jay entered “Hexagon.”"
+      },
+      {
+        "rule": [
+          "=",
+          4,
+          8
+        ],
+        "text": "“Star Quilt” took the blue ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          10
+        ],
+        "text": "The white ribbon went to Saul."
+      },
+      {
+        "rule": [
+          "=",
+          3,
+          8
+        ],
+        "text": "Piper won the blue ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          7,
+          11
+        ],
+        "text": "“Hexagon” took the green ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          6
+        ],
+        "text": "Saul brought “Pinwheel.”"
+      }
+    ],
+    "answer": [
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Piper",
+        "entry": "Star quilt"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Faith",
+        "entry": "Log cabin"
+      },
+      {
+        "ribbon": "White",
+        "person": "Saul",
+        "entry": "Pinwheel"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Jay",
+        "entry": "Hexagon"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "The Biscuit Basket",
+    "setup": "A square of gingham keeps the biscuits warm until the judges arrive.",
+    "people": [
+      "Bonnie",
+      "Jane",
+      "Leon",
+      "Wayne"
+    ],
+    "items": [
+      "Cheddar",
+      "Dill",
+      "Buttermilk",
+      "Chive"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          1,
+          6
+        ],
+        "text": "“Buttermilk” was Jane’s entry."
+      },
+      {
+        "rule": [
+          "=",
+          5,
+          11
+        ],
+        "text": "“Dill” took the green ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          2,
+          10
+        ],
+        "text": "Leon won the white ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          5
+        ],
+        "text": "“Dill” was Bonnie’s entry."
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          9
+        ],
+        "text": "Jane took the red ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          7,
+          10
+        ],
+        "text": "The white ribbon went to “Chive.”"
+      }
+    ],
+    "answer": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Wayne",
+        "entry": "Cheddar"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Jane",
+        "entry": "Buttermilk"
+      },
+      {
+        "ribbon": "White",
+        "person": "Leon",
+        "entry": "Chive"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Bonnie",
+        "entry": "Dill"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "A Row of Sunflowers",
+    "setup": "A volunteer stands on a milk crate to measure the tallest bloom.",
+    "people": [
+      "Marco",
+      "Rosa",
+      "Sue",
+      "Cole"
+    ],
+    "items": [
+      "Gold Ray",
+      "Sunspot",
+      "Lemon Queen",
+      "Teddy Bear"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          6,
+          9
+        ],
+        "text": "The red ribbon went to “Lemon Queen.”"
+      },
+      {
+        "rule": [
+          "=",
+          5,
+          10
+        ],
+        "text": "“Sunspot” won the white ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          3,
+          9
+        ],
+        "text": "Cole took the red ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          8
+        ],
+        "text": "Marco took the blue ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          10
+        ],
+        "text": "The white ribbon went to Rosa."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          7
+        ],
+        "text": "Marco brought “Teddy Bear.”"
+      }
+    ],
+    "answer": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Marco",
+        "entry": "Teddy Bear"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Cole",
+        "entry": "Lemon Queen"
+      },
+      {
+        "ribbon": "White",
+        "person": "Rosa",
+        "entry": "Sunspot"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Sue",
+        "entry": "Gold Ray"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Jars in the Window",
+    "setup": "Morning light shines through the jelly jars on the kitchen windowsill.",
+    "people": [
+      "Greg",
+      "Mae",
+      "Sonny",
+      "Rusty"
+    ],
+    "items": [
+      "Plum jelly",
+      "Grape jelly",
+      "Mint jelly",
+      "Crab apple jelly"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          2,
+          10
+        ],
+        "text": "The white ribbon went to Sonny."
+      },
+      {
+        "rule": [
+          "=",
+          7,
+          10
+        ],
+        "text": "The white ribbon went to the crab apple jelly."
+      },
+      {
+        "rule": [
+          "gap",
+          6,
+          7,
+          1
+        ],
+        "text": "The mint jelly finished one place above the crab apple jelly."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          8
+        ],
+        "text": "Greg won the blue ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          11
+        ],
+        "text": "Rusty didn’t win the green ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          1,
+          4
+        ],
+        "text": "Mae didn’t enter the plum jelly."
+      }
+    ],
+    "answer": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Greg",
+        "entry": "Plum jelly"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Rusty",
+        "entry": "Mint jelly"
+      },
+      {
+        "ribbon": "White",
+        "person": "Sonny",
+        "entry": "Crab apple jelly"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Mae",
+        "entry": "Grape jelly"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "A Dusting of Clay",
+    "setup": "Four potters gather around a table still dusted with clay.",
+    "people": [
+      "Toby",
+      "Emma",
+      "Hank",
+      "Walt"
+    ],
+    "items": [
+      "Tea bowl",
+      "Pitcher",
+      "Flowerpot",
+      "Vase"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          0,
+          5
+        ],
+        "text": "The pitcher was Toby’s entry."
+      },
+      {
+        "rule": [
+          "=",
+          3,
+          10
+        ],
+        "text": "The white ribbon went to Walt."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          6,
+          1
+        ],
+        "text": "The flowerpot finished one place below the tea bowl."
+      },
+      {
+        "rule": [
+          "!",
+          4,
+          8
+        ],
+        "text": "The tea bowl didn’t win the blue ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          11
+        ],
+        "text": "Toby won the green ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          4
+        ],
+        "text": "Emma brought the tea bowl."
+      }
+    ],
+    "answer": [
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Hank",
+        "entry": "Vase"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Emma",
+        "entry": "Tea bowl"
+      },
+      {
+        "ribbon": "White",
+        "person": "Walt",
+        "entry": "Flowerpot"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Toby",
+        "entry": "Pitcher"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "A Pinch of Salt",
+    "setup": "The judges pass around a fresh plate of crackers for the pickle contest.",
+    "people": [
+      "Rita",
+      "Cody",
+      "Gail",
+      "Ken"
+    ],
+    "items": [
+      "Dill spear",
+      "Okra",
+      "Hot pepper",
+      "Beet"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          4,
+          9
+        ],
+        "text": "“Dill Spear” won the red ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          3,
+          5
+        ],
+        "text": "“Okra” was Ken’s entry."
+      },
+      {
+        "rule": [
+          "!",
+          1,
+          11
+        ],
+        "text": "Cody didn’t win the green ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          2,
+          9
+        ],
+        "text": "Gail didn’t win the red ribbon."
+      },
+      {
+        "rule": [
+          "gap",
+          3,
+          4,
+          1
+        ],
+        "text": "“Dill Spear” finished one place below Ken."
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          6
+        ],
+        "text": "Cody entered “Hot Pepper.”"
+      }
+    ],
+    "answer": [
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Ken",
+        "entry": "Okra"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Rita",
+        "entry": "Dill spear"
+      },
+      {
+        "ribbon": "White",
+        "person": "Cody",
+        "entry": "Hot pepper"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Gail",
+        "entry": "Beet"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "On the Clothesline",
+    "setup": "A short clothesline between two posts holds the hand-knit hats.",
+    "people": [
+      "Ava",
+      "Jack",
+      "Hugh",
+      "Cora"
+    ],
+    "items": [
+      "Beret",
+      "Bonnet",
+      "Beanie",
+      "Sun hat"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          3,
+          5
+        ],
+        "text": "The bonnet was Cora’s entry."
+      },
+      {
+        "rule": [
+          "!",
+          1,
+          8
+        ],
+        "text": "Jack didn’t win the blue ribbon."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          2,
+          1
+        ],
+        "text": "The bonnet finished one place above Hugh."
+      },
+      {
+        "rule": [
+          "=",
+          2,
+          10
+        ],
+        "text": "Hugh took the white ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          2,
+          7
+        ],
+        "text": "The sun hat was Hugh’s entry."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          4
+        ],
+        "text": "The beret was Ava’s entry."
+      }
+    ],
+    "answer": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Ava",
+        "entry": "Beret"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Cora",
+        "entry": "Bonnet"
+      },
+      {
+        "ribbon": "White",
+        "person": "Hugh",
+        "entry": "Sun hat"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Jack",
+        "entry": "Beanie"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "The Carving Bench",
+    "setup": "The woodworkers brush the last curls of pine from the display bench.",
+    "people": [
+      "Joyce",
+      "Nell",
+      "Ellis",
+      "Tim"
+    ],
+    "items": [
+      "Owl",
+      "Duck",
+      "Trout",
+      "Wren"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          1,
+          7
+        ],
+        "text": "Nell entered the wren."
+      },
+      {
+        "rule": [
+          "=",
+          4,
+          9
+        ],
+        "text": "The owl took the red ribbon."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          7,
+          1
+        ],
+        "text": "The wren finished one place below the owl."
+      },
+      {
+        "rule": [
+          "!",
+          2,
+          5
+        ],
+        "text": "Ellis didn’t enter the duck."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          6
+        ],
+        "text": "Joyce brought the trout."
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          11
+        ],
+        "text": "Tim didn’t win the green ribbon."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Tim",
+        "entry": "Duck"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Ellis",
+        "entry": "Owl"
+      },
+      {
+        "ribbon": "White",
+        "person": "Nell",
+        "entry": "Wren"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Joyce",
+        "entry": "Trout"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Barns in Miniature",
+    "setup": "Tiny hay bales sit outside the four model barns in the exhibit hall.",
+    "people": [
+      "Bert",
+      "Stella",
+      "Lil",
+      "Gina"
+    ],
+    "items": [
+      "Round barn",
+      "Stone barn",
+      "Red barn",
+      "Pole barn"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          1,
+          7
+        ],
+        "text": "Stella entered “Pole Barn.”"
+      },
+      {
+        "rule": [
+          "=",
+          2,
+          6
+        ],
+        "text": "Lil brought “Red Barn.”"
+      },
+      {
+        "rule": [
+          "gap",
+          0,
+          2,
+          1
+        ],
+        "text": "Bert finished one place above Lil."
+      },
+      {
+        "rule": [
+          "=",
+          4,
+          8
+        ],
+        "text": "“Round Barn” took the blue ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          4
+        ],
+        "text": "Bert entered “Round Barn.”"
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          11
+        ],
+        "text": "Gina didn’t win the green ribbon."
+      }
+    ],
+    "answer": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Bert",
+        "entry": "Round barn"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Lil",
+        "entry": "Red barn"
+      },
+      {
+        "ribbon": "White",
+        "person": "Gina",
+        "entry": "Stone barn"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Stella",
+        "entry": "Pole barn"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "An Armful of Herbs",
+    "setup": "The garden club ties each bundle of herbs with kitchen string.",
+    "people": [
+      "Leah",
+      "Dean",
+      "Val",
+      "Will"
+    ],
+    "items": [
+      "Rosemary",
+      "Mint",
+      "Thyme",
+      "Sage"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          1,
+          6
+        ],
+        "text": "Dean brought the thyme."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          7,
+          1
+        ],
+        "text": "The sage finished one place below the rosemary."
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          9
+        ],
+        "text": "Will didn’t win the red ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          2,
+          5
+        ],
+        "text": "Val brought the mint."
+      },
+      {
+        "rule": [
+          "!",
+          4,
+          10
+        ],
+        "text": "The rosemary didn’t win the white ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          2,
+          8
+        ],
+        "text": "The blue ribbon went to Val."
+      }
+    ],
+    "answer": [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Val",
+        "entry": "Mint"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Leah",
+        "entry": "Rosemary"
+      },
+      {
+        "ribbon": "White",
+        "person": "Will",
+        "entry": "Sage"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Dean",
+        "entry": "Thyme"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Four Teapots",
+    "setup": "Four kinds of tea are ready for a blind tasting on the porch.",
+    "people": [
+      "Eliza",
+      "Geoff",
+      "Ali",
+      "Nina"
+    ],
+    "items": [
+      "Peach tea",
+      "Chai",
+      "Green tea",
+      "Mint tea"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          5,
+          11
+        ],
+        "text": "The green ribbon went to the chai."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          4
+        ],
+        "text": "Eliza entered the peach tea."
+      },
+      {
+        "rule": [
+          "!",
+          2,
+          9
+        ],
+        "text": "Ali didn’t win the red ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          8
+        ],
+        "text": "Nina didn’t win the blue ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          6,
+          10
+        ],
+        "text": "The green tea took the white ribbon."
+      },
+      {
+        "rule": [
+          "gap",
+          0,
+          2,
+          1
+        ],
+        "text": "Eliza finished one place above Ali."
+      }
+    ],
+    "answer": [
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Geoff",
+        "entry": "Mint tea"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Eliza",
+        "entry": "Peach tea"
+      },
+      {
+        "ribbon": "White",
+        "person": "Ali",
+        "entry": "Green tea"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Nina",
+        "entry": "Chai"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Pictures of Home",
+    "setup": "Four photographs hang on the wall behind the grandstand seats.",
+    "people": [
+      "Owen",
+      "Frank",
+      "Jo",
+      "Mina"
+    ],
+    "items": [
+      "Millpond",
+      "Hay wagon",
+      "Depot",
+      "Windmill"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          7,
+          8
+        ],
+        "text": "The blue ribbon went to “Windmill.”"
+      },
+      {
+        "rule": [
+          "gap",
+          0,
+          2,
+          1
+        ],
+        "text": "Jo finished one place below Owen."
+      },
+      {
+        "rule": [
+          "!",
+          6,
+          9
+        ],
+        "text": "“Depot” didn’t win the red ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          5,
+          11
+        ],
+        "text": "“Hay Wagon” took the green ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          4
+        ],
+        "text": "Mina didn’t enter “Millpond.”"
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          10
+        ],
+        "text": "Owen won the white ribbon."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Mina",
+        "entry": "Windmill"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Frank",
+        "entry": "Millpond"
+      },
+      {
+        "ribbon": "White",
+        "person": "Owen",
+        "entry": "Depot"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Jo",
+        "entry": "Hay wagon"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Bread by the Slice",
+    "setup": "A silver bread knife rests beside the last four loaves of the morning.",
+    "people": [
+      "Rina",
+      "Nora",
+      "Vera",
+      "Sasha"
+    ],
+    "items": [
+      "Rye bread",
+      "Oat bread",
+      "Sourdough",
+      "Cornbread"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Gentle",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          0,
+          10
+        ],
+        "text": "Rina took the white ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          0,
+          6
+        ],
+        "text": "Rina entered the sourdough."
+      },
+      {
+        "rule": [
+          "=",
+          4,
+          9
+        ],
+        "text": "The red ribbon went to the rye bread."
+      },
+      {
+        "rule": [
+          "=",
+          3,
+          7
+        ],
+        "text": "Sasha brought the cornbread."
+      },
+      {
+        "rule": [
+          "gap",
+          2,
+          0,
+          1
+        ],
+        "text": "Vera finished one place above Rina."
+      },
+      {
+        "rule": [
+          "!",
+          1,
+          11
+        ],
+        "text": "Nora didn’t win the green ribbon."
+      }
+    ],
+    "answer": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Nora",
+        "entry": "Oat bread"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Vera",
+        "entry": "Rye bread"
+      },
+      {
+        "ribbon": "White",
+        "person": "Rina",
+        "entry": "Sourdough"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Sasha",
+        "entry": "Cornbread"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Lunch on the Lawn",
+    "setup": "The noon whistle blows just as the judges lift the lids on the picnic baskets.",
+    "people": [
+      "Dot",
+      "Ruth",
+      "Dina",
+      "Ada"
+    ],
+    "items": [
+      "Ham roll",
+      "Egg salad",
+      "Deviled egg",
+      "Slaw"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "pair",
+          7,
+          5,
+          8,
+          9
+        ],
+        "text": "The slaw and the egg salad took the blue and red ribbons, in some order."
+      },
+      {
+        "rule": [
+          "higher",
+          3,
+          0
+        ],
+        "text": "Ada placed higher than Dot."
+      },
+      {
+        "rule": [
+          "=",
+          7,
+          8
+        ],
+        "text": "The blue ribbon went to the slaw."
+      },
+      {
+        "rule": [
+          "gap",
+          2,
+          4,
+          1
+        ],
+        "text": "Dina finished one place above the ham roll."
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          11
+        ],
+        "text": "Ruth took the green ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          2,
+          10
+        ],
+        "text": "Dina didn’t win the white ribbon."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Ada",
+        "entry": "Slaw"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Dina",
+        "entry": "Egg salad"
+      },
+      {
+        "ribbon": "White",
+        "person": "Dot",
+        "entry": "Ham roll"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Ruth",
+        "entry": "Deviled egg"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "The Maple Table",
+    "setup": "The sugarhouse crew has set out four treats made with maple syrup.",
+    "people": [
+      "Vince",
+      "Jan",
+      "Bob",
+      "Hector"
+    ],
+    "items": [
+      "Fudge",
+      "Taffy",
+      "Maple nut",
+      "Praline"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "higher",
+          4,
+          6
+        ],
+        "text": "“Maple Nut” finished below “Fudge.”"
+      },
+      {
+        "rule": [
+          "higher",
+          5,
+          7
+        ],
+        "text": "“Taffy” placed higher than “Praline.”"
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          1,
+          2
+        ],
+        "text": "“Fudge” finished two places above Jan."
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          10
+        ],
+        "text": "Hector didn’t win the white ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          0,
+          6
+        ],
+        "text": "Vince didn’t enter “Maple Nut.”"
+      },
+      {
+        "rule": [
+          "pair",
+          3,
+          5,
+          8,
+          10
+        ],
+        "text": "Hector and the exhibitor who entered “Taffy” won the blue and white ribbons, in some order."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Hector",
+        "entry": "Fudge"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Bob",
+        "entry": "Maple nut"
+      },
+      {
+        "ribbon": "White",
+        "person": "Jan",
+        "entry": "Taffy"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Vince",
+        "entry": "Praline"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Four Friendly Scarecrows",
+    "setup": "A row of straw hats bobs in the breeze at the edge of the corn patch.",
+    "people": [
+      "Lane",
+      "Harry",
+      "Etta",
+      "Bill"
+    ],
+    "items": [
+      "Sailor",
+      "Cowboy",
+      "Farmer",
+      "Fiddler"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          2,
+          7
+        ],
+        "text": "Etta entered “Fiddler.”"
+      },
+      {
+        "rule": [
+          "pair",
+          7,
+          0,
+          8,
+          11
+        ],
+        "text": "Lane and the exhibitor who entered “Fiddler” won the blue and green ribbons, in some order."
+      },
+      {
+        "rule": [
+          "gap",
+          1,
+          0,
+          1
+        ],
+        "text": "Lane finished one place below Harry."
+      },
+      {
+        "rule": [
+          "!",
+          4,
+          9
+        ],
+        "text": "“Sailor” didn’t win the red ribbon."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          6,
+          1
+        ],
+        "text": "“Sailor” finished one place above “Farmer.”"
+      }
+    ],
+    "answer": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Etta",
+        "entry": "Fiddler"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Bill",
+        "entry": "Cowboy"
+      },
+      {
+        "ribbon": "White",
+        "person": "Harry",
+        "entry": "Sailor"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Lane",
+        "entry": "Farmer"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "By the Orchard Gate",
+    "setup": "The apple growers polish one last spot on each sample before judging begins.",
+    "people": [
+      "Chet",
+      "Elle",
+      "Noah",
+      "Willa"
+    ],
+    "items": [
+      "Gala",
+      "Fuji",
+      "Rome",
+      "Cortland"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "gap",
+          0,
+          5,
+          2
+        ],
+        "text": "“Fuji” finished two places below Chet."
+      },
+      {
+        "rule": [
+          "=",
+          2,
+          5
+        ],
+        "text": "Noah brought “Fuji.”"
+      },
+      {
+        "rule": [
+          "!",
+          1,
+          7
+        ],
+        "text": "Elle didn’t enter “Cortland.”"
+      },
+      {
+        "rule": [
+          "higher",
+          0,
+          7
+        ],
+        "text": "“Cortland” finished below Chet."
+      },
+      {
+        "rule": [
+          "higher",
+          1,
+          6
+        ],
+        "text": "Elle placed higher than “Rome.”"
+      }
+    ],
+    "answer": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Elle",
+        "entry": "Gala"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Chet",
+        "entry": "Rome"
+      },
+      {
+        "ribbon": "White",
+        "person": "Willa",
+        "entry": "Cortland"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Noah",
+        "entry": "Fuji"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "A Seam and a Hem",
+    "setup": "Four small sewing projects fit neatly inside the glass case by the door.",
+    "people": [
+      "Terry",
+      "Claire",
+      "Carl",
+      "Fern"
+    ],
+    "items": [
+      "Coin purse",
+      "Needle book",
+      "Key pouch",
+      "Apron"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "pair",
+          5,
+          6,
+          10,
+          8
+        ],
+        "text": "The needle book and the key pouch took the white and blue ribbons, in some order."
+      },
+      {
+        "rule": [
+          "gap",
+          1,
+          3,
+          1
+        ],
+        "text": "Claire finished one place above Fern."
+      },
+      {
+        "rule": [
+          "!",
+          4,
+          11
+        ],
+        "text": "The coin purse didn’t win the green ribbon."
+      },
+      {
+        "rule": [
+          "gap",
+          3,
+          2,
+          1
+        ],
+        "text": "Fern finished one place above Carl."
+      },
+      {
+        "rule": [
+          "!",
+          1,
+          4
+        ],
+        "text": "Claire didn’t enter the coin purse."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          6,
+          2
+        ],
+        "text": "The key pouch finished two places below the needle book."
+      }
+    ],
+    "answer": [
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Claire",
+        "entry": "Needle book"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Fern",
+        "entry": "Coin purse"
+      },
+      {
+        "ribbon": "White",
+        "person": "Carl",
+        "entry": "Key pouch"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Terry",
+        "entry": "Apron"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "A Ladder of Jam Jars",
+    "setup": "A stepladder makes a handy shelf for the jars in the summer jam contest.",
+    "people": [
+      "Mary",
+      "Ann",
+      "Erin",
+      "Seth"
+    ],
+    "items": [
+      "Plum jam",
+      "Peach jam",
+      "Fig jam",
+      "Berry jam"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          1,
+          8
+        ],
+        "text": "The blue ribbon went to Ann."
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          9
+        ],
+        "text": "Seth didn’t win the red ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          6,
+          10
+        ],
+        "text": "The fig jam didn’t win the white ribbon."
+      },
+      {
+        "rule": [
+          "higher",
+          5,
+          6
+        ],
+        "text": "The fig jam finished below the peach jam."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          0,
+          1
+        ],
+        "text": "Mary finished one place below the plum jam."
+      },
+      {
+        "rule": [
+          "pair",
+          7,
+          0,
+          9,
+          11
+        ],
+        "text": "Mary and the exhibitor who entered the berry jam won the red and green ribbons, in some order."
+      }
+    ],
+    "answer": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Ann",
+        "entry": "Peach jam"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Erin",
+        "entry": "Berry jam"
+      },
+      {
+        "ribbon": "White",
+        "person": "Seth",
+        "entry": "Plum jam"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Mary",
+        "entry": "Fig jam"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Fresh from the Woodshop",
+    "setup": "Visitors gather to watch the furniture makers demonstrate their craft.",
+    "people": [
+      "Molly",
+      "Marge",
+      "Lily",
+      "Helen"
+    ],
+    "items": [
+      "Rocker",
+      "Stool",
+      "Bench",
+      "Armchair"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          2,
+          4
+        ],
+        "text": "The rocker was Lily’s entry."
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          6
+        ],
+        "text": "Helen didn’t enter the bench."
+      },
+      {
+        "rule": [
+          "=",
+          6,
+          9
+        ],
+        "text": "The bench took the red ribbon."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          2,
+          2
+        ],
+        "text": "The stool finished two places above Lily."
+      },
+      {
+        "rule": [
+          "pair",
+          5,
+          1,
+          8,
+          11
+        ],
+        "text": "Marge and the exhibitor who entered the stool won the blue and green ribbons, in some order."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Helen",
+        "entry": "Stool"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Molly",
+        "entry": "Bench"
+      },
+      {
+        "ribbon": "White",
+        "person": "Lily",
+        "entry": "Rocker"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Marge",
+        "entry": "Armchair"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Signs by the Gate",
+    "setup": "Four hand-lettered signs point visitors toward different parts of the grounds.",
+    "people": [
+      "Leo",
+      "Robin",
+      "Norma",
+      "Calvin"
+    ],
+    "items": [
+      "Bandstand",
+      "Barn",
+      "Midway",
+      "Cider mill"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "!",
+          3,
+          6
+        ],
+        "text": "Calvin didn’t enter “Midway.”"
+      },
+      {
+        "rule": [
+          "=",
+          4,
+          9
+        ],
+        "text": "The red ribbon went to “Bandstand.”"
+      },
+      {
+        "rule": [
+          "!",
+          2,
+          4
+        ],
+        "text": "Norma didn’t enter “Bandstand.”"
+      },
+      {
+        "rule": [
+          "higher",
+          6,
+          5
+        ],
+        "text": "“Midway” placed higher than “Barn.”"
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          5
+        ],
+        "text": "“Barn” was Robin’s entry."
+      },
+      {
+        "rule": [
+          "pair",
+          3,
+          4,
+          8,
+          9
+        ],
+        "text": "Calvin and the exhibitor who entered “Bandstand” won the blue and red ribbons, in some order."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Calvin",
+        "entry": "Cider mill"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Leo",
+        "entry": "Bandstand"
+      },
+      {
+        "ribbon": "White",
+        "person": "Norma",
+        "entry": "Midway"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Robin",
+        "entry": "Barn"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "A Toast to Honey",
+    "setup": "The beekeepers have brought four kinds of honey to spoon onto warm toast.",
+    "people": [
+      "Ruby",
+      "Luis",
+      "Tom",
+      "Kate"
+    ],
+    "items": [
+      "Clover",
+      "Basswood",
+      "Buckwheat",
+      "Orange"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "gap",
+          1,
+          0,
+          1
+        ],
+        "text": "Ruby finished one place below Luis."
+      },
+      {
+        "rule": [
+          "pair",
+          2,
+          7,
+          11,
+          10
+        ],
+        "text": "Tom and the exhibitor who entered “Orange” won the green and white ribbons, in some order."
+      },
+      {
+        "rule": [
+          "!",
+          6,
+          10
+        ],
+        "text": "“Buckwheat” didn’t win the white ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          6,
+          11
+        ],
+        "text": "“Buckwheat” didn’t win the green ribbon."
+      },
+      {
+        "rule": [
+          "higher",
+          5,
+          7
+        ],
+        "text": "“Orange” finished below “Basswood.”"
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          4
+        ],
+        "text": "Luis brought “Clover.”"
+      }
+    ],
+    "answer": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Luis",
+        "entry": "Clover"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Ruby",
+        "entry": "Buckwheat"
+      },
+      {
+        "ribbon": "White",
+        "person": "Tom",
+        "entry": "Basswood"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Kate",
+        "entry": "Orange"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "By the Duck Pond",
+    "setup": "Small wooden boats bob beside the dock after the model boat show.",
+    "people": [
+      "Levi",
+      "Tia",
+      "Jean",
+      "Paul"
+    ],
+    "items": [
+      "Tugboat",
+      "Sailboat",
+      "Canoe",
+      "Skiff"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "pair",
+          7,
+          4,
+          8,
+          9
+        ],
+        "text": "The skiff and the tugboat took the blue and red ribbons, in some order."
+      },
+      {
+        "rule": [
+          "!",
+          3,
+          11
+        ],
+        "text": "Paul didn’t win the green ribbon."
+      },
+      {
+        "rule": [
+          "gap",
+          4,
+          5,
+          1
+        ],
+        "text": "The tugboat finished one place above the sailboat."
+      },
+      {
+        "rule": [
+          "!",
+          0,
+          8
+        ],
+        "text": "Levi didn’t win the blue ribbon."
+      },
+      {
+        "rule": [
+          "higher",
+          0,
+          5
+        ],
+        "text": "Levi placed higher than the sailboat."
+      },
+      {
+        "rule": [
+          "gap",
+          1,
+          6,
+          1
+        ],
+        "text": "Tia finished one place above the canoe."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Paul",
+        "entry": "Skiff"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Levi",
+        "entry": "Tugboat"
+      },
+      {
+        "ribbon": "White",
+        "person": "Tia",
+        "entry": "Sailboat"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Jean",
+        "entry": "Canoe"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "A Patch of Green",
+    "setup": "A line of chalk separates the four entries in the garden greens contest.",
+    "people": [
+      "Ella",
+      "Bev",
+      "Hope",
+      "Gabe"
+    ],
+    "items": [
+      "Kale",
+      "Chard",
+      "Spinach",
+      "Lettuce"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "!",
+          0,
+          8
+        ],
+        "text": "Ella didn’t win the blue ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          2,
+          7
+        ],
+        "text": "Hope didn’t enter the lettuce."
+      },
+      {
+        "rule": [
+          "gap",
+          6,
+          3,
+          1
+        ],
+        "text": "The spinach finished one place above Gabe."
+      },
+      {
+        "rule": [
+          "gap",
+          0,
+          1,
+          1
+        ],
+        "text": "Ella finished one place above Bev."
+      },
+      {
+        "rule": [
+          "gap",
+          1,
+          3,
+          1
+        ],
+        "text": "Bev finished one place above Gabe."
+      },
+      {
+        "rule": [
+          "higher",
+          0,
+          5
+        ],
+        "text": "Ella placed higher than the chard."
+      }
+    ],
+    "answer": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Hope",
+        "entry": "Kale"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Ella",
+        "entry": "Lettuce"
+      },
+      {
+        "ribbon": "White",
+        "person": "Bev",
+        "entry": "Spinach"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Gabe",
+        "entry": "Chard"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "From the Loom",
+    "setup": "Four weavers unroll their work across a long pine table.",
+    "people": [
+      "Fred",
+      "Clem",
+      "Bea",
+      "Josie"
+    ],
+    "items": [
+      "Rug",
+      "Scarf",
+      "Tea towel",
+      "Shawl"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          2,
+          11
+        ],
+        "text": "Bea took the green ribbon."
+      },
+      {
+        "rule": [
+          "=",
+          1,
+          7
+        ],
+        "text": "Clem brought the shawl."
+      },
+      {
+        "rule": [
+          "pair",
+          0,
+          5,
+          11,
+          9
+        ],
+        "text": "Fred and the exhibitor who entered the scarf won the green and red ribbons, in some order."
+      },
+      {
+        "rule": [
+          "higher",
+          4,
+          6
+        ],
+        "text": "The tea towel finished below the rug."
+      },
+      {
+        "rule": [
+          "higher",
+          0,
+          7
+        ],
+        "text": "The shawl finished below Fred."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Josie",
+        "entry": "Rug"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Fred",
+        "entry": "Tea towel"
+      },
+      {
+        "ribbon": "White",
+        "person": "Clem",
+        "entry": "Shawl"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Bea",
+        "entry": "Scarf"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "A Little Music",
+    "setup": "A quartet tries out the instruments from the string makers’ workshop.",
+    "people": [
+      "Don",
+      "Ivan",
+      "June",
+      "Joan"
+    ],
+    "items": [
+      "Fiddle",
+      "Banjo",
+      "Guitar",
+      "Mandolin"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "=",
+          5,
+          8
+        ],
+        "text": "The blue ribbon went to the banjo."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          7,
+          2
+        ],
+        "text": "The banjo finished two places above the mandolin."
+      },
+      {
+        "rule": [
+          "gap",
+          1,
+          7,
+          1
+        ],
+        "text": "The mandolin finished one place below Ivan."
+      },
+      {
+        "rule": [
+          "gap",
+          0,
+          1,
+          1
+        ],
+        "text": "Don finished one place above Ivan."
+      },
+      {
+        "rule": [
+          "!",
+          2,
+          11
+        ],
+        "text": "June didn’t win the green ribbon."
+      },
+      {
+        "rule": [
+          "!",
+          6,
+          9
+        ],
+        "text": "The guitar didn’t win the red ribbon."
+      }
+    ],
+    "answer": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Don",
+        "entry": "Banjo"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Ivan",
+        "entry": "Fiddle"
+      },
+      {
+        "ribbon": "White",
+        "person": "June",
+        "entry": "Mandolin"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Joan",
+        "entry": "Guitar"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "The Last Cookie",
+    "setup": "The judges split the last cookie on each plate as the band tunes up.",
+    "people": [
+      "John",
+      "Roger",
+      "Ned",
+      "Laura"
+    ],
+    "items": [
+      "Gingersnap",
+      "Shortbread",
+      "Wafer",
+      "Macaroon"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "level": "Steady",
+    "clues": [
+      {
+        "rule": [
+          "gap",
+          6,
+          0,
+          1
+        ],
+        "text": "John finished one place below the wafer."
+      },
+      {
+        "rule": [
+          "gap",
+          6,
+          5,
+          1
+        ],
+        "text": "The shortbread finished one place below the wafer."
+      },
+      {
+        "rule": [
+          "higher",
+          0,
+          3
+        ],
+        "text": "Laura finished below John."
+      },
+      {
+        "rule": [
+          "pair",
+          1,
+          3,
+          11,
+          8
+        ],
+        "text": "Roger and Laura took the green and blue ribbons, in some order."
+      },
+      {
+        "rule": [
+          "higher",
+          0,
+          2
+        ],
+        "text": "John placed higher than Ned."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          4,
+          1
+        ],
+        "text": "The gingersnap finished one place below the shortbread."
+      }
+    ],
+    "answer": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Roger",
+        "entry": "Wafer"
+      },
+      {
+        "ribbon": "Red",
+        "person": "John",
+        "entry": "Shortbread"
+      },
+      {
+        "ribbon": "White",
+        "person": "Ned",
+        "entry": "Gingersnap"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Laura",
+        "entry": "Macaroon"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Five Fancy Kites",
+    "setup": "The kite makers hold their finished work up against the late afternoon sky.",
+    "people": [
+      "Andy",
+      "Lou",
+      "Jill",
+      "Ola",
+      "Perry"
+    ],
+    "items": [
+      "Diamond",
+      "Dragon",
+      "Fish",
+      "Butterfly",
+      "Box kite"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "gap",
+          3,
+          6,
+          2
+        ],
+        "text": "“Dragon” finished two places below Ola."
+      },
+      {
+        "rule": [
+          "higher",
+          5,
+          0
+        ],
+        "text": "Andy finished below “Diamond.”"
+      },
+      {
+        "rule": [
+          "pair",
+          7,
+          4,
+          10,
+          14
+        ],
+        "text": "Perry and the exhibitor who entered “Fish” won the blue and yellow ribbons, in some order."
+      },
+      {
+        "rule": [
+          "gap",
+          8,
+          4,
+          1
+        ],
+        "text": "Perry finished one place below “Butterfly.”"
+      },
+      {
+        "rule": [
+          "gap",
+          0,
+          4,
+          2
+        ],
+        "text": "Andy finished two places above Perry."
+      },
+      {
+        "rule": [
+          "pair",
+          2,
+          6,
+          11,
+          12
+        ],
+        "text": "Jill and the exhibitor who entered “Dragon” won the red and white ribbons, in some order."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Ola",
+        "entry": "Fish"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Jill",
+        "entry": "Diamond"
+      },
+      {
+        "ribbon": "White",
+        "person": "Andy",
+        "entry": "Dragon"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Lou",
+        "entry": "Butterfly"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Perry",
+        "entry": "Box kite"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "A Garden in Glass",
+    "setup": "The terrarium table looks like a row of little worlds under glass.",
+    "people": [
+      "Steve",
+      "Ida",
+      "Jake",
+      "Ana",
+      "Tess"
+    ],
+    "items": [
+      "Fern cave",
+      "Moss hill",
+      "Pine grove",
+      "Bog garden",
+      "Sand dune"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "higher",
+          3,
+          8
+        ],
+        "text": "“Bog Garden” finished below Ana."
+      },
+      {
+        "rule": [
+          "gap",
+          3,
+          5,
+          2
+        ],
+        "text": "Ana finished two places above “Fern Cave.”"
+      },
+      {
+        "rule": [
+          "adjacent",
+          5,
+          0
+        ],
+        "text": "“Fern Cave” and Steve finished one place apart."
+      },
+      {
+        "rule": [
+          "pair",
+          6,
+          2,
+          11,
+          12
+        ],
+        "text": "Jake and the exhibitor who entered “Moss Hill” won the red and white ribbons, in some order."
+      },
+      {
+        "rule": [
+          "gap",
+          1,
+          3,
+          1
+        ],
+        "text": "Ana finished one place below Ida."
+      },
+      {
+        "rule": [
+          "pair",
+          5,
+          9,
+          13,
+          14
+        ],
+        "text": "“Fern Cave” and “Sand Dune” took the green and yellow ribbons, in some order."
+      }
+    ],
+    "answer": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Ida",
+        "entry": "Pine grove"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Ana",
+        "entry": "Moss hill"
+      },
+      {
+        "ribbon": "White",
+        "person": "Jake",
+        "entry": "Bog garden"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Tess",
+        "entry": "Fern cave"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Steve",
+        "entry": "Sand dune"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Vases on Wheels",
+    "setup": "A flower cart rolls in with five vases for the cutting garden contest.",
+    "people": [
+      "Les",
+      "Judy",
+      "Gemma",
+      "Dale",
+      "Jenn"
+    ],
+    "items": [
+      "Dahlia",
+      "Zinnia",
+      "Aster",
+      "Rose",
+      "Lily"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "gap",
+          1,
+          6,
+          1
+        ],
+        "text": "The zinnia finished one place below Judy."
+      },
+      {
+        "rule": [
+          "pair",
+          8,
+          9,
+          14,
+          11
+        ],
+        "text": "The rose and the lily took the yellow and red ribbons, in some order."
+      },
+      {
+        "rule": [
+          "pair",
+          3,
+          4,
+          11,
+          14
+        ],
+        "text": "Dale and Jenn took the red and yellow ribbons, in some order."
+      },
+      {
+        "rule": [
+          "higher",
+          2,
+          6
+        ],
+        "text": "The zinnia finished below Gemma."
+      },
+      {
+        "rule": [
+          "gap",
+          3,
+          6,
+          2
+        ],
+        "text": "The zinnia finished two places below Dale."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          8,
+          1
+        ],
+        "text": "The dahlia finished one place above the rose."
+      }
+    ],
+    "answer": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Gemma",
+        "entry": "Dahlia"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Dale",
+        "entry": "Rose"
+      },
+      {
+        "ribbon": "White",
+        "person": "Judy",
+        "entry": "Aster"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Les",
+        "entry": "Zinnia"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Jenn",
+        "entry": "Lily"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Supper at the Fair",
+    "setup": "Five soup pots simmer on the back counter of the supper tent.",
+    "people": [
+      "Ken",
+      "Tia",
+      "Saul",
+      "Nora",
+      "Ann"
+    ],
+    "items": [
+      "Chowder",
+      "Bisque",
+      "Gumbo",
+      "Chili",
+      "Bean soup"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "gap",
+          8,
+          5,
+          2
+        ],
+        "text": "The chowder finished two places below the chili."
+      },
+      {
+        "rule": [
+          "gap",
+          6,
+          7,
+          2
+        ],
+        "text": "The bisque finished two places above the gumbo."
+      },
+      {
+        "rule": [
+          "pair",
+          6,
+          5,
+          12,
+          13
+        ],
+        "text": "The bisque and the chowder took the white and green ribbons, in some order."
+      },
+      {
+        "rule": [
+          "pair",
+          4,
+          7,
+          12,
+          14
+        ],
+        "text": "Ann and the exhibitor who entered the gumbo won the white and yellow ribbons, in some order."
+      },
+      {
+        "rule": [
+          "higher",
+          6,
+          0
+        ],
+        "text": "The bisque placed higher than Ken."
+      },
+      {
+        "rule": [
+          "gap",
+          2,
+          1,
+          2
+        ],
+        "text": "Saul finished two places above Tia."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Nora",
+        "entry": "Bean soup"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Saul",
+        "entry": "Chili"
+      },
+      {
+        "ribbon": "White",
+        "person": "Ann",
+        "entry": "Bisque"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Tia",
+        "entry": "Chowder"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Ken",
+        "entry": "Gumbo"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Old Tools, New Handles",
+    "setup": "A row of tools with freshly turned handles draws a crowd to the woodshop.",
+    "people": [
+      "Chet",
+      "Sonny",
+      "Les",
+      "Cora",
+      "Steve"
+    ],
+    "items": [
+      "Hammer",
+      "Rake",
+      "Hoe",
+      "Mallet",
+      "Hand saw"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "gap",
+          4,
+          1,
+          1
+        ],
+        "text": "Steve finished one place above Sonny."
+      },
+      {
+        "rule": [
+          "pair",
+          7,
+          0,
+          13,
+          11
+        ],
+        "text": "Chet and the exhibitor who entered the hoe won the green and red ribbons, in some order."
+      },
+      {
+        "rule": [
+          "pair",
+          8,
+          6,
+          13,
+          12
+        ],
+        "text": "The mallet and the rake took the green and white ribbons, in some order."
+      },
+      {
+        "rule": [
+          "between",
+          4,
+          8
+        ],
+        "text": "Exactly one ribbon separated Steve and the mallet."
+      },
+      {
+        "rule": [
+          "gap",
+          7,
+          8,
+          1
+        ],
+        "text": "The hoe finished one place above the mallet."
+      },
+      {
+        "rule": [
+          "=",
+          3,
+          9
+        ],
+        "text": "The hand saw was Cora’s entry."
+      }
+    ],
+    "answer": [
+      [
+        4,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Steve",
+        "entry": "Hammer"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Sonny",
+        "entry": "Hoe"
+      },
+      {
+        "ribbon": "White",
+        "person": "Les",
+        "entry": "Mallet"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Chet",
+        "entry": "Rake"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Cora",
+        "entry": "Hand saw"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "title": "The Basket Stand",
+    "setup": "Long grasses and split reeds give each handmade basket its own shape.",
+    "people": [
+      "Mina",
+      "Ruth",
+      "Eliza",
+      "Ruby",
+      "Jean"
+    ],
+    "items": [
+      "Cradle",
+      "Hamper",
+      "Creel",
+      "Tote",
+      "Tray"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "higher",
+          1,
+          2
+        ],
+        "text": "Eliza finished below Ruth."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          7,
+          1
+        ],
+        "text": "The cradle finished one place above the creel."
+      },
+      {
+        "rule": [
+          "higher",
+          8,
+          1
+        ],
+        "text": "The tote placed higher than Ruth."
+      },
+      {
+        "rule": [
+          "pair",
+          4,
+          2,
+          14,
+          12
+        ],
+        "text": "Jean and Eliza took the yellow and white ribbons, in some order."
+      },
+      {
+        "rule": [
+          "pair",
+          8,
+          3,
+          11,
+          10
+        ],
+        "text": "Ruby and the exhibitor who entered the tote won the red and blue ribbons, in some order."
+      },
+      {
+        "rule": [
+          "between",
+          8,
+          6
+        ],
+        "text": "Exactly one ribbon separated the tote and the hamper."
+      }
+    ],
+    "answer": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Mina",
+        "entry": "Tote"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Ruby",
+        "entry": "Tray"
+      },
+      {
+        "ribbon": "White",
+        "person": "Jean",
+        "entry": "Hamper"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Ruth",
+        "entry": "Cradle"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Eliza",
+        "entry": "Creel"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Five Cakes for Five Dancers",
+    "setup": "One cake from each baker will go home with a lucky dancer after the judging.",
+    "people": [
+      "Erin",
+      "Levi",
+      "Lily",
+      "Ellis",
+      "Mae"
+    ],
+    "items": [
+      "Carrot cake",
+      "Spice cake",
+      "Lemon cake",
+      "Marble cake",
+      "Tea cake"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "higher",
+          3,
+          8
+        ],
+        "text": "The marble cake finished below Ellis."
+      },
+      {
+        "rule": [
+          "pair",
+          8,
+          1,
+          14,
+          12
+        ],
+        "text": "Levi and the exhibitor who entered the marble cake won the yellow and white ribbons, in some order."
+      },
+      {
+        "rule": [
+          "adjacent",
+          9,
+          2
+        ],
+        "text": "The tea cake and Lily finished one place apart."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          0,
+          1
+        ],
+        "text": "Erin finished one place below the carrot cake."
+      },
+      {
+        "rule": [
+          "between",
+          2,
+          1
+        ],
+        "text": "Exactly one ribbon separated Lily and Levi."
+      },
+      {
+        "rule": [
+          "pair",
+          6,
+          1,
+          14,
+          13
+        ],
+        "text": "Levi and the exhibitor who entered the spice cake won the yellow and green ribbons, in some order."
+      }
+    ],
+    "answer": [
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Ellis",
+        "entry": "Carrot cake"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Erin",
+        "entry": "Tea cake"
+      },
+      {
+        "ribbon": "White",
+        "person": "Lily",
+        "entry": "Marble cake"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Mae",
+        "entry": "Spice cake"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Levi",
+        "entry": "Lemon cake"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Rugs on the Rail",
+    "setup": "Five hooked rugs hang over the fence just before sunset.",
+    "people": [
+      "Lil",
+      "Willa",
+      "Hector",
+      "Owen",
+      "Tom"
+    ],
+    "items": [
+      "Fox rug",
+      "Moon rug",
+      "Pond rug",
+      "Star rug",
+      "Farm rug"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "gap",
+          9,
+          4,
+          2
+        ],
+        "text": "The farm rug finished two places above Tom."
+      },
+      {
+        "rule": [
+          "higher",
+          2,
+          7
+        ],
+        "text": "Hector placed higher than the pond rug."
+      },
+      {
+        "rule": [
+          "pair",
+          0,
+          5,
+          11,
+          10
+        ],
+        "text": "Lil and the exhibitor who entered the fox rug won the red and blue ribbons, in some order."
+      },
+      {
+        "rule": [
+          "pair",
+          3,
+          7,
+          14,
+          12
+        ],
+        "text": "Owen and the exhibitor who entered the pond rug won the yellow and white ribbons, in some order."
+      },
+      {
+        "rule": [
+          "adjacent",
+          9,
+          1
+        ],
+        "text": "The farm rug and Willa finished one place apart."
+      },
+      {
+        "rule": [
+          "gap",
+          2,
+          6,
+          2
+        ],
+        "text": "The moon rug finished two places below Hector."
+      }
+    ],
+    "answer": [
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Lil",
+        "entry": "Star rug"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Hector",
+        "entry": "Fox rug"
+      },
+      {
+        "ribbon": "White",
+        "person": "Owen",
+        "entry": "Farm rug"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Willa",
+        "entry": "Moon rug"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Tom",
+        "entry": "Pond rug"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "title": "The Cider Press",
+    "setup": "The cider makers pour the last samples as the lights come on along the midway.",
+    "people": [
+      "Nell",
+      "Piper",
+      "Val",
+      "Bonnie",
+      "Kate"
+    ],
+    "items": [
+      "Apple",
+      "Pear",
+      "Cherry",
+      "Peach",
+      "Plum"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "adjacent",
+          4,
+          1
+        ],
+        "text": "Kate and Piper finished one place apart."
+      },
+      {
+        "rule": [
+          "pair",
+          6,
+          0,
+          14,
+          13
+        ],
+        "text": "Nell and the exhibitor who entered “Pear” won the yellow and green ribbons, in some order."
+      },
+      {
+        "rule": [
+          "pair",
+          7,
+          8,
+          12,
+          14
+        ],
+        "text": "“Cherry” and “Peach” took the white and yellow ribbons, in some order."
+      },
+      {
+        "rule": [
+          "higher",
+          2,
+          3
+        ],
+        "text": "Bonnie finished below Val."
+      },
+      {
+        "rule": [
+          "gap",
+          5,
+          6,
+          2
+        ],
+        "text": "“Pear” finished two places below “Apple.”"
+      },
+      {
+        "rule": [
+          "higher",
+          7,
+          1
+        ],
+        "text": "Piper finished below “Cherry.”"
+      }
+    ],
+    "answer": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Val",
+        "entry": "Plum"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Bonnie",
+        "entry": "Apple"
+      },
+      {
+        "ribbon": "White",
+        "person": "Kate",
+        "entry": "Cherry"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Piper",
+        "entry": "Pear"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Nell",
+        "entry": "Peach"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Up in the Hayloft",
+    "setup": "Five painters have set up an evening show above the horse stalls.",
+    "people": [
+      "Roger",
+      "Clem",
+      "Jo",
+      "Marco",
+      "Tim"
+    ],
+    "items": [
+      "Sunrise",
+      "Creek",
+      "Wheat field",
+      "Old bridge",
+      "Oak tree"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "gap",
+          5,
+          9,
+          2
+        ],
+        "text": "“Oak Tree” finished two places below “Sunrise.”"
+      },
+      {
+        "rule": [
+          "pair",
+          0,
+          6,
+          12,
+          14
+        ],
+        "text": "Roger and the exhibitor who entered “Creek” won the white and yellow ribbons, in some order."
+      },
+      {
+        "rule": [
+          "between",
+          4,
+          0
+        ],
+        "text": "Exactly one ribbon separated Tim and Roger."
+      },
+      {
+        "rule": [
+          "gap",
+          0,
+          1,
+          1
+        ],
+        "text": "Roger finished one place above Clem."
+      },
+      {
+        "rule": [
+          "gap",
+          7,
+          1,
+          1
+        ],
+        "text": "“Wheat Field” finished one place above Clem."
+      },
+      {
+        "rule": [
+          "pair",
+          4,
+          2,
+          10,
+          11
+        ],
+        "text": "Tim and Jo took the blue and red ribbons, in some order."
+      }
+    ],
+    "answer": [
+      [
+        4,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Tim",
+        "entry": "Old bridge"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Jo",
+        "entry": "Sunrise"
+      },
+      {
+        "ribbon": "White",
+        "person": "Roger",
+        "entry": "Wheat field"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Clem",
+        "entry": "Oak tree"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Marco",
+        "entry": "Creek"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Porch Lights at Dusk",
+    "setup": "The lantern makers carry their entries out to the porch for one last look.",
+    "people": [
+      "Wayne",
+      "Etta",
+      "Sue",
+      "Sasha",
+      "Dan"
+    ],
+    "items": [
+      "Paper star",
+      "Half moon",
+      "Firefly",
+      "Sunburst",
+      "Globe"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "higher",
+          4,
+          7
+        ],
+        "text": "Dan placed higher than “Firefly.”"
+      },
+      {
+        "rule": [
+          "pair",
+          0,
+          5,
+          13,
+          11
+        ],
+        "text": "Wayne and the exhibitor who entered “Paper Star” won the green and red ribbons, in some order."
+      },
+      {
+        "rule": [
+          "gap",
+          2,
+          1,
+          1
+        ],
+        "text": "Sue finished one place above Etta."
+      },
+      {
+        "rule": [
+          "pair",
+          4,
+          7,
+          12,
+          10
+        ],
+        "text": "Dan and the exhibitor who entered “Firefly” won the white and blue ribbons, in some order."
+      },
+      {
+        "rule": [
+          "adjacent",
+          7,
+          1
+        ],
+        "text": "“Firefly” and Etta finished one place apart."
+      },
+      {
+        "rule": [
+          "gap",
+          9,
+          8,
+          1
+        ],
+        "text": "“Globe” finished one place above “Sunburst.”"
+      }
+    ],
+    "answer": [
+      [
+        4,
+        4
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Dan",
+        "entry": "Globe"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Wayne",
+        "entry": "Sunburst"
+      },
+      {
+        "ribbon": "White",
+        "person": "Sue",
+        "entry": "Firefly"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Etta",
+        "entry": "Paper star"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Sasha",
+        "entry": "Half moon"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "title": "The Closing Parade",
+    "setup": "The last five floats roll past the judges’ stand. Fill in the final page of the ledger.",
+    "people": [
+      "Mary",
+      "Ella",
+      "Bill",
+      "Jane",
+      "Claire"
+    ],
+    "items": [
+      "Carousel",
+      "Showboat",
+      "Hayride",
+      "Steam train",
+      "Ferris wheel"
+    ],
+    "ribbons": [
+      "Blue",
+      "Red",
+      "White",
+      "Green",
+      "Yellow"
+    ],
+    "level": "Stretch",
+    "clues": [
+      {
+        "rule": [
+          "pair",
+          7,
+          1,
+          10,
+          14
+        ],
+        "text": "Ella and the exhibitor who entered “Hayride” won the blue and yellow ribbons, in some order."
+      },
+      {
+        "rule": [
+          "pair",
+          6,
+          5,
+          11,
+          14
+        ],
+        "text": "“Showboat” and “Carousel” took the red and yellow ribbons, in some order."
+      },
+      {
+        "rule": [
+          "adjacent",
+          2,
+          3
+        ],
+        "text": "Bill and Jane finished one place apart."
+      },
+      {
+        "rule": [
+          "gap",
+          3,
+          4,
+          1
+        ],
+        "text": "Claire finished one place below Jane."
+      },
+      {
+        "rule": [
+          "higher",
+          0,
+          9
+        ],
+        "text": "“Ferris Wheel” finished below Mary."
+      },
+      {
+        "rule": [
+          "gap",
+          8,
+          5,
+          2
+        ],
+        "text": "“Steam Train” finished two places above “Carousel.”"
+      }
+    ],
+    "answer": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "ledger": [
+      {
+        "ribbon": "Blue",
+        "person": "Mary",
+        "entry": "Hayride"
+      },
+      {
+        "ribbon": "Red",
+        "person": "Bill",
+        "entry": "Showboat"
+      },
+      {
+        "ribbon": "White",
+        "person": "Jane",
+        "entry": "Steam train"
+      },
+      {
+        "ribbon": "Green",
+        "person": "Claire",
+        "entry": "Ferris wheel"
+      },
+      {
+        "ribbon": "Yellow",
+        "person": "Ella",
+        "entry": "Carousel"
+      }
+    ]
+  }
+]
