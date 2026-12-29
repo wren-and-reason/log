@@ -1,0 +1,3798 @@
+[
+  {
+    "id": 1,
+    "level": "Gentle",
+    "title": "A Ticket to Ride",
+    "scene": "A fresh ticket curls around your finger as you step into the sea breeze.",
+    "question": "Which island do you change ferries on?",
+    "clues": [
+      "Return to Harbor before sunset at 6:35.",
+      "Use two different docks at Harbor.",
+      "Wait at least 20 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 395,
+      "min_wait": 20,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "North Dock",
+        "to": "Seal Rock",
+        "depart": 260,
+        "arrive": 280
+      },
+      {
+        "id": "B",
+        "from": "Stone Dock",
+        "to": "Seal Rock",
+        "depart": 265,
+        "arrive": 285
+      },
+      {
+        "id": "C",
+        "from": "Stone Dock",
+        "to": "Star Point",
+        "depart": 295,
+        "arrive": 325
+      },
+      {
+        "id": "D",
+        "from": "Seal Rock",
+        "to": "North Dock",
+        "depart": 320,
+        "arrive": 335
+      },
+      {
+        "id": "E",
+        "from": "Star Point",
+        "to": "North Dock",
+        "depart": 330,
+        "arrive": 365
+      },
+      {
+        "id": "F",
+        "from": "Seal Rock",
+        "to": "North Dock",
+        "depart": 385,
+        "arrive": 405
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "D"
+      ],
+      "island": "Seal Rock",
+      "wait": 35,
+      "times": [
+        "4:25",
+        "4:45",
+        "5:20",
+        "5:35"
+      ],
+      "docks": [
+        "Stone Dock",
+        "North Dock"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "level": "Gentle",
+    "title": "The Crab Pot",
+    "scene": "A crab tests the wire mesh of a trap with the tip of a claw.",
+    "question": "What’s the latest ferry you can take home?",
+    "clues": [
+      "Return to Harbor before sunset at 6:50.",
+      "Use two different docks at Harbor.",
+      "Wait at least 15 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 410,
+      "min_wait": 15,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Stone Dock",
+        "to": "Briar Cay",
+        "depart": 275,
+        "arrive": 295
+      },
+      {
+        "id": "B",
+        "from": "Stone Dock",
+        "to": "Finch Rock",
+        "depart": 280,
+        "arrive": 305
+      },
+      {
+        "id": "C",
+        "from": "East Dock",
+        "to": "Finch Rock",
+        "depart": 310,
+        "arrive": 330
+      },
+      {
+        "id": "D",
+        "from": "Finch Rock",
+        "to": "Stone Dock",
+        "depart": 340,
+        "arrive": 375
+      },
+      {
+        "id": "E",
+        "from": "Finch Rock",
+        "to": "Stone Dock",
+        "depart": 360,
+        "arrive": 400
+      },
+      {
+        "id": "F",
+        "from": "Briar Cay",
+        "to": "East Dock",
+        "depart": 390,
+        "arrive": 430
+      }
+    ],
+    "answer": {
+      "ids": [
+        "C",
+        "E"
+      ],
+      "island": "Finch Rock",
+      "wait": 30,
+      "times": [
+        "5:10",
+        "5:30",
+        "6:00",
+        "6:40"
+      ],
+      "docks": [
+        "East Dock",
+        "Stone Dock"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "level": "Gentle",
+    "title": "Ice Cream Weather",
+    "scene": "A dog watches a drop of ice cream work its way down a cone.",
+    "question": "How long is your wait between ferries?",
+    "clues": [
+      "Return to Harbor before sunset at 7:00.",
+      "Use two different docks at Harbor.",
+      "Wait at least 15 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 420,
+      "min_wait": 15,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Mill Dock",
+        "to": "Heron Isle",
+        "depart": 280,
+        "arrive": 310
+      },
+      {
+        "id": "B",
+        "from": "Mill Dock",
+        "to": "Crane Key",
+        "depart": 320,
+        "arrive": 335
+      },
+      {
+        "id": "C",
+        "from": "Park Dock",
+        "to": "Crane Key",
+        "depart": 350,
+        "arrive": 375
+      },
+      {
+        "id": "D",
+        "from": "Crane Key",
+        "to": "Mill Dock",
+        "depart": 375,
+        "arrive": 390
+      },
+      {
+        "id": "E",
+        "from": "Crane Key",
+        "to": "Mill Dock",
+        "depart": 390,
+        "arrive": 405
+      },
+      {
+        "id": "F",
+        "from": "Heron Isle",
+        "to": "Park Dock",
+        "depart": 405,
+        "arrive": 425
+      }
+    ],
+    "answer": {
+      "ids": [
+        "C",
+        "E"
+      ],
+      "island": "Crane Key",
+      "wait": 15,
+      "times": [
+        "5:50",
+        "6:15",
+        "6:30",
+        "6:45"
+      ],
+      "docks": [
+        "Park Dock",
+        "Mill Dock"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "level": "Gentle",
+    "title": "From the Galley",
+    "scene": "The smell of onions sizzling in butter drifts out of the galley.",
+    "question": "Which ferries get you there and back, and when?",
+    "clues": [
+      "Return to Harbor before sunset at 5:55.",
+      "Use two different docks at Harbor.",
+      "Wait at least 15 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 355,
+      "min_wait": 15,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Park Dock",
+        "to": "Shell Key",
+        "depart": 255,
+        "arrive": 295
+      },
+      {
+        "id": "B",
+        "from": "Fort Dock",
+        "to": "Pine Head",
+        "depart": 270,
+        "arrive": 290
+      },
+      {
+        "id": "C",
+        "from": "Park Dock",
+        "to": "Pine Head",
+        "depart": 290,
+        "arrive": 310
+      },
+      {
+        "id": "D",
+        "from": "Pine Head",
+        "to": "Park Dock",
+        "depart": 300,
+        "arrive": 320
+      },
+      {
+        "id": "E",
+        "from": "Pine Head",
+        "to": "Park Dock",
+        "depart": 325,
+        "arrive": 345
+      },
+      {
+        "id": "F",
+        "from": "Shell Key",
+        "to": "Fort Dock",
+        "depart": 340,
+        "arrive": 360
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "E"
+      ],
+      "island": "Pine Head",
+      "wait": 35,
+      "times": [
+        "4:30",
+        "4:50",
+        "5:25",
+        "5:45"
+      ],
+      "docks": [
+        "Fort Dock",
+        "Park Dock"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "level": "Gentle",
+    "title": "The Brass Compass",
+    "scene": "With a gentle tap, the needle settles on north.",
+    "question": "Where do you switch to the homebound ferry?",
+    "clues": [
+      "Return to Harbor before sunset at 6:40.",
+      "Use two different docks at Harbor.",
+      "Wait at least 20 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 400,
+      "min_wait": 20,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Tide Dock",
+        "to": "Lime Key",
+        "depart": 270,
+        "arrive": 300
+      },
+      {
+        "id": "B",
+        "from": "Lake Dock",
+        "to": "Lime Key",
+        "depart": 300,
+        "arrive": 340
+      },
+      {
+        "id": "C",
+        "from": "Lake Dock",
+        "to": "Maple Isle",
+        "depart": 335,
+        "arrive": 355
+      },
+      {
+        "id": "D",
+        "from": "Lime Key",
+        "to": "Lake Dock",
+        "depart": 345,
+        "arrive": 375
+      },
+      {
+        "id": "E",
+        "from": "Lime Key",
+        "to": "Tide Dock",
+        "depart": 350,
+        "arrive": 370
+      },
+      {
+        "id": "F",
+        "from": "Maple Isle",
+        "to": "Tide Dock",
+        "depart": 380,
+        "arrive": 420
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "D"
+      ],
+      "island": "Lime Key",
+      "wait": 45,
+      "times": [
+        "4:30",
+        "5:00",
+        "5:45",
+        "6:15"
+      ],
+      "docks": [
+        "Tide Dock",
+        "Lake Dock"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "level": "Gentle",
+    "title": "A Place to Read",
+    "scene": "A canvas chair tucked behind the wheelhouse holds an open mystery novel.",
+    "question": "Which is the last return ferry that works?",
+    "clues": [
+      "Return to Harbor before sunset at 7:05.",
+      "Use two different docks at Harbor.",
+      "Wait at least 10 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 425,
+      "min_wait": 10,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "South Dock",
+        "to": "Cove Island",
+        "depart": 295,
+        "arrive": 320
+      },
+      {
+        "id": "B",
+        "from": "South Dock",
+        "to": "Cove Island",
+        "depart": 335,
+        "arrive": 365
+      },
+      {
+        "id": "C",
+        "from": "Pine Dock",
+        "to": "Bass Rock",
+        "depart": 365,
+        "arrive": 380
+      },
+      {
+        "id": "D",
+        "from": "Cove Island",
+        "to": "Pine Dock",
+        "depart": 370,
+        "arrive": 395
+      },
+      {
+        "id": "E",
+        "from": "Bass Rock",
+        "to": "Pine Dock",
+        "depart": 395,
+        "arrive": 415
+      },
+      {
+        "id": "F",
+        "from": "Bass Rock",
+        "to": "South Dock",
+        "depart": 405,
+        "arrive": 430
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "D"
+      ],
+      "island": "Cove Island",
+      "wait": 50,
+      "times": [
+        "4:55",
+        "5:20",
+        "6:10",
+        "6:35"
+      ],
+      "docks": [
+        "South Dock",
+        "Pine Dock"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "level": "Gentle",
+    "title": "Distant Whitecaps",
+    "scene": "The wind ruffles the dark water into small peaks of white.",
+    "question": "How many minutes do you have on the island?",
+    "clues": [
+      "Return to Harbor before sunset at 6:20.",
+      "Use two different docks at Harbor.",
+      "Wait at least 15 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 380,
+      "min_wait": 15,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Fort Dock",
+        "to": "Finch Rock",
+        "depart": 280,
+        "arrive": 320
+      },
+      {
+        "id": "B",
+        "from": "Fort Dock",
+        "to": "Elm Haven",
+        "depart": 285,
+        "arrive": 300
+      },
+      {
+        "id": "C",
+        "from": "Pine Dock",
+        "to": "Finch Rock",
+        "depart": 295,
+        "arrive": 330
+      },
+      {
+        "id": "D",
+        "from": "Finch Rock",
+        "to": "Pine Dock",
+        "depart": 330,
+        "arrive": 355
+      },
+      {
+        "id": "E",
+        "from": "Finch Rock",
+        "to": "Fort Dock",
+        "depart": 350,
+        "arrive": 370
+      },
+      {
+        "id": "F",
+        "from": "Elm Haven",
+        "to": "Pine Dock",
+        "depart": 370,
+        "arrive": 390
+      }
+    ],
+    "answer": {
+      "ids": [
+        "C",
+        "E"
+      ],
+      "island": "Finch Rock",
+      "wait": 20,
+      "times": [
+        "4:55",
+        "5:30",
+        "5:50",
+        "6:10"
+      ],
+      "docks": [
+        "Pine Dock",
+        "Fort Dock"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "level": "Gentle",
+    "title": "Wild Beach Roses",
+    "scene": "Wild roses along the beach path are heavy with orange hips.",
+    "question": "Which pair works, and when do the boats leave?",
+    "clues": [
+      "Return to Harbor before sunset at 6:55.",
+      "Use two different docks at Harbor.",
+      "Wait at least 20 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 415,
+      "min_wait": 20,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Stone Dock",
+        "to": "Bell Island",
+        "depart": 285,
+        "arrive": 300
+      },
+      {
+        "id": "B",
+        "from": "Stone Dock",
+        "to": "Brant Rock",
+        "depart": 295,
+        "arrive": 325
+      },
+      {
+        "id": "C",
+        "from": "Pine Dock",
+        "to": "Brant Rock",
+        "depart": 320,
+        "arrive": 355
+      },
+      {
+        "id": "D",
+        "from": "Brant Rock",
+        "to": "Stone Dock",
+        "depart": 365,
+        "arrive": 395
+      },
+      {
+        "id": "E",
+        "from": "Brant Rock",
+        "to": "Pine Dock",
+        "depart": 370,
+        "arrive": 400
+      },
+      {
+        "id": "F",
+        "from": "Bell Island",
+        "to": "Pine Dock",
+        "depart": 390,
+        "arrive": 420
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "E"
+      ],
+      "island": "Brant Rock",
+      "wait": 45,
+      "times": [
+        "4:55",
+        "5:25",
+        "6:10",
+        "6:40"
+      ],
+      "docks": [
+        "Stone Dock",
+        "Pine Dock"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "level": "Gentle",
+    "title": "The Thrift Shop",
+    "scene": "A pair of binoculars sits among the teacups in the thrift shop window.",
+    "question": "On which island do you catch the second boat?",
+    "clues": [
+      "Return to Harbor before sunset at 6:40.",
+      "Use two different docks at Harbor.",
+      "Wait at least 25 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 400,
+      "min_wait": 25,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Port Dock",
+        "to": "Juniper Cay",
+        "depart": 270,
+        "arrive": 310
+      },
+      {
+        "id": "B",
+        "from": "North Dock",
+        "to": "Juniper Cay",
+        "depart": 320,
+        "arrive": 335
+      },
+      {
+        "id": "C",
+        "from": "Port Dock",
+        "to": "Alder Isle",
+        "depart": 340,
+        "arrive": 360
+      },
+      {
+        "id": "D",
+        "from": "Juniper Cay",
+        "to": "Port Dock",
+        "depart": 360,
+        "arrive": 390
+      },
+      {
+        "id": "E",
+        "from": "Alder Isle",
+        "to": "North Dock",
+        "depart": 380,
+        "arrive": 395
+      },
+      {
+        "id": "F",
+        "from": "Juniper Cay",
+        "to": "Port Dock",
+        "depart": 385,
+        "arrive": 400
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "D"
+      ],
+      "island": "Juniper Cay",
+      "wait": 25,
+      "times": [
+        "5:20",
+        "5:35",
+        "6:00",
+        "6:30"
+      ],
+      "docks": [
+        "North Dock",
+        "Port Dock"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "level": "Gentle",
+    "title": "The Guitar Lesson",
+    "scene": "On a porch by the water, a boy practices a tricky new chord.",
+    "question": "What’s the latest sailing you can take back?",
+    "clues": [
+      "Return to Harbor before sunset at 6:00.",
+      "Use two different docks at Harbor.",
+      "Wait at least 20 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 360,
+      "min_wait": 20,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Hill Dock",
+        "to": "Fox Reef",
+        "depart": 225,
+        "arrive": 265
+      },
+      {
+        "id": "B",
+        "from": "Hill Dock",
+        "to": "Fox Reef",
+        "depart": 250,
+        "arrive": 275
+      },
+      {
+        "id": "C",
+        "from": "Hill Dock",
+        "to": "Hazel Isle",
+        "depart": 270,
+        "arrive": 295
+      },
+      {
+        "id": "D",
+        "from": "Fox Reef",
+        "to": "Lake Dock",
+        "depart": 285,
+        "arrive": 300
+      },
+      {
+        "id": "E",
+        "from": "Fox Reef",
+        "to": "Hill Dock",
+        "depart": 310,
+        "arrive": 330
+      },
+      {
+        "id": "F",
+        "from": "Hazel Isle",
+        "to": "Lake Dock",
+        "depart": 350,
+        "arrive": 375
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "D"
+      ],
+      "island": "Fox Reef",
+      "wait": 20,
+      "times": [
+        "3:45",
+        "4:25",
+        "4:45",
+        "5:00"
+      ],
+      "docks": [
+        "Hill Dock",
+        "Lake Dock"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "level": "Gentle",
+    "title": "A Postcard Rack",
+    "scene": "A wire rack of harbor postcards turns in the breeze outside the store.",
+    "question": "How many minutes pass between boats?",
+    "clues": [
+      "Return to Harbor before sunset at 5:45.",
+      "Use two different docks at Harbor.",
+      "Wait at least 20 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 345,
+      "min_wait": 20,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Fort Dock",
+        "to": "Ash Island",
+        "depart": 205,
+        "arrive": 240
+      },
+      {
+        "id": "B",
+        "from": "Bay Dock",
+        "to": "Ash Island",
+        "depart": 215,
+        "arrive": 245
+      },
+      {
+        "id": "C",
+        "from": "Bay Dock",
+        "to": "Alder Isle",
+        "depart": 260,
+        "arrive": 295
+      },
+      {
+        "id": "D",
+        "from": "Ash Island",
+        "to": "Bay Dock",
+        "depart": 275,
+        "arrive": 305
+      },
+      {
+        "id": "E",
+        "from": "Alder Isle",
+        "to": "Fort Dock",
+        "depart": 300,
+        "arrive": 340
+      },
+      {
+        "id": "F",
+        "from": "Ash Island",
+        "to": "Fort Dock",
+        "depart": 330,
+        "arrive": 360
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "D"
+      ],
+      "island": "Ash Island",
+      "wait": 35,
+      "times": [
+        "3:25",
+        "4:00",
+        "4:35",
+        "5:05"
+      ],
+      "docks": [
+        "Fort Dock",
+        "Bay Dock"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "level": "Gentle",
+    "title": "Out of the Reeds",
+    "scene": "A canoe slips out of the reeds with a soft dip of the paddle.",
+    "question": "Which two ferries work, and when does each sail?",
+    "clues": [
+      "Return to Harbor before sunset at 6:45.",
+      "Use two different docks at Harbor.",
+      "Wait at least 25 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 405,
+      "min_wait": 25,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Stone Dock",
+        "to": "Gull Point",
+        "depart": 270,
+        "arrive": 300
+      },
+      {
+        "id": "B",
+        "from": "Stone Dock",
+        "to": "Briar Cay",
+        "depart": 275,
+        "arrive": 290
+      },
+      {
+        "id": "C",
+        "from": "West Dock",
+        "to": "Briar Cay",
+        "depart": 325,
+        "arrive": 345
+      },
+      {
+        "id": "D",
+        "from": "Gull Point",
+        "to": "West Dock",
+        "depart": 330,
+        "arrive": 370
+      },
+      {
+        "id": "E",
+        "from": "Briar Cay",
+        "to": "Stone Dock",
+        "depart": 345,
+        "arrive": 375
+      },
+      {
+        "id": "F",
+        "from": "Briar Cay",
+        "to": "Stone Dock",
+        "depart": 390,
+        "arrive": 415
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "D"
+      ],
+      "island": "Gull Point",
+      "wait": 30,
+      "times": [
+        "4:30",
+        "5:00",
+        "5:30",
+        "6:10"
+      ],
+      "docks": [
+        "Stone Dock",
+        "West Dock"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "level": "Gentle",
+    "title": "Where Terns Nest",
+    "scene": "Small footprints crisscross the sand beyond the rope around the nests.",
+    "question": "Which island do you change ferries on?",
+    "clues": [
+      "Return to Harbor before sunset at 6:35.",
+      "Use two different docks at Harbor.",
+      "Wait at least 25 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 395,
+      "min_wait": 25,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Park Dock",
+        "to": "Crane Key",
+        "depart": 265,
+        "arrive": 305
+      },
+      {
+        "id": "B",
+        "from": "South Dock",
+        "to": "Briar Cay",
+        "depart": 285,
+        "arrive": 315
+      },
+      {
+        "id": "C",
+        "from": "South Dock",
+        "to": "Crane Key",
+        "depart": 315,
+        "arrive": 340
+      },
+      {
+        "id": "D",
+        "from": "Crane Key",
+        "to": "Park Dock",
+        "depart": 340,
+        "arrive": 370
+      },
+      {
+        "id": "E",
+        "from": "Crane Key",
+        "to": "Park Dock",
+        "depart": 370,
+        "arrive": 385
+      },
+      {
+        "id": "F",
+        "from": "Briar Cay",
+        "to": "Park Dock",
+        "depart": 380,
+        "arrive": 400
+      }
+    ],
+    "answer": {
+      "ids": [
+        "C",
+        "E"
+      ],
+      "island": "Crane Key",
+      "wait": 30,
+      "times": [
+        "5:15",
+        "5:40",
+        "6:10",
+        "6:25"
+      ],
+      "docks": [
+        "South Dock",
+        "Park Dock"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "level": "Gentle",
+    "title": "Tide Pool Treasure",
+    "scene": "A purple sea star clings to the underside of a ledge in a tide pool.",
+    "question": "What’s the latest ferry you can take home?",
+    "clues": [
+      "Return to Harbor before sunset at 6:35.",
+      "Use two different docks at Harbor.",
+      "Wait at least 15 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 395,
+      "min_wait": 15,
+      "extra": null
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Park Dock",
+        "to": "Birch Key",
+        "depart": 280,
+        "arrive": 300
+      },
+      {
+        "id": "B",
+        "from": "Fish Dock",
+        "to": "Birch Key",
+        "depart": 290,
+        "arrive": 320
+      },
+      {
+        "id": "C",
+        "from": "Fish Dock",
+        "to": "Elm Haven",
+        "depart": 295,
+        "arrive": 315
+      },
+      {
+        "id": "D",
+        "from": "Birch Key",
+        "to": "Park Dock",
+        "depart": 325,
+        "arrive": 360
+      },
+      {
+        "id": "E",
+        "from": "Birch Key",
+        "to": "Park Dock",
+        "depart": 335,
+        "arrive": 365
+      },
+      {
+        "id": "F",
+        "from": "Elm Haven",
+        "to": "Park Dock",
+        "depart": 375,
+        "arrive": 410
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "E"
+      ],
+      "island": "Birch Key",
+      "wait": 15,
+      "times": [
+        "4:50",
+        "5:20",
+        "5:35",
+        "6:05"
+      ],
+      "docks": [
+        "Fish Dock",
+        "Park Dock"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "level": "Steady",
+    "title": "Chowder to Go",
+    "scene": "A cook tucks oyster crackers into the bag beside a carton of chowder.",
+    "question": "How long is your wait between ferries?",
+    "clues": [
+      "Return to Harbor before sunset at 7:12.",
+      "Use two different docks at Harbor.",
+      "Wait at least 18 minutes on the island.",
+      "Leave the island at 6:07 or later."
+    ],
+    "rules": {
+      "sunset": 432,
+      "min_wait": 18,
+      "extra": {
+        "kind": "leave_island_min",
+        "value": 367
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Fish Dock",
+        "to": "Cove Island",
+        "depart": 291,
+        "arrive": 317
+      },
+      {
+        "id": "B",
+        "from": "Tide Dock",
+        "to": "Tern Island",
+        "depart": 297,
+        "arrive": 313
+      },
+      {
+        "id": "C",
+        "from": "Tide Dock",
+        "to": "Tern Island",
+        "depart": 314,
+        "arrive": 340
+      },
+      {
+        "id": "D",
+        "from": "Fish Dock",
+        "to": "Cove Island",
+        "depart": 351,
+        "arrive": 387
+      },
+      {
+        "id": "E",
+        "from": "Tern Island",
+        "to": "Port Dock",
+        "depart": 363,
+        "arrive": 399
+      },
+      {
+        "id": "F",
+        "from": "Cove Island",
+        "to": "Tide Dock",
+        "depart": 388,
+        "arrive": 429
+      },
+      {
+        "id": "G",
+        "from": "Tern Island",
+        "to": "Tide Dock",
+        "depart": 412,
+        "arrive": 427
+      },
+      {
+        "id": "H",
+        "from": "Cove Island",
+        "to": "Port Dock",
+        "depart": 419,
+        "arrive": 451
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "F"
+      ],
+      "island": "Cove Island",
+      "wait": 71,
+      "times": [
+        "4:51",
+        "5:17",
+        "6:28",
+        "7:09"
+      ],
+      "docks": [
+        "Fish Dock",
+        "Tide Dock"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "level": "Steady",
+    "title": "The Sail Fills",
+    "scene": "A white sail fills and the little boat leans into the wind.",
+    "question": "Which ferries get you there and back, and when?",
+    "clues": [
+      "Return to Harbor before sunset at 5:47.",
+      "Use two different docks at Harbor.",
+      "Wait at least 8 minutes on the island.",
+      "Leave Harbor by 4:17."
+    ],
+    "rules": {
+      "sunset": 347,
+      "min_wait": 8,
+      "extra": {
+        "kind": "depart_max",
+        "value": 257
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Bay Dock",
+        "to": "Cedar Quay",
+        "depart": 239,
+        "arrive": 264
+      },
+      {
+        "id": "B",
+        "from": "Fish Dock",
+        "to": "Cedar Quay",
+        "depart": 248,
+        "arrive": 263
+      },
+      {
+        "id": "C",
+        "from": "Fish Dock",
+        "to": "Star Point",
+        "depart": 265,
+        "arrive": 303
+      },
+      {
+        "id": "D",
+        "from": "Bay Dock",
+        "to": "Star Point",
+        "depart": 289,
+        "arrive": 314
+      },
+      {
+        "id": "E",
+        "from": "Cedar Quay",
+        "to": "Pine Dock",
+        "depart": 268,
+        "arrive": 289
+      },
+      {
+        "id": "F",
+        "from": "Cedar Quay",
+        "to": "Fish Dock",
+        "depart": 298,
+        "arrive": 318
+      },
+      {
+        "id": "G",
+        "from": "Star Point",
+        "to": "Bay Dock",
+        "depart": 312,
+        "arrive": 340
+      },
+      {
+        "id": "H",
+        "from": "Cedar Quay",
+        "to": "Bay Dock",
+        "depart": 342,
+        "arrive": 357
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "F"
+      ],
+      "island": "Cedar Quay",
+      "wait": 34,
+      "times": [
+        "3:59",
+        "4:24",
+        "4:58",
+        "5:18"
+      ],
+      "docks": [
+        "Bay Dock",
+        "Fish Dock"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "level": "Steady",
+    "title": "The Green Shutters",
+    "scene": "A painter on a ladder touches up the shutters above the bakery.",
+    "question": "Where do you switch to the homebound ferry?",
+    "clues": [
+      "Return to Harbor before sunset at 7:14.",
+      "Use two different docks at Harbor.",
+      "Wait at least 20 minutes on the island.",
+      "Leave Harbor at 5:04 or later."
+    ],
+    "rules": {
+      "sunset": 434,
+      "min_wait": 20,
+      "extra": {
+        "kind": "depart_min",
+        "value": 304
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Fish Dock",
+        "to": "Bass Rock",
+        "depart": 294,
+        "arrive": 328
+      },
+      {
+        "id": "B",
+        "from": "East Dock",
+        "to": "Otter Isle",
+        "depart": 325,
+        "arrive": 346
+      },
+      {
+        "id": "C",
+        "from": "Fish Dock",
+        "to": "Otter Isle",
+        "depart": 352,
+        "arrive": 372
+      },
+      {
+        "id": "D",
+        "from": "Stone Dock",
+        "to": "Otter Isle",
+        "depart": 360,
+        "arrive": 378
+      },
+      {
+        "id": "E",
+        "from": "Otter Isle",
+        "to": "Fish Dock",
+        "depart": 374,
+        "arrive": 390
+      },
+      {
+        "id": "F",
+        "from": "Otter Isle",
+        "to": "East Dock",
+        "depart": 376,
+        "arrive": 416
+      },
+      {
+        "id": "G",
+        "from": "Bass Rock",
+        "to": "East Dock",
+        "depart": 392,
+        "arrive": 425
+      },
+      {
+        "id": "H",
+        "from": "Otter Isle",
+        "to": "East Dock",
+        "depart": 411,
+        "arrive": 450
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "E"
+      ],
+      "island": "Otter Isle",
+      "wait": 28,
+      "times": [
+        "5:25",
+        "5:46",
+        "6:14",
+        "6:30"
+      ],
+      "docks": [
+        "East Dock",
+        "Fish Dock"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "level": "Steady",
+    "title": "A Book of Birds",
+    "scene": "A pressed fern marks the page on shorebirds in a well-worn field guide.",
+    "question": "Which is the last return ferry that works?",
+    "clues": [
+      "Return to Harbor before sunset at 6:41.",
+      "Use two different docks at Harbor.",
+      "Wait at least 22 minutes on the island.",
+      "Return to Harbor at 6:02 or later."
+    ],
+    "rules": {
+      "sunset": 401,
+      "min_wait": 22,
+      "extra": {
+        "kind": "return_min",
+        "value": 362
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "West Dock",
+        "to": "Crane Key",
+        "depart": 266,
+        "arrive": 287
+      },
+      {
+        "id": "B",
+        "from": "Port Dock",
+        "to": "Shell Key",
+        "depart": 289,
+        "arrive": 320
+      },
+      {
+        "id": "C",
+        "from": "Port Dock",
+        "to": "Crane Key",
+        "depart": 314,
+        "arrive": 336
+      },
+      {
+        "id": "D",
+        "from": "Fish Dock",
+        "to": "Shell Key",
+        "depart": 333,
+        "arrive": 348
+      },
+      {
+        "id": "E",
+        "from": "Shell Key",
+        "to": "Fish Dock",
+        "depart": 345,
+        "arrive": 360
+      },
+      {
+        "id": "F",
+        "from": "Shell Key",
+        "to": "Port Dock",
+        "depart": 353,
+        "arrive": 383
+      },
+      {
+        "id": "G",
+        "from": "Crane Key",
+        "to": "West Dock",
+        "depart": 367,
+        "arrive": 385
+      },
+      {
+        "id": "H",
+        "from": "Shell Key",
+        "to": "Fish Dock",
+        "depart": 398,
+        "arrive": 436
+      }
+    ],
+    "answer": {
+      "ids": [
+        "C",
+        "G"
+      ],
+      "island": "Crane Key",
+      "wait": 31,
+      "times": [
+        "5:14",
+        "5:36",
+        "6:07",
+        "6:25"
+      ],
+      "docks": [
+        "Port Dock",
+        "West Dock"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "level": "Steady",
+    "title": "Above the Channel",
+    "scene": "The beam of the lighthouse sweeps across a flock of gulls.",
+    "question": "How many minutes do you have on the island?",
+    "clues": [
+      "Return to Harbor before sunset at 5:48.",
+      "Use two different docks at Harbor.",
+      "Wait at least 22 minutes on the island.",
+      "Spend no more than 67 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 348,
+      "min_wait": 22,
+      "extra": {
+        "kind": "wait_max",
+        "value": 67
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Stone Dock",
+        "to": "Otter Isle",
+        "depart": 204,
+        "arrive": 235
+      },
+      {
+        "id": "B",
+        "from": "Fort Dock",
+        "to": "Pearl Cove",
+        "depart": 206,
+        "arrive": 242
+      },
+      {
+        "id": "C",
+        "from": "Fort Dock",
+        "to": "Otter Isle",
+        "depart": 214,
+        "arrive": 233
+      },
+      {
+        "id": "D",
+        "from": "Fort Dock",
+        "to": "Otter Isle",
+        "depart": 275,
+        "arrive": 302
+      },
+      {
+        "id": "E",
+        "from": "Pearl Cove",
+        "to": "Fort Dock",
+        "depart": 271,
+        "arrive": 303
+      },
+      {
+        "id": "F",
+        "from": "Otter Isle",
+        "to": "Lake Dock",
+        "depart": 301,
+        "arrive": 335
+      },
+      {
+        "id": "G",
+        "from": "Otter Isle",
+        "to": "Stone Dock",
+        "depart": 313,
+        "arrive": 344
+      },
+      {
+        "id": "H",
+        "from": "Otter Isle",
+        "to": "Stone Dock",
+        "depart": 335,
+        "arrive": 355
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "F"
+      ],
+      "island": "Otter Isle",
+      "wait": 66,
+      "times": [
+        "3:24",
+        "3:55",
+        "5:01",
+        "5:35"
+      ],
+      "docks": [
+        "Stone Dock",
+        "Lake Dock"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "level": "Steady",
+    "title": "Making Room",
+    "scene": "A man lifts his tackle box off the bench as a friend comes up the ramp.",
+    "question": "Which pair works, and when do the boats leave?",
+    "clues": [
+      "Return to Harbor before sunset at 6:51.",
+      "Use two different docks at Harbor.",
+      "Wait at least 12 minutes on the island.",
+      "Reach the island by 5:35."
+    ],
+    "rules": {
+      "sunset": 411,
+      "min_wait": 12,
+      "extra": {
+        "kind": "island_by",
+        "value": 335
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Hill Dock",
+        "to": "Beech Cay",
+        "depart": 285,
+        "arrive": 324
+      },
+      {
+        "id": "B",
+        "from": "Lake Dock",
+        "to": "Fern Point",
+        "depart": 298,
+        "arrive": 335
+      },
+      {
+        "id": "C",
+        "from": "Hill Dock",
+        "to": "Fern Point",
+        "depart": 305,
+        "arrive": 344
+      },
+      {
+        "id": "D",
+        "from": "Main Dock",
+        "to": "Beech Cay",
+        "depart": 336,
+        "arrive": 350
+      },
+      {
+        "id": "E",
+        "from": "Beech Cay",
+        "to": "Main Dock",
+        "depart": 332,
+        "arrive": 371
+      },
+      {
+        "id": "F",
+        "from": "Fern Point",
+        "to": "Hill Dock",
+        "depart": 358,
+        "arrive": 378
+      },
+      {
+        "id": "G",
+        "from": "Beech Cay",
+        "to": "Hill Dock",
+        "depart": 371,
+        "arrive": 398
+      },
+      {
+        "id": "H",
+        "from": "Fern Point",
+        "to": "Main Dock",
+        "depart": 409,
+        "arrive": 444
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "F"
+      ],
+      "island": "Fern Point",
+      "wait": 23,
+      "times": [
+        "4:58",
+        "5:35",
+        "5:58",
+        "6:18"
+      ],
+      "docks": [
+        "Lake Dock",
+        "Hill Dock"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "level": "Steady",
+    "title": "The Ferry Quilt",
+    "scene": "A quilt on the clothesline shows a fleet of boats made of cotton scraps.",
+    "question": "On which island do you catch the second boat?",
+    "clues": [
+      "Return to Harbor before sunset at 5:51.",
+      "Use two different docks at Harbor.",
+      "Wait at least 25 minutes on the island.",
+      "Leave the island at 4:53 or later."
+    ],
+    "rules": {
+      "sunset": 351,
+      "min_wait": 25,
+      "extra": {
+        "kind": "leave_island_min",
+        "value": 293
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Mill Dock",
+        "to": "Walnut Key",
+        "depart": 226,
+        "arrive": 256
+      },
+      {
+        "id": "B",
+        "from": "West Dock",
+        "to": "Walnut Key",
+        "depart": 231,
+        "arrive": 271
+      },
+      {
+        "id": "C",
+        "from": "Main Dock",
+        "to": "Star Point",
+        "depart": 238,
+        "arrive": 280
+      },
+      {
+        "id": "D",
+        "from": "Main Dock",
+        "to": "Walnut Key",
+        "depart": 264,
+        "arrive": 304
+      },
+      {
+        "id": "E",
+        "from": "Walnut Key",
+        "to": "West Dock",
+        "depart": 292,
+        "arrive": 330
+      },
+      {
+        "id": "F",
+        "from": "Walnut Key",
+        "to": "West Dock",
+        "depart": 296,
+        "arrive": 319
+      },
+      {
+        "id": "G",
+        "from": "Star Point",
+        "to": "West Dock",
+        "depart": 303,
+        "arrive": 328
+      },
+      {
+        "id": "H",
+        "from": "Walnut Key",
+        "to": "West Dock",
+        "depart": 332,
+        "arrive": 370
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "F"
+      ],
+      "island": "Walnut Key",
+      "wait": 40,
+      "times": [
+        "3:46",
+        "4:16",
+        "4:56",
+        "5:19"
+      ],
+      "docks": [
+        "Mill Dock",
+        "West Dock"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "level": "Steady",
+    "title": "The Spare Oar",
+    "scene": "A spare oar hangs from hooks above the door of the rowing club.",
+    "question": "What’s the latest sailing you can take back?",
+    "clues": [
+      "Return to Harbor before sunset at 5:49.",
+      "Use two different docks at Harbor.",
+      "Wait at least 12 minutes on the island.",
+      "Leave Harbor by 4:06."
+    ],
+    "rules": {
+      "sunset": 349,
+      "min_wait": 12,
+      "extra": {
+        "kind": "depart_max",
+        "value": 246
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Hill Dock",
+        "to": "Reed Key",
+        "depart": 234,
+        "arrive": 270
+      },
+      {
+        "id": "B",
+        "from": "South Dock",
+        "to": "Star Point",
+        "depart": 244,
+        "arrive": 274
+      },
+      {
+        "id": "C",
+        "from": "Port Dock",
+        "to": "Reed Key",
+        "depart": 247,
+        "arrive": 279
+      },
+      {
+        "id": "D",
+        "from": "Port Dock",
+        "to": "Reed Key",
+        "depart": 269,
+        "arrive": 295
+      },
+      {
+        "id": "E",
+        "from": "Reed Key",
+        "to": "South Dock",
+        "depart": 270,
+        "arrive": 308
+      },
+      {
+        "id": "F",
+        "from": "Reed Key",
+        "to": "South Dock",
+        "depart": 295,
+        "arrive": 329
+      },
+      {
+        "id": "G",
+        "from": "Star Point",
+        "to": "South Dock",
+        "depart": 306,
+        "arrive": 338
+      },
+      {
+        "id": "H",
+        "from": "Reed Key",
+        "to": "Port Dock",
+        "depart": 338,
+        "arrive": 360
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "F"
+      ],
+      "island": "Reed Key",
+      "wait": 25,
+      "times": [
+        "3:54",
+        "4:30",
+        "4:55",
+        "5:29"
+      ],
+      "docks": [
+        "Hill Dock",
+        "South Dock"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "level": "Steady",
+    "title": "The Candy Counter",
+    "scene": "A shopkeeper weighs saltwater taffy on a little silver scale.",
+    "question": "How many minutes pass between boats?",
+    "clues": [
+      "Return to Harbor before sunset at 6:11.",
+      "Use two different docks at Harbor.",
+      "Wait at least 25 minutes on the island.",
+      "Leave Harbor at 4:05 or later."
+    ],
+    "rules": {
+      "sunset": 371,
+      "min_wait": 25,
+      "extra": {
+        "kind": "depart_min",
+        "value": 245
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Pine Dock",
+        "to": "Loft Isle",
+        "depart": 241,
+        "arrive": 263
+      },
+      {
+        "id": "B",
+        "from": "Tide Dock",
+        "to": "Drift Cay",
+        "depart": 246,
+        "arrive": 274
+      },
+      {
+        "id": "C",
+        "from": "Tide Dock",
+        "to": "Loft Isle",
+        "depart": 261,
+        "arrive": 292
+      },
+      {
+        "id": "D",
+        "from": "Fish Dock",
+        "to": "Drift Cay",
+        "depart": 270,
+        "arrive": 298
+      },
+      {
+        "id": "E",
+        "from": "Loft Isle",
+        "to": "Fish Dock",
+        "depart": 296,
+        "arrive": 313
+      },
+      {
+        "id": "F",
+        "from": "Loft Isle",
+        "to": "Tide Dock",
+        "depart": 309,
+        "arrive": 324
+      },
+      {
+        "id": "G",
+        "from": "Drift Cay",
+        "to": "Tide Dock",
+        "depart": 330,
+        "arrive": 351
+      },
+      {
+        "id": "H",
+        "from": "Drift Cay",
+        "to": "Pine Dock",
+        "depart": 359,
+        "arrive": 374
+      }
+    ],
+    "answer": {
+      "ids": [
+        "D",
+        "G"
+      ],
+      "island": "Drift Cay",
+      "wait": 32,
+      "times": [
+        "4:30",
+        "4:58",
+        "5:30",
+        "5:51"
+      ],
+      "docks": [
+        "Fish Dock",
+        "Tide Dock"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "level": "Steady",
+    "title": "A Sound of Summer",
+    "scene": "Cicadas sing in the pines along the path to the beach.",
+    "question": "Which two ferries work, and when does each sail?",
+    "clues": [
+      "Return to Harbor before sunset at 6:48.",
+      "Use two different docks at Harbor.",
+      "Wait at least 22 minutes on the island.",
+      "Return to Harbor at 6:23 or later."
+    ],
+    "rules": {
+      "sunset": 408,
+      "min_wait": 22,
+      "extra": {
+        "kind": "return_min",
+        "value": 383
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "East Dock",
+        "to": "Hazel Isle",
+        "depart": 269,
+        "arrive": 310
+      },
+      {
+        "id": "B",
+        "from": "East Dock",
+        "to": "Seal Rock",
+        "depart": 282,
+        "arrive": 302
+      },
+      {
+        "id": "C",
+        "from": "Main Dock",
+        "to": "Hazel Isle",
+        "depart": 344,
+        "arrive": 364
+      },
+      {
+        "id": "D",
+        "from": "Main Dock",
+        "to": "Seal Rock",
+        "depart": 350,
+        "arrive": 370
+      },
+      {
+        "id": "E",
+        "from": "Seal Rock",
+        "to": "West Dock",
+        "depart": 332,
+        "arrive": 356
+      },
+      {
+        "id": "F",
+        "from": "Hazel Isle",
+        "to": "Main Dock",
+        "depart": 346,
+        "arrive": 385
+      },
+      {
+        "id": "G",
+        "from": "Hazel Isle",
+        "to": "East Dock",
+        "depart": 384,
+        "arrive": 400
+      },
+      {
+        "id": "H",
+        "from": "Hazel Isle",
+        "to": "West Dock",
+        "depart": 400,
+        "arrive": 418
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "F"
+      ],
+      "island": "Hazel Isle",
+      "wait": 36,
+      "times": [
+        "4:29",
+        "5:10",
+        "5:46",
+        "6:25"
+      ],
+      "docks": [
+        "East Dock",
+        "Main Dock"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "level": "Steady",
+    "title": "The Toy Tugboat",
+    "scene": "A child pulls a wooden tugboat along by a piece of red string.",
+    "question": "Which island do you change ferries on?",
+    "clues": [
+      "Return to Harbor before sunset at 6:04.",
+      "Use two different docks at Harbor.",
+      "Wait at least 15 minutes on the island.",
+      "Spend no more than 39 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 364,
+      "min_wait": 15,
+      "extra": {
+        "kind": "wait_max",
+        "value": 39
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Stone Dock",
+        "to": "Shell Key",
+        "depart": 232,
+        "arrive": 271
+      },
+      {
+        "id": "B",
+        "from": "Mill Dock",
+        "to": "Shell Key",
+        "depart": 267,
+        "arrive": 286
+      },
+      {
+        "id": "C",
+        "from": "Stone Dock",
+        "to": "Shell Key",
+        "depart": 290,
+        "arrive": 304
+      },
+      {
+        "id": "D",
+        "from": "Stone Dock",
+        "to": "Drift Cay",
+        "depart": 299,
+        "arrive": 333
+      },
+      {
+        "id": "E",
+        "from": "Shell Key",
+        "to": "Stone Dock",
+        "depart": 287,
+        "arrive": 306
+      },
+      {
+        "id": "F",
+        "from": "Shell Key",
+        "to": "Mill Dock",
+        "depart": 331,
+        "arrive": 359
+      },
+      {
+        "id": "G",
+        "from": "Drift Cay",
+        "to": "Stone Dock",
+        "depart": 346,
+        "arrive": 380
+      },
+      {
+        "id": "H",
+        "from": "Drift Cay",
+        "to": "Fort Dock",
+        "depart": 353,
+        "arrive": 391
+      }
+    ],
+    "answer": {
+      "ids": [
+        "C",
+        "F"
+      ],
+      "island": "Shell Key",
+      "wait": 27,
+      "times": [
+        "4:50",
+        "5:04",
+        "5:31",
+        "5:59"
+      ],
+      "docks": [
+        "Stone Dock",
+        "Mill Dock"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "level": "Steady",
+    "title": "In the Dinghy",
+    "scene": "A terrier in a bright vest rides in the bow of an inflatable dinghy.",
+    "question": "What’s the latest ferry you can take home?",
+    "clues": [
+      "Return to Harbor before sunset at 6:13.",
+      "Use two different docks at Harbor.",
+      "Wait at least 15 minutes on the island.",
+      "Reach the island by 5:11."
+    ],
+    "rules": {
+      "sunset": 373,
+      "min_wait": 15,
+      "extra": {
+        "kind": "island_by",
+        "value": 311
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "West Dock",
+        "to": "Gale Isle",
+        "depart": 247,
+        "arrive": 268
+      },
+      {
+        "id": "B",
+        "from": "Lake Dock",
+        "to": "Kite Shoal",
+        "depart": 269,
+        "arrive": 295
+      },
+      {
+        "id": "C",
+        "from": "West Dock",
+        "to": "Gale Isle",
+        "depart": 286,
+        "arrive": 310
+      },
+      {
+        "id": "D",
+        "from": "Park Dock",
+        "to": "Kite Shoal",
+        "depart": 310,
+        "arrive": 326
+      },
+      {
+        "id": "E",
+        "from": "Kite Shoal",
+        "to": "West Dock",
+        "depart": 306,
+        "arrive": 320
+      },
+      {
+        "id": "F",
+        "from": "Gale Isle",
+        "to": "West Dock",
+        "depart": 315,
+        "arrive": 343
+      },
+      {
+        "id": "G",
+        "from": "Kite Shoal",
+        "to": "West Dock",
+        "depart": 346,
+        "arrive": 365
+      },
+      {
+        "id": "H",
+        "from": "Gale Isle",
+        "to": "Park Dock",
+        "depart": 370,
+        "arrive": 411
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "G"
+      ],
+      "island": "Kite Shoal",
+      "wait": 51,
+      "times": [
+        "4:29",
+        "4:55",
+        "5:46",
+        "6:05"
+      ],
+      "docks": [
+        "Lake Dock",
+        "West Dock"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "level": "Steady",
+    "title": "The Market Basket",
+    "scene": "Leek tops stick out of a basket at the foot of the cabin stairs.",
+    "question": "How long is your wait between ferries?",
+    "clues": [
+      "Return to Harbor before sunset at 6:49.",
+      "Use two different docks at Harbor.",
+      "Wait at least 8 minutes on the island.",
+      "Leave the island at 6:06 or later."
+    ],
+    "rules": {
+      "sunset": 409,
+      "min_wait": 8,
+      "extra": {
+        "kind": "leave_island_min",
+        "value": 366
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Bay Dock",
+        "to": "Birch Key",
+        "depart": 265,
+        "arrive": 304
+      },
+      {
+        "id": "B",
+        "from": "South Dock",
+        "to": "Birch Key",
+        "depart": 279,
+        "arrive": 301
+      },
+      {
+        "id": "C",
+        "from": "Fish Dock",
+        "to": "Alder Isle",
+        "depart": 316,
+        "arrive": 331
+      },
+      {
+        "id": "D",
+        "from": "Fish Dock",
+        "to": "Birch Key",
+        "depart": 344,
+        "arrive": 364
+      },
+      {
+        "id": "E",
+        "from": "Birch Key",
+        "to": "Fish Dock",
+        "depart": 356,
+        "arrive": 387
+      },
+      {
+        "id": "F",
+        "from": "Birch Key",
+        "to": "Bay Dock",
+        "depart": 367,
+        "arrive": 395
+      },
+      {
+        "id": "G",
+        "from": "Alder Isle",
+        "to": "South Dock",
+        "depart": 389,
+        "arrive": 414
+      },
+      {
+        "id": "H",
+        "from": "Alder Isle",
+        "to": "South Dock",
+        "depart": 398,
+        "arrive": 430
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "F"
+      ],
+      "island": "Birch Key",
+      "wait": 66,
+      "times": [
+        "4:39",
+        "5:01",
+        "6:07",
+        "6:35"
+      ],
+      "docks": [
+        "South Dock",
+        "Bay Dock"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "level": "Steady",
+    "title": "A Faded Flag",
+    "scene": "A faded flag snaps and goes slack above the customs house.",
+    "question": "Which ferries get you there and back, and when?",
+    "clues": [
+      "Return to Harbor before sunset at 7:13.",
+      "Use two different docks at Harbor.",
+      "Wait at least 15 minutes on the island.",
+      "Leave Harbor by 5:26."
+    ],
+    "rules": {
+      "sunset": 433,
+      "min_wait": 15,
+      "extra": {
+        "kind": "depart_max",
+        "value": 326
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "West Dock",
+        "to": "Juniper Cay",
+        "depart": 323,
+        "arrive": 365
+      },
+      {
+        "id": "B",
+        "from": "West Dock",
+        "to": "Birch Key",
+        "depart": 324,
+        "arrive": 363
+      },
+      {
+        "id": "C",
+        "from": "Fort Dock",
+        "to": "Juniper Cay",
+        "depart": 354,
+        "arrive": 368
+      },
+      {
+        "id": "D",
+        "from": "Fort Dock",
+        "to": "Birch Key",
+        "depart": 358,
+        "arrive": 394
+      },
+      {
+        "id": "E",
+        "from": "Juniper Cay",
+        "to": "East Dock",
+        "depart": 367,
+        "arrive": 403
+      },
+      {
+        "id": "F",
+        "from": "Birch Key",
+        "to": "Fort Dock",
+        "depart": 381,
+        "arrive": 411
+      },
+      {
+        "id": "G",
+        "from": "Juniper Cay",
+        "to": "West Dock",
+        "depart": 401,
+        "arrive": 425
+      },
+      {
+        "id": "H",
+        "from": "Juniper Cay",
+        "to": "Fort Dock",
+        "depart": 423,
+        "arrive": 462
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "F"
+      ],
+      "island": "Birch Key",
+      "wait": 18,
+      "times": [
+        "5:24",
+        "6:03",
+        "6:21",
+        "6:51"
+      ],
+      "docks": [
+        "West Dock",
+        "Fort Dock"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "level": "Stretch",
+    "title": "Footprints on Deck",
+    "scene": "Wet boot prints grow fainter as they cross the deck.",
+    "question": "Where do you switch to the homebound ferry?",
+    "clues": [
+      "Return to Harbor before sunset at 6:04.",
+      "Use two different docks at Harbor.",
+      "Wait at least 24 minutes on the island.",
+      "Leave Harbor at 3:43 or later."
+    ],
+    "rules": {
+      "sunset": 364,
+      "min_wait": 24,
+      "extra": {
+        "kind": "depart_min",
+        "value": 223
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Lake Dock",
+        "to": "Briar Cay",
+        "depart": 219,
+        "arrive": 260
+      },
+      {
+        "id": "B",
+        "from": "Hill Dock",
+        "to": "Briar Cay",
+        "depart": 245,
+        "arrive": 265
+      },
+      {
+        "id": "C",
+        "from": "Lake Dock",
+        "to": "Walnut Key",
+        "depart": 255,
+        "arrive": 273
+      },
+      {
+        "id": "D",
+        "from": "Fish Dock",
+        "to": "Walnut Key",
+        "depart": 288,
+        "arrive": 324
+      },
+      {
+        "id": "E",
+        "from": "Fish Dock",
+        "to": "Briar Cay",
+        "depart": 297,
+        "arrive": 319
+      },
+      {
+        "id": "F",
+        "from": "Briar Cay",
+        "to": "Hill Dock",
+        "depart": 309,
+        "arrive": 349
+      },
+      {
+        "id": "G",
+        "from": "Briar Cay",
+        "to": "Hill Dock",
+        "depart": 319,
+        "arrive": 334
+      },
+      {
+        "id": "H",
+        "from": "Walnut Key",
+        "to": "Lake Dock",
+        "depart": 334,
+        "arrive": 370
+      },
+      {
+        "id": "J",
+        "from": "Walnut Key",
+        "to": "Hill Dock",
+        "depart": 336,
+        "arrive": 360
+      },
+      {
+        "id": "K",
+        "from": "Briar Cay",
+        "to": "Lake Dock",
+        "depart": 354,
+        "arrive": 390
+      }
+    ],
+    "answer": {
+      "ids": [
+        "C",
+        "J"
+      ],
+      "island": "Walnut Key",
+      "wait": 63,
+      "times": [
+        "4:15",
+        "4:33",
+        "5:36",
+        "6:00"
+      ],
+      "docks": [
+        "Lake Dock",
+        "Hill Dock"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "level": "Stretch",
+    "title": "The Beach Plum Jar",
+    "scene": "A jar of beach plum jam glows ruby red in a patch of sunlight.",
+    "question": "Which is the last return ferry that works?",
+    "clues": [
+      "Return to Harbor before sunset at 6:30.",
+      "Use two different docks at Harbor.",
+      "Wait at least 23 minutes on the island.",
+      "Return to Harbor at 6:23 or later."
+    ],
+    "rules": {
+      "sunset": 390,
+      "min_wait": 23,
+      "extra": {
+        "kind": "return_min",
+        "value": 383
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "West Dock",
+        "to": "Tern Island",
+        "depart": 251,
+        "arrive": 290
+      },
+      {
+        "id": "B",
+        "from": "Tide Dock",
+        "to": "Maple Isle",
+        "depart": 279,
+        "arrive": 318
+      },
+      {
+        "id": "C",
+        "from": "Tide Dock",
+        "to": "Pearl Cove",
+        "depart": 282,
+        "arrive": 305
+      },
+      {
+        "id": "D",
+        "from": "West Dock",
+        "to": "Maple Isle",
+        "depart": 287,
+        "arrive": 321
+      },
+      {
+        "id": "E",
+        "from": "Tide Dock",
+        "to": "Maple Isle",
+        "depart": 318,
+        "arrive": 334
+      },
+      {
+        "id": "F",
+        "from": "Tern Island",
+        "to": "Tide Dock",
+        "depart": 340,
+        "arrive": 365
+      },
+      {
+        "id": "G",
+        "from": "Maple Isle",
+        "to": "West Dock",
+        "depart": 344,
+        "arrive": 384
+      },
+      {
+        "id": "H",
+        "from": "Pearl Cove",
+        "to": "Hill Dock",
+        "depart": 354,
+        "arrive": 374
+      },
+      {
+        "id": "J",
+        "from": "Pearl Cove",
+        "to": "Tide Dock",
+        "depart": 356,
+        "arrive": 398
+      },
+      {
+        "id": "K",
+        "from": "Maple Isle",
+        "to": "West Dock",
+        "depart": 362,
+        "arrive": 393
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "G"
+      ],
+      "island": "Maple Isle",
+      "wait": 26,
+      "times": [
+        "4:39",
+        "5:18",
+        "5:44",
+        "6:24"
+      ],
+      "docks": [
+        "Tide Dock",
+        "West Dock"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "level": "Stretch",
+    "title": "Through the Porthole",
+    "scene": "The round window frames a perfect circle of sea and sky.",
+    "question": "How many minutes do you have on the island?",
+    "clues": [
+      "Return to Harbor before sunset at 6:52.",
+      "Use two different docks at Harbor.",
+      "Wait at least 13 minutes on the island.",
+      "Spend no more than 32 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 412,
+      "min_wait": 13,
+      "extra": {
+        "kind": "wait_max",
+        "value": 32
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Bay Dock",
+        "to": "Gull Point",
+        "depart": 297,
+        "arrive": 330
+      },
+      {
+        "id": "B",
+        "from": "Port Dock",
+        "to": "Alder Isle",
+        "depart": 324,
+        "arrive": 364
+      },
+      {
+        "id": "C",
+        "from": "North Dock",
+        "to": "Alder Isle",
+        "depart": 329,
+        "arrive": 346
+      },
+      {
+        "id": "D",
+        "from": "Port Dock",
+        "to": "Gull Point",
+        "depart": 335,
+        "arrive": 354
+      },
+      {
+        "id": "E",
+        "from": "Bay Dock",
+        "to": "Gull Point",
+        "depart": 353,
+        "arrive": 391
+      },
+      {
+        "id": "F",
+        "from": "Alder Isle",
+        "to": "Bay Dock",
+        "depart": 345,
+        "arrive": 365
+      },
+      {
+        "id": "G",
+        "from": "Gull Point",
+        "to": "Port Dock",
+        "depart": 369,
+        "arrive": 393
+      },
+      {
+        "id": "H",
+        "from": "Alder Isle",
+        "to": "Port Dock",
+        "depart": 372,
+        "arrive": 396
+      },
+      {
+        "id": "J",
+        "from": "Alder Isle",
+        "to": "Bay Dock",
+        "depart": 382,
+        "arrive": 416
+      },
+      {
+        "id": "K",
+        "from": "Gull Point",
+        "to": "Port Dock",
+        "depart": 391,
+        "arrive": 409
+      }
+    ],
+    "answer": {
+      "ids": [
+        "C",
+        "H"
+      ],
+      "island": "Alder Isle",
+      "wait": 26,
+      "times": [
+        "5:29",
+        "5:46",
+        "6:12",
+        "6:36"
+      ],
+      "docks": [
+        "North Dock",
+        "Port Dock"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "level": "Stretch",
+    "title": "At the Bandstand",
+    "scene": "A trumpet player clips a sheet of music to the stand in front of him.",
+    "question": "Which pair works, and when do the boats leave?",
+    "clues": [
+      "Return to Harbor before sunset at 6:02.",
+      "Use two different docks at Harbor.",
+      "Wait at least 21 minutes on the island.",
+      "Reach the island by 4:38."
+    ],
+    "rules": {
+      "sunset": 362,
+      "min_wait": 21,
+      "extra": {
+        "kind": "island_by",
+        "value": 278
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Pine Dock",
+        "to": "Dunlin Head",
+        "depart": 249,
+        "arrive": 278
+      },
+      {
+        "id": "B",
+        "from": "North Dock",
+        "to": "Walnut Key",
+        "depart": 253,
+        "arrive": 282
+      },
+      {
+        "id": "C",
+        "from": "West Dock",
+        "to": "Dunlin Head",
+        "depart": 272,
+        "arrive": 310
+      },
+      {
+        "id": "D",
+        "from": "North Dock",
+        "to": "Walnut Key",
+        "depart": 280,
+        "arrive": 304
+      },
+      {
+        "id": "E",
+        "from": "West Dock",
+        "to": "Dunlin Head",
+        "depart": 304,
+        "arrive": 333
+      },
+      {
+        "id": "F",
+        "from": "Dunlin Head",
+        "to": "West Dock",
+        "depart": 289,
+        "arrive": 324
+      },
+      {
+        "id": "G",
+        "from": "Dunlin Head",
+        "to": "Pine Dock",
+        "depart": 306,
+        "arrive": 325
+      },
+      {
+        "id": "H",
+        "from": "Dunlin Head",
+        "to": "West Dock",
+        "depart": 314,
+        "arrive": 351
+      },
+      {
+        "id": "J",
+        "from": "Walnut Key",
+        "to": "West Dock",
+        "depart": 325,
+        "arrive": 348
+      },
+      {
+        "id": "K",
+        "from": "Dunlin Head",
+        "to": "West Dock",
+        "depart": 337,
+        "arrive": 365
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "H"
+      ],
+      "island": "Dunlin Head",
+      "wait": 36,
+      "times": [
+        "4:09",
+        "4:38",
+        "5:14",
+        "5:51"
+      ],
+      "docks": [
+        "Pine Dock",
+        "West Dock"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "level": "Stretch",
+    "title": "The Rocking Chair",
+    "scene": "A knitting bag rocks gently from the arm of a chair on the porch.",
+    "question": "On which island do you catch the second boat?",
+    "clues": [
+      "Return to Harbor before sunset at 6:44.",
+      "Use two different docks at Harbor.",
+      "Wait at least 19 minutes on the island.",
+      "Leave the island at 5:37 or later."
+    ],
+    "rules": {
+      "sunset": 404,
+      "min_wait": 19,
+      "extra": {
+        "kind": "leave_island_min",
+        "value": 337
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Hill Dock",
+        "to": "Sail Rock",
+        "depart": 264,
+        "arrive": 301
+      },
+      {
+        "id": "B",
+        "from": "Hill Dock",
+        "to": "Dunlin Head",
+        "depart": 267,
+        "arrive": 283
+      },
+      {
+        "id": "C",
+        "from": "Main Dock",
+        "to": "Dunlin Head",
+        "depart": 286,
+        "arrive": 312
+      },
+      {
+        "id": "D",
+        "from": "Hill Dock",
+        "to": "Maple Isle",
+        "depart": 287,
+        "arrive": 305
+      },
+      {
+        "id": "E",
+        "from": "Hill Dock",
+        "to": "Sail Rock",
+        "depart": 340,
+        "arrive": 370
+      },
+      {
+        "id": "F",
+        "from": "Maple Isle",
+        "to": "Pine Dock",
+        "depart": 330,
+        "arrive": 370
+      },
+      {
+        "id": "G",
+        "from": "Dunlin Head",
+        "to": "Main Dock",
+        "depart": 331,
+        "arrive": 372
+      },
+      {
+        "id": "H",
+        "from": "Sail Rock",
+        "to": "Hill Dock",
+        "depart": 355,
+        "arrive": 387
+      },
+      {
+        "id": "J",
+        "from": "Sail Rock",
+        "to": "Main Dock",
+        "depart": 375,
+        "arrive": 393
+      },
+      {
+        "id": "K",
+        "from": "Sail Rock",
+        "to": "Pine Dock",
+        "depart": 395,
+        "arrive": 412
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "J"
+      ],
+      "island": "Sail Rock",
+      "wait": 74,
+      "times": [
+        "4:24",
+        "5:01",
+        "6:15",
+        "6:33"
+      ],
+      "docks": [
+        "Hill Dock",
+        "Main Dock"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "level": "Stretch",
+    "title": "Above the Waves",
+    "scene": "Pale streaks in the cliff show where water runs down after a storm.",
+    "question": "What’s the latest sailing you can take back?",
+    "clues": [
+      "Return to Harbor before sunset at 6:41.",
+      "Use two different docks at Harbor.",
+      "Wait at least 13 minutes on the island.",
+      "Leave Harbor by 5:10."
+    ],
+    "rules": {
+      "sunset": 401,
+      "min_wait": 13,
+      "extra": {
+        "kind": "depart_max",
+        "value": 310
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Tide Dock",
+        "to": "Seal Rock",
+        "depart": 271,
+        "arrive": 298
+      },
+      {
+        "id": "B",
+        "from": "Bay Dock",
+        "to": "Seal Rock",
+        "depart": 298,
+        "arrive": 313
+      },
+      {
+        "id": "C",
+        "from": "Mill Dock",
+        "to": "Heron Isle",
+        "depart": 320,
+        "arrive": 347
+      },
+      {
+        "id": "D",
+        "from": "Bay Dock",
+        "to": "Heron Isle",
+        "depart": 322,
+        "arrive": 345
+      },
+      {
+        "id": "E",
+        "from": "Bay Dock",
+        "to": "Seal Rock",
+        "depart": 335,
+        "arrive": 350
+      },
+      {
+        "id": "F",
+        "from": "Seal Rock",
+        "to": "Tide Dock",
+        "depart": 324,
+        "arrive": 347
+      },
+      {
+        "id": "G",
+        "from": "Heron Isle",
+        "to": "Bay Dock",
+        "depart": 350,
+        "arrive": 382
+      },
+      {
+        "id": "H",
+        "from": "Seal Rock",
+        "to": "Tide Dock",
+        "depart": 351,
+        "arrive": 385
+      },
+      {
+        "id": "J",
+        "from": "Heron Isle",
+        "to": "Tide Dock",
+        "depart": 370,
+        "arrive": 397
+      },
+      {
+        "id": "K",
+        "from": "Seal Rock",
+        "to": "Mill Dock",
+        "depart": 385,
+        "arrive": 401
+      }
+    ],
+    "answer": {
+      "ids": [
+        "B",
+        "H"
+      ],
+      "island": "Seal Rock",
+      "wait": 38,
+      "times": [
+        "4:58",
+        "5:13",
+        "5:51",
+        "6:25"
+      ],
+      "docks": [
+        "Bay Dock",
+        "Tide Dock"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "level": "Stretch",
+    "title": "The Ship’s Cat",
+    "scene": "A striped tail slips out from under a coil of rope on deck.",
+    "question": "How many minutes pass between boats?",
+    "clues": [
+      "Return to Harbor before sunset at 7:09.",
+      "Use two different docks at Harbor.",
+      "Wait at least 11 minutes on the island.",
+      "Leave Harbor at 5:23 or later."
+    ],
+    "rules": {
+      "sunset": 429,
+      "min_wait": 11,
+      "extra": {
+        "kind": "depart_min",
+        "value": 323
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Fort Dock",
+        "to": "Birch Key",
+        "depart": 315,
+        "arrive": 335
+      },
+      {
+        "id": "B",
+        "from": "Tide Dock",
+        "to": "Elm Haven",
+        "depart": 322,
+        "arrive": 355
+      },
+      {
+        "id": "C",
+        "from": "Tide Dock",
+        "to": "Birch Key",
+        "depart": 325,
+        "arrive": 361
+      },
+      {
+        "id": "D",
+        "from": "Tide Dock",
+        "to": "Elm Haven",
+        "depart": 345,
+        "arrive": 359
+      },
+      {
+        "id": "E",
+        "from": "North Dock",
+        "to": "Birch Key",
+        "depart": 346,
+        "arrive": 374
+      },
+      {
+        "id": "F",
+        "from": "Birch Key",
+        "to": "North Dock",
+        "depart": 349,
+        "arrive": 371
+      },
+      {
+        "id": "G",
+        "from": "Elm Haven",
+        "to": "North Dock",
+        "depart": 365,
+        "arrive": 383
+      },
+      {
+        "id": "H",
+        "from": "Birch Key",
+        "to": "North Dock",
+        "depart": 397,
+        "arrive": 419
+      },
+      {
+        "id": "J",
+        "from": "Elm Haven",
+        "to": "Fort Dock",
+        "depart": 401,
+        "arrive": 433
+      },
+      {
+        "id": "K",
+        "from": "Elm Haven",
+        "to": "North Dock",
+        "depart": 426,
+        "arrive": 465
+      }
+    ],
+    "answer": {
+      "ids": [
+        "C",
+        "H"
+      ],
+      "island": "Birch Key",
+      "wait": 36,
+      "times": [
+        "5:25",
+        "6:01",
+        "6:37",
+        "6:59"
+      ],
+      "docks": [
+        "Tide Dock",
+        "North Dock"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "level": "Stretch",
+    "title": "Over the Mudflats",
+    "scene": "Sandpipers race along the edge of the tide on their thin black legs.",
+    "question": "Which two ferries work, and when does each sail?",
+    "clues": [
+      "Return to Harbor before sunset at 5:53.",
+      "Use two different docks at Harbor.",
+      "Wait at least 19 minutes on the island.",
+      "Return to Harbor at 5:22 or later."
+    ],
+    "rules": {
+      "sunset": 353,
+      "min_wait": 19,
+      "extra": {
+        "kind": "return_min",
+        "value": 322
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "East Dock",
+        "to": "Cove Island",
+        "depart": 208,
+        "arrive": 226
+      },
+      {
+        "id": "B",
+        "from": "East Dock",
+        "to": "Cove Island",
+        "depart": 248,
+        "arrive": 264
+      },
+      {
+        "id": "C",
+        "from": "Oak Dock",
+        "to": "Crane Key",
+        "depart": 252,
+        "arrive": 279
+      },
+      {
+        "id": "D",
+        "from": "Oak Dock",
+        "to": "Pine Head",
+        "depart": 271,
+        "arrive": 285
+      },
+      {
+        "id": "E",
+        "from": "Tide Dock",
+        "to": "Crane Key",
+        "depart": 279,
+        "arrive": 304
+      },
+      {
+        "id": "F",
+        "from": "Cove Island",
+        "to": "Tide Dock",
+        "depart": 295,
+        "arrive": 312
+      },
+      {
+        "id": "G",
+        "from": "Pine Head",
+        "to": "Tide Dock",
+        "depart": 315,
+        "arrive": 354
+      },
+      {
+        "id": "H",
+        "from": "Pine Head",
+        "to": "East Dock",
+        "depart": 321,
+        "arrive": 346
+      },
+      {
+        "id": "J",
+        "from": "Crane Key",
+        "to": "Oak Dock",
+        "depart": 322,
+        "arrive": 345
+      },
+      {
+        "id": "K",
+        "from": "Crane Key",
+        "to": "East Dock",
+        "depart": 351,
+        "arrive": 381
+      }
+    ],
+    "answer": {
+      "ids": [
+        "D",
+        "H"
+      ],
+      "island": "Pine Head",
+      "wait": 36,
+      "times": [
+        "4:31",
+        "4:45",
+        "5:21",
+        "5:46"
+      ],
+      "docks": [
+        "Oak Dock",
+        "East Dock"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "level": "Stretch",
+    "title": "The Supper Bell",
+    "scene": "At the sound of a bell, campers come running up from the beach.",
+    "question": "Which island do you change ferries on?",
+    "clues": [
+      "Return to Harbor before sunset at 5:55.",
+      "Use two different docks at Harbor.",
+      "Wait at least 23 minutes on the island.",
+      "Spend no more than 75 minutes on the island."
+    ],
+    "rules": {
+      "sunset": 355,
+      "min_wait": 23,
+      "extra": {
+        "kind": "wait_max",
+        "value": 75
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Mill Dock",
+        "to": "Lime Key",
+        "depart": 219,
+        "arrive": 240
+      },
+      {
+        "id": "B",
+        "from": "Mill Dock",
+        "to": "Rose Rock",
+        "depart": 222,
+        "arrive": 237
+      },
+      {
+        "id": "C",
+        "from": "Fish Dock",
+        "to": "Rose Rock",
+        "depart": 254,
+        "arrive": 268
+      },
+      {
+        "id": "D",
+        "from": "Port Dock",
+        "to": "Rose Rock",
+        "depart": 278,
+        "arrive": 304
+      },
+      {
+        "id": "E",
+        "from": "Mill Dock",
+        "to": "Lime Key",
+        "depart": 282,
+        "arrive": 307
+      },
+      {
+        "id": "F",
+        "from": "Lime Key",
+        "to": "Fish Dock",
+        "depart": 313,
+        "arrive": 331
+      },
+      {
+        "id": "G",
+        "from": "Rose Rock",
+        "to": "Fish Dock",
+        "depart": 323,
+        "arrive": 337
+      },
+      {
+        "id": "H",
+        "from": "Lime Key",
+        "to": "Fish Dock",
+        "depart": 324,
+        "arrive": 349
+      },
+      {
+        "id": "J",
+        "from": "Lime Key",
+        "to": "Port Dock",
+        "depart": 341,
+        "arrive": 369
+      },
+      {
+        "id": "K",
+        "from": "Rose Rock",
+        "to": "Port Dock",
+        "depart": 352,
+        "arrive": 394
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "F"
+      ],
+      "island": "Lime Key",
+      "wait": 73,
+      "times": [
+        "3:39",
+        "4:00",
+        "5:13",
+        "5:31"
+      ],
+      "docks": [
+        "Mill Dock",
+        "Fish Dock"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "level": "Stretch",
+    "title": "Up the Mast",
+    "scene": "A sailor in a canvas sling pulls herself up to the top of the mast.",
+    "question": "What’s the latest ferry you can take home?",
+    "clues": [
+      "Return to Harbor before sunset at 6:07.",
+      "Use two different docks at Harbor.",
+      "Wait at least 13 minutes on the island.",
+      "Reach the island by 4:44."
+    ],
+    "rules": {
+      "sunset": 367,
+      "min_wait": 13,
+      "extra": {
+        "kind": "island_by",
+        "value": 284
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Park Dock",
+        "to": "Cedar Quay",
+        "depart": 251,
+        "arrive": 283
+      },
+      {
+        "id": "B",
+        "from": "Park Dock",
+        "to": "Cedar Quay",
+        "depart": 252,
+        "arrive": 285
+      },
+      {
+        "id": "C",
+        "from": "Lake Dock",
+        "to": "Cedar Quay",
+        "depart": 278,
+        "arrive": 315
+      },
+      {
+        "id": "D",
+        "from": "Park Dock",
+        "to": "Seal Rock",
+        "depart": 297,
+        "arrive": 317
+      },
+      {
+        "id": "E",
+        "from": "Park Dock",
+        "to": "Seal Rock",
+        "depart": 300,
+        "arrive": 316
+      },
+      {
+        "id": "F",
+        "from": "Cedar Quay",
+        "to": "Lake Dock",
+        "depart": 293,
+        "arrive": 329
+      },
+      {
+        "id": "G",
+        "from": "Seal Rock",
+        "to": "Park Dock",
+        "depart": 301,
+        "arrive": 337
+      },
+      {
+        "id": "H",
+        "from": "Cedar Quay",
+        "to": "Lake Dock",
+        "depart": 311,
+        "arrive": 344
+      },
+      {
+        "id": "J",
+        "from": "Cedar Quay",
+        "to": "Park Dock",
+        "depart": 341,
+        "arrive": 357
+      },
+      {
+        "id": "K",
+        "from": "Cedar Quay",
+        "to": "Tide Dock",
+        "depart": 365,
+        "arrive": 397
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "H"
+      ],
+      "island": "Cedar Quay",
+      "wait": 28,
+      "times": [
+        "4:11",
+        "4:43",
+        "5:11",
+        "5:44"
+      ],
+      "docks": [
+        "Park Dock",
+        "Lake Dock"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "level": "Stretch",
+    "title": "The Loft Lamp",
+    "scene": "A lamp comes on in the sail loft, lighting up the whole peaked window.",
+    "question": "How long is your wait between ferries?",
+    "clues": [
+      "Return to Harbor before sunset at 6:53.",
+      "Use two different docks at Harbor.",
+      "Wait at least 16 minutes on the island.",
+      "Leave the island at 5:48 or later."
+    ],
+    "rules": {
+      "sunset": 413,
+      "min_wait": 16,
+      "extra": {
+        "kind": "leave_island_min",
+        "value": 348
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Stone Dock",
+        "to": "Fir Haven",
+        "depart": 276,
+        "arrive": 298
+      },
+      {
+        "id": "B",
+        "from": "Mill Dock",
+        "to": "Finch Rock",
+        "depart": 281,
+        "arrive": 299
+      },
+      {
+        "id": "C",
+        "from": "Stone Dock",
+        "to": "Fir Haven",
+        "depart": 298,
+        "arrive": 323
+      },
+      {
+        "id": "D",
+        "from": "Stone Dock",
+        "to": "Alder Isle",
+        "depart": 302,
+        "arrive": 322
+      },
+      {
+        "id": "E",
+        "from": "East Dock",
+        "to": "Finch Rock",
+        "depart": 336,
+        "arrive": 361
+      },
+      {
+        "id": "F",
+        "from": "Finch Rock",
+        "to": "Stone Dock",
+        "depart": 335,
+        "arrive": 366
+      },
+      {
+        "id": "G",
+        "from": "Fir Haven",
+        "to": "East Dock",
+        "depart": 338,
+        "arrive": 355
+      },
+      {
+        "id": "H",
+        "from": "Alder Isle",
+        "to": "East Dock",
+        "depart": 360,
+        "arrive": 400
+      },
+      {
+        "id": "J",
+        "from": "Finch Rock",
+        "to": "Mill Dock",
+        "depart": 364,
+        "arrive": 393
+      },
+      {
+        "id": "K",
+        "from": "Finch Rock",
+        "to": "East Dock",
+        "depart": 374,
+        "arrive": 413
+      }
+    ],
+    "answer": {
+      "ids": [
+        "D",
+        "H"
+      ],
+      "island": "Alder Isle",
+      "wait": 38,
+      "times": [
+        "5:02",
+        "5:22",
+        "6:00",
+        "6:40"
+      ],
+      "docks": [
+        "Stone Dock",
+        "East Dock"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "level": "Stretch",
+    "title": "The Harbor in Gold",
+    "scene": "For a moment every white hull in the harbor turns the color of honey.",
+    "question": "Which ferries get you there and back, and when?",
+    "clues": [
+      "Return to Harbor before sunset at 6:17.",
+      "Use two different docks at Harbor.",
+      "Wait at least 13 minutes on the island.",
+      "Leave Harbor by 4:39."
+    ],
+    "rules": {
+      "sunset": 377,
+      "min_wait": 13,
+      "extra": {
+        "kind": "depart_max",
+        "value": 279
+      }
+    },
+    "ferries": [
+      {
+        "id": "A",
+        "from": "Hill Dock",
+        "to": "Elm Haven",
+        "depart": 250,
+        "arrive": 287
+      },
+      {
+        "id": "B",
+        "from": "Park Dock",
+        "to": "Fir Haven",
+        "depart": 265,
+        "arrive": 307
+      },
+      {
+        "id": "C",
+        "from": "Hill Dock",
+        "to": "Fir Haven",
+        "depart": 287,
+        "arrive": 325
+      },
+      {
+        "id": "D",
+        "from": "Hill Dock",
+        "to": "Fir Haven",
+        "depart": 296,
+        "arrive": 324
+      },
+      {
+        "id": "E",
+        "from": "Hill Dock",
+        "to": "Elm Haven",
+        "depart": 306,
+        "arrive": 343
+      },
+      {
+        "id": "F",
+        "from": "Fir Haven",
+        "to": "Bay Dock",
+        "depart": 317,
+        "arrive": 355
+      },
+      {
+        "id": "G",
+        "from": "Fir Haven",
+        "to": "Park Dock",
+        "depart": 345,
+        "arrive": 367
+      },
+      {
+        "id": "H",
+        "from": "Elm Haven",
+        "to": "Park Dock",
+        "depart": 346,
+        "arrive": 372
+      },
+      {
+        "id": "J",
+        "from": "Fir Haven",
+        "to": "Hill Dock",
+        "depart": 354,
+        "arrive": 387
+      },
+      {
+        "id": "K",
+        "from": "Elm Haven",
+        "to": "Hill Dock",
+        "depart": 363,
+        "arrive": 404
+      }
+    ],
+    "answer": {
+      "ids": [
+        "A",
+        "H"
+      ],
+      "island": "Elm Haven",
+      "wait": 59,
+      "times": [
+        "4:10",
+        "4:47",
+        "5:46",
+        "6:12"
+      ],
+      "docks": [
+        "Hill Dock",
+        "Park Dock"
+      ]
+    }
+  }
+]
