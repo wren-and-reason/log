@@ -1,0 +1,5790 @@
+[
+  {
+    "id": 1,
+    "title": "The First Lantern",
+    "level": "Gentle",
+    "posts": [
+      "Upper Landing",
+      "Stone Bridge"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Siskin",
+        "times": [
+          "7:26",
+          null
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "7:20",
+          null
+        ]
+      },
+      {
+        "boat": "Holly",
+        "times": [
+          "7:29",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Holly took 14 minutes from Upper Landing to Stone Bridge.",
+        "boat": "Holly",
+        "other": null,
+        "type": "elapsed",
+        "moving": 14,
+        "stop": 0
+      },
+      {
+        "text": "The Comet passed Stone Bridge 16 minutes before the Holly.",
+        "boat": "Comet",
+        "other": "Holly",
+        "type": "gap",
+        "minutes": -16
+      },
+      {
+        "text": "The Siskin passed Stone Bridge 12 minutes after the Comet.",
+        "boat": "Siskin",
+        "other": "Comet",
+        "type": "gap",
+        "minutes": 12
+      }
+    ],
+    "question": "When did the Siskin pass Stone Bridge?",
+    "target": {
+      "boat": "Siskin",
+      "column": 1
+    },
+    "options": [
+      "7:33",
+      "7:38",
+      "7:39",
+      "7:45"
+    ],
+    "answer": "7:39",
+    "hint": "Start with clue 1. Add the trip time to the Holly’s 7:29 entry.",
+    "feedback": {
+      "7:38": "At 7:38, the Siskin would be 11 minutes after the Comet at Stone Bridge. Check clue 3 against the Comet’s time of 7:27.",
+      "7:45": "At 7:45, the Siskin would be 18 minutes after the Comet at Stone Bridge. Check clue 3 against the Comet’s time of 7:27.",
+      "7:33": "At 7:33, the Siskin would be 6 minutes after the Comet at Stone Bridge. Check clue 3 against the Comet’s time of 7:27."
+    },
+    "explanation": "The Siskin passed Stone Bridge at 7:39.",
+    "solution": [
+      {
+        "boat": "Siskin",
+        "times": [
+          "7:26",
+          "7:39"
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "7:20",
+          "7:27"
+        ]
+      },
+      {
+        "boat": "Holly",
+        "times": [
+          "7:29",
+          "7:43"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Holly",
+        "clue": 1,
+        "reason": "7:29 + 14 min = 7:43."
+      },
+      {
+        "boat": "Comet",
+        "clue": 2,
+        "reason": "7:43 − 16 min = 7:27."
+      },
+      {
+        "boat": "Siskin",
+        "clue": 3,
+        "reason": "7:27 + 12 min = 7:39."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 2,
+    "title": "A Ripple at the Arch",
+    "level": "Gentle",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Willow",
+        "times": [
+          null,
+          "7:30"
+        ]
+      },
+      {
+        "boat": "Fern",
+        "times": [
+          null,
+          "7:28"
+        ]
+      },
+      {
+        "boat": "Elm",
+        "times": [
+          null,
+          "7:48"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Elm spent 10 minutes moving and 4 minutes tied up at Mooring Steps.",
+        "boat": "Elm",
+        "other": null,
+        "type": "elapsed",
+        "moving": 10,
+        "stop": 4
+      },
+      {
+        "text": "The Fern passed Stone Bridge 18 minutes before the Elm.",
+        "boat": "Fern",
+        "other": "Elm",
+        "type": "gap",
+        "minutes": -18
+      },
+      {
+        "text": "The Willow passed Stone Bridge 3 minutes before the Fern.",
+        "boat": "Willow",
+        "other": "Fern",
+        "type": "gap",
+        "minutes": -3
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Willow",
+      "Fern",
+      "Elm"
+    ],
+    "answer": "Willow",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Subtract the trip time from the Elm’s 7:48 entry.",
+    "feedback": {
+      "Elm": "Clue 1 puts the Elm at Stone Bridge at 7:34. Another boat passed the bridge at 7:13, 21 minutes earlier.",
+      "Fern": "Clue 2 puts the Fern at Stone Bridge at 7:16. Another boat passed the bridge at 7:13, 3 minutes earlier."
+    },
+    "explanation": "The Willow passed Stone Bridge at 7:13, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Willow",
+        "times": [
+          "7:13",
+          "7:30"
+        ]
+      },
+      {
+        "boat": "Fern",
+        "times": [
+          "7:16",
+          "7:28"
+        ]
+      },
+      {
+        "boat": "Elm",
+        "times": [
+          "7:34",
+          "7:48"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Elm",
+        "clue": 1,
+        "reason": "10 + 4 = 14 minutes. 7:48 − 14 min = 7:34."
+      },
+      {
+        "boat": "Fern",
+        "clue": 2,
+        "reason": "7:34 − 18 min = 7:16."
+      },
+      {
+        "boat": "Willow",
+        "clue": 3,
+        "reason": "7:16 − 3 min = 7:13."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 3,
+    "title": "Candlelight on the Steps",
+    "level": "Gentle",
+    "posts": [
+      "Mooring Steps",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Rye",
+        "times": [
+          "6:39",
+          null
+        ]
+      },
+      {
+        "boat": "Pearl",
+        "times": [
+          "6:32",
+          null
+        ]
+      },
+      {
+        "boat": "Flame",
+        "times": [
+          "6:19",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Flame spent 5 minutes moving and 8 minutes tied up at Mooring Steps.",
+        "boat": "Flame",
+        "other": null,
+        "type": "elapsed",
+        "moving": 5,
+        "stop": 8
+      },
+      {
+        "text": "The Pearl passed Ferry Bell 12 minutes after the Flame.",
+        "boat": "Pearl",
+        "other": "Flame",
+        "type": "gap",
+        "minutes": 12
+      },
+      {
+        "text": "The Rye took 5 minutes longer than the Pearl to travel between the posts.",
+        "boat": "Rye",
+        "other": "Pearl",
+        "type": "difference",
+        "minutes": 5
+      }
+    ],
+    "question": "When did the Rye pass Ferry Bell?",
+    "target": {
+      "boat": "Rye",
+      "column": 1
+    },
+    "options": [
+      "6:49",
+      "6:55",
+      "6:56",
+      "7:04"
+    ],
+    "answer": "6:56",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Add the trip time to the Flame’s 6:19 entry.",
+    "feedback": {
+      "6:55": "The 6:39 entry at Mooring Steps would give the Rye a 16-minute trip. Compare that with the Pearl’s 12 minutes. The difference doesn’t fit clue 3.",
+      "6:49": "The 6:39 entry at Mooring Steps would give the Rye a 10-minute trip. Compare that with the Pearl’s 12 minutes. The difference doesn’t fit clue 3.",
+      "7:04": "The 6:39 entry at Mooring Steps would give the Rye a 25-minute trip. Compare that with the Pearl’s 12 minutes. The difference doesn’t fit clue 3."
+    },
+    "explanation": "The Rye passed Ferry Bell at 6:56.",
+    "solution": [
+      {
+        "boat": "Rye",
+        "times": [
+          "6:39",
+          "6:56"
+        ]
+      },
+      {
+        "boat": "Pearl",
+        "times": [
+          "6:32",
+          "6:44"
+        ]
+      },
+      {
+        "boat": "Flame",
+        "times": [
+          "6:19",
+          "6:32"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Flame",
+        "clue": 1,
+        "reason": "5 + 8 = 13 minutes. 6:19 + 13 min = 6:32."
+      },
+      {
+        "boat": "Pearl",
+        "clue": 2,
+        "reason": "6:32 + 12 min = 6:44."
+      },
+      {
+        "boat": "Rye",
+        "clue": 3,
+        "reason": "12 + 5 = 17 minutes. 6:39 + 17 min = 6:56."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 4,
+    "title": "A Reed in the Oarlock",
+    "level": "Gentle",
+    "posts": [
+      "Upper Landing",
+      "Stone Bridge"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Elm",
+        "times": [
+          null,
+          "7:03"
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          null,
+          "7:10"
+        ]
+      },
+      {
+        "boat": "Daisy",
+        "times": [
+          null,
+          "7:00"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Moss took 10 minutes from Upper Landing to Stone Bridge.",
+        "boat": "Moss",
+        "other": null,
+        "type": "elapsed",
+        "moving": 10,
+        "stop": 0
+      },
+      {
+        "text": "The Daisy left Upper Landing 15 minutes before the Moss.",
+        "boat": "Daisy",
+        "other": "Moss",
+        "type": "gap",
+        "minutes": -15
+      },
+      {
+        "text": "The Elm left Upper Landing 4 minutes after the Daisy.",
+        "boat": "Elm",
+        "other": "Daisy",
+        "type": "gap",
+        "minutes": 4
+      }
+    ],
+    "question": "When did the Elm leave Upper Landing?",
+    "target": {
+      "boat": "Elm",
+      "column": 0
+    },
+    "options": [
+      "6:47",
+      "6:49",
+      "6:52",
+      "6:57"
+    ],
+    "answer": "6:49",
+    "hint": "Start with clue 1. Subtract the trip time from the Moss’s 7:10 entry.",
+    "feedback": {
+      "6:47": "At 6:47, the Elm would be 2 minutes after the Daisy at Upper Landing. Check clue 3 against the Daisy’s time of 6:45.",
+      "6:52": "At 6:52, the Elm would be 7 minutes after the Daisy at Upper Landing. Check clue 3 against the Daisy’s time of 6:45.",
+      "6:57": "At 6:57, the Elm would be 12 minutes after the Daisy at Upper Landing. Check clue 3 against the Daisy’s time of 6:45."
+    },
+    "explanation": "The Elm left Upper Landing at 6:49.",
+    "solution": [
+      {
+        "boat": "Elm",
+        "times": [
+          "6:49",
+          "7:03"
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          "7:00",
+          "7:10"
+        ]
+      },
+      {
+        "boat": "Daisy",
+        "times": [
+          "6:45",
+          "7:00"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Moss",
+        "clue": 1,
+        "reason": "7:10 − 10 min = 7:00."
+      },
+      {
+        "boat": "Daisy",
+        "clue": 2,
+        "reason": "7:00 − 15 min = 6:45."
+      },
+      {
+        "boat": "Elm",
+        "clue": 3,
+        "reason": "6:45 + 4 min = 6:49."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 5,
+    "title": "Under a Copper Sky",
+    "level": "Gentle",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Laurel",
+        "times": [
+          "7:01",
+          null
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "6:46",
+          null
+        ]
+      },
+      {
+        "boat": "Flame",
+        "times": [
+          "6:57",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Laurel spent 17 minutes moving and 5 minutes tied up at Mooring Steps.",
+        "boat": "Laurel",
+        "other": null,
+        "type": "elapsed",
+        "moving": 17,
+        "stop": 5
+      },
+      {
+        "text": "The Flame passed Ferry Bell 4 minutes before the Laurel.",
+        "boat": "Flame",
+        "other": "Laurel",
+        "type": "gap",
+        "minutes": -4
+      },
+      {
+        "text": "The Comet and the Flame took the same amount of time between the posts.",
+        "boat": "Comet",
+        "other": "Flame",
+        "type": "difference",
+        "minutes": 0
+      }
+    ],
+    "question": "When did the Comet pass Ferry Bell?",
+    "target": {
+      "boat": "Comet",
+      "column": 1
+    },
+    "options": [
+      "7:03",
+      "7:08",
+      "7:12",
+      "7:14"
+    ],
+    "answer": "7:08",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Add the trip time to the Laurel’s 7:01 entry.",
+    "feedback": {
+      "7:14": "The 6:46 entry at Stone Bridge would give the Comet a 28-minute trip. Compare that with the Flame’s 22 minutes. The difference doesn’t fit clue 3.",
+      "7:03": "The 6:46 entry at Stone Bridge would give the Comet a 17-minute trip. Compare that with the Flame’s 22 minutes. The difference doesn’t fit clue 3.",
+      "7:12": "The 6:46 entry at Stone Bridge would give the Comet a 26-minute trip. Compare that with the Flame’s 22 minutes. The difference doesn’t fit clue 3."
+    },
+    "explanation": "The Comet passed Ferry Bell at 7:08.",
+    "solution": [
+      {
+        "boat": "Laurel",
+        "times": [
+          "7:01",
+          "7:23"
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "6:46",
+          "7:08"
+        ]
+      },
+      {
+        "boat": "Flame",
+        "times": [
+          "6:57",
+          "7:19"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Laurel",
+        "clue": 1,
+        "reason": "17 + 5 = 22 minutes. 7:01 + 22 min = 7:23."
+      },
+      {
+        "boat": "Flame",
+        "clue": 2,
+        "reason": "7:23 − 4 min = 7:19."
+      },
+      {
+        "boat": "Comet",
+        "clue": 3,
+        "reason": "Both trips took 22 minutes. 6:46 + 22 min = 7:08."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 6,
+    "title": "The Boathouse Clock",
+    "level": "Gentle",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Quill",
+        "times": [
+          null,
+          "6:58"
+        ]
+      },
+      {
+        "boat": "Finch",
+        "times": [
+          null,
+          "7:00"
+        ]
+      },
+      {
+        "boat": "Penny",
+        "times": [
+          null,
+          "7:06"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Penny spent 6 minutes moving and 6 minutes tied up at Mooring Steps.",
+        "boat": "Penny",
+        "other": null,
+        "type": "elapsed",
+        "moving": 6,
+        "stop": 6
+      },
+      {
+        "text": "The Finch passed Stone Bridge 16 minutes before the Penny.",
+        "boat": "Finch",
+        "other": "Penny",
+        "type": "gap",
+        "minutes": -16
+      },
+      {
+        "text": "The Quill took 5 minutes less than the Finch to travel between the posts.",
+        "boat": "Quill",
+        "other": "Finch",
+        "type": "difference",
+        "minutes": -5
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Quill",
+      "Finch",
+      "Penny"
+    ],
+    "answer": "Finch",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Subtract the trip time from the Penny’s 7:06 entry.",
+    "feedback": {
+      "Penny": "Clue 1 puts the Penny at Stone Bridge at 6:54. Another boat passed the bridge at 6:38, 16 minutes earlier.",
+      "Quill": "Clue 3 puts the Quill at Stone Bridge at 6:41. Another boat passed the bridge at 6:38, 3 minutes earlier."
+    },
+    "explanation": "The Finch passed Stone Bridge at 6:38, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Quill",
+        "times": [
+          "6:41",
+          "6:58"
+        ]
+      },
+      {
+        "boat": "Finch",
+        "times": [
+          "6:38",
+          "7:00"
+        ]
+      },
+      {
+        "boat": "Penny",
+        "times": [
+          "6:54",
+          "7:06"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Penny",
+        "clue": 1,
+        "reason": "6 + 6 = 12 minutes. 7:06 − 12 min = 6:54."
+      },
+      {
+        "boat": "Finch",
+        "clue": 2,
+        "reason": "6:54 − 16 min = 6:38."
+      },
+      {
+        "boat": "Quill",
+        "clue": 3,
+        "reason": "22 − 5 = 17 minutes. 6:58 − 17 min = 6:41."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 7,
+    "title": "Bells Across the Water",
+    "level": "Gentle",
+    "posts": [
+      "Stone Bridge",
+      "Mooring Steps"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Teal",
+        "times": [
+          "7:20",
+          null
+        ]
+      },
+      {
+        "boat": "Thistle",
+        "times": [
+          "7:44",
+          null
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          "7:25",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Thistle took 8 minutes from Stone Bridge to Mooring Steps.",
+        "boat": "Thistle",
+        "other": null,
+        "type": "elapsed",
+        "moving": 8,
+        "stop": 0
+      },
+      {
+        "text": "The Kite reached Mooring Steps 18 minutes before the Thistle.",
+        "boat": "Kite",
+        "other": "Thistle",
+        "type": "gap",
+        "minutes": -18
+      },
+      {
+        "text": "The Teal reached Mooring Steps 3 minutes before the Kite.",
+        "boat": "Teal",
+        "other": "Kite",
+        "type": "gap",
+        "minutes": -3
+      }
+    ],
+    "question": "When did the Teal reach Mooring Steps?",
+    "target": {
+      "boat": "Teal",
+      "column": 1
+    },
+    "options": [
+      "7:25",
+      "7:31",
+      "7:34",
+      "7:36"
+    ],
+    "answer": "7:31",
+    "hint": "Start with clue 1. Add the trip time to the Thistle’s 7:44 entry.",
+    "feedback": {
+      "7:34": "At 7:34, the Teal would be even with the Kite at Mooring Steps. Check clue 3 against the Kite’s time of 7:34.",
+      "7:25": "At 7:25, the Teal would be 9 minutes before the Kite at Mooring Steps. Check clue 3 against the Kite’s time of 7:34.",
+      "7:36": "At 7:36, the Teal would be 2 minutes after the Kite at Mooring Steps. Check clue 3 against the Kite’s time of 7:34."
+    },
+    "explanation": "The Teal reached Mooring Steps at 7:31.",
+    "solution": [
+      {
+        "boat": "Teal",
+        "times": [
+          "7:20",
+          "7:31"
+        ]
+      },
+      {
+        "boat": "Thistle",
+        "times": [
+          "7:44",
+          "7:52"
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          "7:25",
+          "7:34"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Thistle",
+        "clue": 1,
+        "reason": "7:44 + 8 min = 7:52."
+      },
+      {
+        "boat": "Kite",
+        "clue": 2,
+        "reason": "7:52 − 18 min = 7:34."
+      },
+      {
+        "boat": "Teal",
+        "clue": 3,
+        "reason": "7:34 − 3 min = 7:31."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 8,
+    "title": "Gold in the Shallows",
+    "level": "Gentle",
+    "posts": [
+      "Upper Landing",
+      "Stone Bridge"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Daisy",
+        "times": [
+          null,
+          "6:48"
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          null,
+          "6:27"
+        ]
+      },
+      {
+        "boat": "Kiwi",
+        "times": [
+          null,
+          "6:37"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Daisy took 11 minutes from Upper Landing to Stone Bridge.",
+        "boat": "Daisy",
+        "other": null,
+        "type": "elapsed",
+        "moving": 11,
+        "stop": 0
+      },
+      {
+        "text": "The Kiwi left Upper Landing 17 minutes before the Daisy.",
+        "boat": "Kiwi",
+        "other": "Daisy",
+        "type": "gap",
+        "minutes": -17
+      },
+      {
+        "text": "The Kite left Upper Landing 4 minutes before the Kiwi.",
+        "boat": "Kite",
+        "other": "Kiwi",
+        "type": "gap",
+        "minutes": -4
+      }
+    ],
+    "question": "When did the Kite leave Upper Landing?",
+    "target": {
+      "boat": "Kite",
+      "column": 0
+    },
+    "options": [
+      "6:11",
+      "6:16",
+      "6:19",
+      "6:20"
+    ],
+    "answer": "6:16",
+    "hint": "Start with clue 1. Subtract the trip time from the Daisy’s 6:48 entry.",
+    "feedback": {
+      "6:11": "At 6:11, the Kite would be 9 minutes before the Kiwi at Upper Landing. Check clue 3 against the Kiwi’s time of 6:20.",
+      "6:19": "At 6:19, the Kite would be 1 minute before the Kiwi at Upper Landing. Check clue 3 against the Kiwi’s time of 6:20.",
+      "6:20": "At 6:20, the Kite would be even with the Kiwi at Upper Landing. Check clue 3 against the Kiwi’s time of 6:20."
+    },
+    "explanation": "The Kite left Upper Landing at 6:16.",
+    "solution": [
+      {
+        "boat": "Daisy",
+        "times": [
+          "6:37",
+          "6:48"
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          "6:16",
+          "6:27"
+        ]
+      },
+      {
+        "boat": "Kiwi",
+        "times": [
+          "6:20",
+          "6:37"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Daisy",
+        "clue": 1,
+        "reason": "6:48 − 11 min = 6:37."
+      },
+      {
+        "boat": "Kiwi",
+        "clue": 2,
+        "reason": "6:37 − 17 min = 6:20."
+      },
+      {
+        "boat": "Kite",
+        "clue": 3,
+        "reason": "6:20 − 4 min = 6:16."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 9,
+    "title": "Beyond the Mill",
+    "level": "Gentle",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Fox",
+        "times": [
+          "7:05",
+          null
+        ]
+      },
+      {
+        "boat": "Topaz",
+        "times": [
+          "6:54",
+          null
+        ]
+      },
+      {
+        "boat": "Rook",
+        "times": [
+          null,
+          "7:12"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Fox spent 11 minutes moving and 3 minutes tied up at Mooring Steps.",
+        "boat": "Fox",
+        "other": null,
+        "type": "elapsed",
+        "moving": 11,
+        "stop": 3
+      },
+      {
+        "text": "The Rook took 2 minutes longer than the Fox to travel between the posts.",
+        "boat": "Rook",
+        "other": "Fox",
+        "type": "difference",
+        "minutes": 2
+      },
+      {
+        "text": "The Topaz and the Rook took the same amount of time between the posts.",
+        "boat": "Topaz",
+        "other": "Rook",
+        "type": "difference",
+        "minutes": 0
+      }
+    ],
+    "question": "When did the Topaz pass Ferry Bell?",
+    "target": {
+      "boat": "Topaz",
+      "column": 1
+    },
+    "options": [
+      "7:02",
+      "7:05",
+      "7:10",
+      "7:13"
+    ],
+    "answer": "7:10",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Add the trip time to the Fox’s 7:05 entry.",
+    "feedback": {
+      "7:13": "The 6:54 entry at Stone Bridge would give the Topaz a 19-minute trip. Compare that with the Rook’s 16 minutes. The difference doesn’t fit clue 3.",
+      "7:05": "The 6:54 entry at Stone Bridge would give the Topaz a 11-minute trip. Compare that with the Rook’s 16 minutes. The difference doesn’t fit clue 3.",
+      "7:02": "The 6:54 entry at Stone Bridge would give the Topaz a 8-minute trip. Compare that with the Rook’s 16 minutes. The difference doesn’t fit clue 3."
+    },
+    "explanation": "The Topaz passed Ferry Bell at 7:10.",
+    "solution": [
+      {
+        "boat": "Fox",
+        "times": [
+          "7:05",
+          "7:19"
+        ]
+      },
+      {
+        "boat": "Topaz",
+        "times": [
+          "6:54",
+          "7:10"
+        ]
+      },
+      {
+        "boat": "Rook",
+        "times": [
+          "6:56",
+          "7:12"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Fox",
+        "clue": 1,
+        "reason": "11 + 3 = 14 minutes. 7:05 + 14 min = 7:19."
+      },
+      {
+        "boat": "Rook",
+        "clue": 2,
+        "reason": "14 + 2 = 16 minutes. 7:12 − 16 min = 6:56."
+      },
+      {
+        "boat": "Topaz",
+        "clue": 3,
+        "reason": "Both trips took 16 minutes. 6:54 + 16 min = 7:10."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 10,
+    "title": "The Lantern Keeper",
+    "level": "Gentle",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Teal",
+        "times": [
+          null,
+          "7:29"
+        ]
+      },
+      {
+        "boat": "Rye",
+        "times": [
+          null,
+          "7:25"
+        ]
+      },
+      {
+        "boat": "Pearl",
+        "times": [
+          null,
+          "7:40"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Rye spent 13 minutes moving and 4 minutes tied up at Mooring Steps.",
+        "boat": "Rye",
+        "other": null,
+        "type": "elapsed",
+        "moving": 13,
+        "stop": 4
+      },
+      {
+        "text": "The Pearl passed Stone Bridge 18 minutes after the Rye.",
+        "boat": "Pearl",
+        "other": "Rye",
+        "type": "gap",
+        "minutes": 18
+      },
+      {
+        "text": "The Teal took 9 minutes longer than the Pearl to travel between the posts.",
+        "boat": "Teal",
+        "other": "Pearl",
+        "type": "difference",
+        "minutes": 9
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Teal",
+      "Rye",
+      "Pearl"
+    ],
+    "answer": "Teal",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Subtract the trip time from the Rye’s 7:25 entry.",
+    "feedback": {
+      "Rye": "Clue 1 puts the Rye at Stone Bridge at 7:08. Another boat passed the bridge at 7:06, 2 minutes earlier.",
+      "Pearl": "Clue 2 puts the Pearl at Stone Bridge at 7:26. Another boat passed the bridge at 7:06, 20 minutes earlier."
+    },
+    "explanation": "The Teal passed Stone Bridge at 7:06, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Teal",
+        "times": [
+          "7:06",
+          "7:29"
+        ]
+      },
+      {
+        "boat": "Rye",
+        "times": [
+          "7:08",
+          "7:25"
+        ]
+      },
+      {
+        "boat": "Pearl",
+        "times": [
+          "7:26",
+          "7:40"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Rye",
+        "clue": 1,
+        "reason": "13 + 4 = 17 minutes. 7:25 − 17 min = 7:08."
+      },
+      {
+        "boat": "Pearl",
+        "clue": 2,
+        "reason": "7:08 + 18 min = 7:26."
+      },
+      {
+        "boat": "Teal",
+        "clue": 3,
+        "reason": "14 + 9 = 23 minutes. 7:29 − 23 min = 7:06."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 11,
+    "title": "Three Amber Lights",
+    "level": "Gentle",
+    "posts": [
+      "Upper Landing",
+      "Stone Bridge"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Acorn",
+        "times": [
+          "6:51",
+          null
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "7:01",
+          null
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          "6:40",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Nutmeg took 12 minutes from Upper Landing to Stone Bridge.",
+        "boat": "Nutmeg",
+        "other": null,
+        "type": "elapsed",
+        "moving": 12,
+        "stop": 0
+      },
+      {
+        "text": "The Acorn took 1 minute longer than the Nutmeg to travel between the posts.",
+        "boat": "Acorn",
+        "other": "Nutmeg",
+        "type": "difference",
+        "minutes": 1
+      },
+      {
+        "text": "The Moss passed Stone Bridge 15 minutes before the Acorn.",
+        "boat": "Moss",
+        "other": "Acorn",
+        "type": "gap",
+        "minutes": -15
+      }
+    ],
+    "question": "When did the Moss pass Stone Bridge?",
+    "target": {
+      "boat": "Moss",
+      "column": 1
+    },
+    "options": [
+      "6:46",
+      "6:49",
+      "6:55",
+      "6:56"
+    ],
+    "answer": "6:49",
+    "hint": "Start with clue 1. Add the trip time to the Nutmeg’s 7:01 entry.",
+    "feedback": {
+      "6:46": "At 6:46, the Moss would be 18 minutes before the Acorn at Stone Bridge. Check clue 3 against the Acorn’s time of 7:04.",
+      "6:55": "At 6:55, the Moss would be 9 minutes before the Acorn at Stone Bridge. Check clue 3 against the Acorn’s time of 7:04.",
+      "6:56": "At 6:56, the Moss would be 8 minutes before the Acorn at Stone Bridge. Check clue 3 against the Acorn’s time of 7:04."
+    },
+    "explanation": "The Moss passed Stone Bridge at 6:49.",
+    "solution": [
+      {
+        "boat": "Acorn",
+        "times": [
+          "6:51",
+          "7:04"
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "7:01",
+          "7:13"
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          "6:40",
+          "6:49"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Nutmeg",
+        "clue": 1,
+        "reason": "7:01 + 12 min = 7:13."
+      },
+      {
+        "boat": "Acorn",
+        "clue": 2,
+        "reason": "12 + 1 = 13 minutes. 6:51 + 13 min = 7:04."
+      },
+      {
+        "boat": "Moss",
+        "clue": 3,
+        "reason": "7:04 − 15 min = 6:49."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 12,
+    "title": "A Leaf in the Current",
+    "level": "Gentle",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Poppy",
+        "times": [
+          null,
+          "7:22"
+        ]
+      },
+      {
+        "boat": "Birch",
+        "times": [
+          null,
+          "7:19"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          null,
+          "7:17"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Poppy spent 14 minutes moving and 4 minutes tied up at Mooring Steps.",
+        "boat": "Poppy",
+        "other": null,
+        "type": "elapsed",
+        "moving": 14,
+        "stop": 4
+      },
+      {
+        "text": "The Gull passed Stone Bridge 5 minutes before the Poppy.",
+        "boat": "Gull",
+        "other": "Poppy",
+        "type": "gap",
+        "minutes": -5
+      },
+      {
+        "text": "The Birch took 1 minute less than the Gull to travel between the posts.",
+        "boat": "Birch",
+        "other": "Gull",
+        "type": "difference",
+        "minutes": -1
+      }
+    ],
+    "question": "When did the Birch pass Stone Bridge?",
+    "target": {
+      "boat": "Birch",
+      "column": 0
+    },
+    "options": [
+      "7:00",
+      "7:02",
+      "7:06",
+      "7:08"
+    ],
+    "answer": "7:02",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Subtract the trip time from the Poppy’s 7:22 entry.",
+    "feedback": {
+      "7:08": "The 7:19 entry at Ferry Bell would give the Birch a 11-minute trip. Compare that with the Gull’s 18 minutes. The difference doesn’t fit clue 3.",
+      "7:06": "The 7:19 entry at Ferry Bell would give the Birch a 13-minute trip. Compare that with the Gull’s 18 minutes. The difference doesn’t fit clue 3.",
+      "7:00": "The 7:19 entry at Ferry Bell would give the Birch a 19-minute trip. Compare that with the Gull’s 18 minutes. The difference doesn’t fit clue 3."
+    },
+    "explanation": "The Birch passed Stone Bridge at 7:02.",
+    "solution": [
+      {
+        "boat": "Poppy",
+        "times": [
+          "7:04",
+          "7:22"
+        ]
+      },
+      {
+        "boat": "Birch",
+        "times": [
+          "7:02",
+          "7:19"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          "6:59",
+          "7:17"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Poppy",
+        "clue": 1,
+        "reason": "14 + 4 = 18 minutes. 7:22 − 18 min = 7:04."
+      },
+      {
+        "boat": "Gull",
+        "clue": 2,
+        "reason": "7:04 − 5 min = 6:59."
+      },
+      {
+        "boat": "Birch",
+        "clue": 3,
+        "reason": "18 − 1 = 17 minutes. 7:19 − 17 min = 7:02."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 13,
+    "title": "The Lookout’s Watch",
+    "level": "Gentle",
+    "posts": [
+      "Upper Landing",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Fox",
+        "times": [
+          "7:34",
+          null
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "7:24",
+          null
+        ]
+      },
+      {
+        "boat": "Willow",
+        "times": [
+          "7:15",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Willow spent 22 minutes moving and 2 minutes tied up at Mooring Steps.",
+        "boat": "Willow",
+        "other": null,
+        "type": "elapsed",
+        "moving": 22,
+        "stop": 2
+      },
+      {
+        "text": "The Fox passed Ferry Bell 21 minutes after the Willow.",
+        "boat": "Fox",
+        "other": "Willow",
+        "type": "gap",
+        "minutes": 21
+      },
+      {
+        "text": "The Comet passed Ferry Bell 16 minutes before the Fox.",
+        "boat": "Comet",
+        "other": "Fox",
+        "type": "gap",
+        "minutes": -16
+      }
+    ],
+    "question": "When did the Comet pass Ferry Bell?",
+    "target": {
+      "boat": "Comet",
+      "column": 1
+    },
+    "options": [
+      "7:38",
+      "7:40",
+      "7:44",
+      "7:46"
+    ],
+    "answer": "7:44",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Add the trip time to the Willow’s 7:15 entry.",
+    "feedback": {
+      "7:38": "At 7:38, the Comet would be 22 minutes before the Fox at Ferry Bell. Check clue 3 against the Fox’s time of 8:00.",
+      "7:46": "At 7:46, the Comet would be 14 minutes before the Fox at Ferry Bell. Check clue 3 against the Fox’s time of 8:00.",
+      "7:40": "At 7:40, the Comet would be 20 minutes before the Fox at Ferry Bell. Check clue 3 against the Fox’s time of 8:00."
+    },
+    "explanation": "The Comet passed Ferry Bell at 7:44.",
+    "solution": [
+      {
+        "boat": "Fox",
+        "times": [
+          "7:34",
+          "8:00"
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "7:24",
+          "7:44"
+        ]
+      },
+      {
+        "boat": "Willow",
+        "times": [
+          "7:15",
+          "7:39"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Willow",
+        "clue": 1,
+        "reason": "22 + 2 = 24 minutes. 7:15 + 24 min = 7:39."
+      },
+      {
+        "boat": "Fox",
+        "clue": 2,
+        "reason": "7:39 + 21 min = 8:00."
+      },
+      {
+        "boat": "Comet",
+        "clue": 3,
+        "reason": "8:00 − 16 min = 7:44."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 14,
+    "title": "Indigo on the Pilings",
+    "level": "Gentle",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Tern",
+        "times": [
+          null,
+          "7:04"
+        ]
+      },
+      {
+        "boat": "Teal",
+        "times": [
+          null,
+          "6:56"
+        ]
+      },
+      {
+        "boat": "Ivy",
+        "times": [
+          null,
+          "6:55"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Ivy spent 9 minutes moving and 3 minutes tied up at Mooring Steps.",
+        "boat": "Ivy",
+        "other": null,
+        "type": "elapsed",
+        "moving": 9,
+        "stop": 3
+      },
+      {
+        "text": "The Teal took 8 minutes longer than the Ivy to travel between the posts.",
+        "boat": "Teal",
+        "other": "Ivy",
+        "type": "difference",
+        "minutes": 8
+      },
+      {
+        "text": "The Tern took 3 minutes longer than the Teal to travel between the posts.",
+        "boat": "Tern",
+        "other": "Teal",
+        "type": "difference",
+        "minutes": 3
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Tern",
+      "Teal",
+      "Ivy"
+    ],
+    "answer": "Teal",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Subtract the trip time from the Ivy’s 6:55 entry.",
+    "feedback": {
+      "Ivy": "Clue 1 puts the Ivy at Stone Bridge at 6:43. Another boat passed the bridge at 6:36, 7 minutes earlier.",
+      "Tern": "Clue 3 puts the Tern at Stone Bridge at 6:41. Another boat passed the bridge at 6:36, 5 minutes earlier."
+    },
+    "explanation": "The Teal passed Stone Bridge at 6:36, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Tern",
+        "times": [
+          "6:41",
+          "7:04"
+        ]
+      },
+      {
+        "boat": "Teal",
+        "times": [
+          "6:36",
+          "6:56"
+        ]
+      },
+      {
+        "boat": "Ivy",
+        "times": [
+          "6:43",
+          "6:55"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Ivy",
+        "clue": 1,
+        "reason": "9 + 3 = 12 minutes. 6:55 − 12 min = 6:43."
+      },
+      {
+        "boat": "Teal",
+        "clue": 2,
+        "reason": "12 + 8 = 20 minutes. 6:56 − 20 min = 6:36."
+      },
+      {
+        "boat": "Tern",
+        "clue": 3,
+        "reason": "20 + 3 = 23 minutes. 7:04 − 23 min = 6:41."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2160,
+      "indispensable_clues": 3
+    }
+  },
+  {
+    "id": 15,
+    "title": "Footprints in the Silt",
+    "level": "Steady",
+    "posts": [
+      "Upper Landing",
+      "Stone Bridge"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Star",
+        "times": [
+          null,
+          "6:54"
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          "6:32",
+          null
+        ]
+      },
+      {
+        "boat": "Rye",
+        "times": [
+          "6:26",
+          null
+        ]
+      },
+      {
+        "boat": "Fern",
+        "times": [
+          "6:28",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Star took 11 minutes from Upper Landing to Stone Bridge.",
+        "boat": "Star",
+        "other": null,
+        "type": "elapsed",
+        "moving": 11,
+        "stop": 0
+      },
+      {
+        "text": "Add the trip times for the Rye and the Kite and you get 16 minutes.",
+        "boat": "Rye",
+        "other": "Kite",
+        "type": "sum",
+        "minutes": 16
+      },
+      {
+        "text": "The Kite passed Stone Bridge 3 minutes before the Fern.",
+        "boat": "Kite",
+        "other": "Fern",
+        "type": "gap",
+        "minutes": -3
+      },
+      {
+        "text": "Add the trip times for the Fern and the Star and you get 25 minutes.",
+        "boat": "Fern",
+        "other": "Star",
+        "type": "sum",
+        "minutes": 25
+      }
+    ],
+    "question": "When did the Rye pass Stone Bridge?",
+    "target": {
+      "boat": "Rye",
+      "column": 1
+    },
+    "options": [
+      "6:33",
+      "6:35",
+      "6:37",
+      "6:43"
+    ],
+    "answer": "6:35",
+    "hint": "Start with clue 1. Subtract the trip time from the Star’s 6:54 entry.",
+    "feedback": {
+      "6:33": "The 6:26 entry at Upper Landing would give the Rye a 7-minute trip. With the Kite’s 7 minutes, that adds up to 14, but clue 2 requires 16.",
+      "6:43": "The 6:26 entry at Upper Landing would give the Rye a 17-minute trip. With the Kite’s 7 minutes, that adds up to 24, but clue 2 requires 16.",
+      "6:37": "The 6:26 entry at Upper Landing would give the Rye a 11-minute trip. With the Kite’s 7 minutes, that adds up to 18, but clue 2 requires 16."
+    },
+    "explanation": "The Rye passed Stone Bridge at 6:35.",
+    "solution": [
+      {
+        "boat": "Star",
+        "times": [
+          "6:43",
+          "6:54"
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          "6:32",
+          "6:39"
+        ]
+      },
+      {
+        "boat": "Rye",
+        "times": [
+          "6:26",
+          "6:35"
+        ]
+      },
+      {
+        "boat": "Fern",
+        "times": [
+          "6:28",
+          "6:42"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Star",
+        "clue": 1,
+        "reason": "6:54 − 11 min = 6:43."
+      },
+      {
+        "boat": "Fern",
+        "clue": 4,
+        "reason": "25 − 11 = 14 minutes. 6:28 + 14 min = 6:42."
+      },
+      {
+        "boat": "Kite",
+        "clue": 3,
+        "reason": "6:42 − 3 min = 6:39."
+      },
+      {
+        "boat": "Rye",
+        "clue": 2,
+        "reason": "16 − 7 = 9 minutes. 6:26 + 9 min = 6:35."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 16,
+    "title": "The Potter’s Wharf",
+    "level": "Steady",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Laurel",
+        "times": [
+          null,
+          "6:46"
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          null,
+          "7:07"
+        ]
+      },
+      {
+        "boat": "Ivy",
+        "times": [
+          null,
+          "6:44"
+        ]
+      },
+      {
+        "boat": "Star",
+        "times": [
+          null,
+          "7:00"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Laurel spent 16 minutes moving and 4 minutes tied up at Mooring Steps.",
+        "boat": "Laurel",
+        "other": null,
+        "type": "elapsed",
+        "moving": 16,
+        "stop": 4
+      },
+      {
+        "text": "The Ivy took 5 minutes less than the Laurel to travel between the posts.",
+        "boat": "Ivy",
+        "other": "Laurel",
+        "type": "difference",
+        "minutes": -5
+      },
+      {
+        "text": "The Star took 3 minutes less than the Moss to travel between the posts.",
+        "boat": "Star",
+        "other": "Moss",
+        "type": "difference",
+        "minutes": -3
+      },
+      {
+        "text": "Add the trip times for the Moss and the Ivy and you get 33 minutes.",
+        "boat": "Moss",
+        "other": "Ivy",
+        "type": "sum",
+        "minutes": 33
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Laurel",
+      "Moss",
+      "Ivy",
+      "Star"
+    ],
+    "answer": "Laurel",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Subtract the trip time from the Laurel’s 6:46 entry.",
+    "feedback": {
+      "Ivy": "Clue 2 puts the Ivy at Stone Bridge at 6:29. Another boat passed the bridge at 6:26, 3 minutes earlier.",
+      "Moss": "Clue 4 puts the Moss at Stone Bridge at 6:49. Another boat passed the bridge at 6:26, 23 minutes earlier.",
+      "Star": "Clue 3 puts the Star at Stone Bridge at 6:45. Another boat passed the bridge at 6:26, 19 minutes earlier."
+    },
+    "explanation": "The Laurel passed Stone Bridge at 6:26, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Laurel",
+        "times": [
+          "6:26",
+          "6:46"
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          "6:49",
+          "7:07"
+        ]
+      },
+      {
+        "boat": "Ivy",
+        "times": [
+          "6:29",
+          "6:44"
+        ]
+      },
+      {
+        "boat": "Star",
+        "times": [
+          "6:45",
+          "7:00"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Laurel",
+        "clue": 1,
+        "reason": "16 + 4 = 20 minutes. 6:46 − 20 min = 6:26."
+      },
+      {
+        "boat": "Ivy",
+        "clue": 2,
+        "reason": "20 − 5 = 15 minutes. 6:44 − 15 min = 6:29."
+      },
+      {
+        "boat": "Moss",
+        "clue": 4,
+        "reason": "33 − 15 = 18 minutes. 7:07 − 18 min = 6:49."
+      },
+      {
+        "boat": "Star",
+        "clue": 3,
+        "reason": "18 − 3 = 15 minutes. 7:00 − 15 min = 6:45."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 17,
+    "title": "Four Lights at Dusk",
+    "level": "Steady",
+    "posts": [
+      "Mooring Steps",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Fern",
+        "times": [
+          "6:58",
+          null
+        ]
+      },
+      {
+        "boat": "Dipper",
+        "times": [
+          null,
+          "7:04"
+        ]
+      },
+      {
+        "boat": "Cork",
+        "times": [
+          "7:11",
+          null
+        ]
+      },
+      {
+        "boat": "Finch",
+        "times": [
+          null,
+          "7:13"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Dipper and the Cork and you get 26 minutes.",
+        "boat": "Dipper",
+        "other": "Cork",
+        "type": "sum",
+        "minutes": 26
+      },
+      {
+        "text": "The Cork spent 13 minutes moving and 3 minutes tied up at Mooring Steps.",
+        "boat": "Cork",
+        "other": null,
+        "type": "elapsed",
+        "moving": 13,
+        "stop": 3
+      },
+      {
+        "text": "Add the trip times for the Finch and the Fern and you get 21 minutes.",
+        "boat": "Finch",
+        "other": "Fern",
+        "type": "sum",
+        "minutes": 21
+      },
+      {
+        "text": "The Fern took 1 minute less than the Dipper to travel between the posts.",
+        "boat": "Fern",
+        "other": "Dipper",
+        "type": "difference",
+        "minutes": -1
+      }
+    ],
+    "question": "When did the Finch reach Mooring Steps?",
+    "target": {
+      "boat": "Finch",
+      "column": 0
+    },
+    "options": [
+      "6:54",
+      "7:00",
+      "7:01",
+      "7:04"
+    ],
+    "answer": "7:01",
+    "hint": "Start with clue 2. Count the time tied up as well as the time moving. Add the trip time to the Cork’s 7:11 entry.",
+    "feedback": {
+      "7:00": "The 7:13 entry at Ferry Bell would give the Finch a 13-minute trip. With the Fern’s 9 minutes, that adds up to 22, but clue 3 requires 21.",
+      "6:54": "The 7:13 entry at Ferry Bell would give the Finch a 19-minute trip. With the Fern’s 9 minutes, that adds up to 28, but clue 3 requires 21.",
+      "7:04": "The 7:13 entry at Ferry Bell would give the Finch a 9-minute trip. With the Fern’s 9 minutes, that adds up to 18, but clue 3 requires 21."
+    },
+    "explanation": "The Finch reached Mooring Steps at 7:01.",
+    "solution": [
+      {
+        "boat": "Fern",
+        "times": [
+          "6:58",
+          "7:07"
+        ]
+      },
+      {
+        "boat": "Dipper",
+        "times": [
+          "6:54",
+          "7:04"
+        ]
+      },
+      {
+        "boat": "Cork",
+        "times": [
+          "7:11",
+          "7:27"
+        ]
+      },
+      {
+        "boat": "Finch",
+        "times": [
+          "7:01",
+          "7:13"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Cork",
+        "clue": 2,
+        "reason": "13 + 3 = 16 minutes. 7:11 + 16 min = 7:27."
+      },
+      {
+        "boat": "Dipper",
+        "clue": 1,
+        "reason": "26 − 16 = 10 minutes. 7:04 − 10 min = 6:54."
+      },
+      {
+        "boat": "Fern",
+        "clue": 4,
+        "reason": "10 − 1 = 9 minutes. 6:58 + 9 min = 7:07."
+      },
+      {
+        "boat": "Finch",
+        "clue": 3,
+        "reason": "21 − 9 = 12 minutes. 7:13 − 12 min = 7:01."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 18,
+    "title": "The Loose Mooring Line",
+    "level": "Steady",
+    "posts": [
+      "Upper Landing",
+      "Stone Bridge"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Laurel",
+        "times": [
+          null,
+          "7:25"
+        ]
+      },
+      {
+        "boat": "Ember",
+        "times": [
+          null,
+          "7:29"
+        ]
+      },
+      {
+        "boat": "Scout",
+        "times": [
+          "7:15",
+          null
+        ]
+      },
+      {
+        "boat": "Elm",
+        "times": [
+          "7:30",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Scout took 3 minutes less than the Laurel to travel between the posts.",
+        "boat": "Scout",
+        "other": "Laurel",
+        "type": "difference",
+        "minutes": -3
+      },
+      {
+        "text": "The Elm took 2 minutes less than the Ember to travel between the posts.",
+        "boat": "Elm",
+        "other": "Ember",
+        "type": "difference",
+        "minutes": -2
+      },
+      {
+        "text": "The Ember took 9 minutes from Upper Landing to Stone Bridge.",
+        "boat": "Ember",
+        "other": null,
+        "type": "elapsed",
+        "moving": 9,
+        "stop": 0
+      },
+      {
+        "text": "Add the trip times for the Laurel and the Elm and you get 22 minutes.",
+        "boat": "Laurel",
+        "other": "Elm",
+        "type": "sum",
+        "minutes": 22
+      }
+    ],
+    "question": "When did the Scout pass Stone Bridge?",
+    "target": {
+      "boat": "Scout",
+      "column": 1
+    },
+    "options": [
+      "7:20",
+      "7:21",
+      "7:27",
+      "7:28"
+    ],
+    "answer": "7:27",
+    "hint": "Start with clue 3. Subtract the trip time from the Ember’s 7:29 entry.",
+    "feedback": {
+      "7:28": "The 7:15 entry at Upper Landing would give the Scout a 13-minute trip. Compare that with the Laurel’s 15 minutes. The difference doesn’t fit clue 1.",
+      "7:21": "The 7:15 entry at Upper Landing would give the Scout a 6-minute trip. Compare that with the Laurel’s 15 minutes. The difference doesn’t fit clue 1.",
+      "7:20": "The 7:15 entry at Upper Landing would give the Scout a 5-minute trip. Compare that with the Laurel’s 15 minutes. The difference doesn’t fit clue 1."
+    },
+    "explanation": "The Scout passed Stone Bridge at 7:27.",
+    "solution": [
+      {
+        "boat": "Laurel",
+        "times": [
+          "7:10",
+          "7:25"
+        ]
+      },
+      {
+        "boat": "Ember",
+        "times": [
+          "7:20",
+          "7:29"
+        ]
+      },
+      {
+        "boat": "Scout",
+        "times": [
+          "7:15",
+          "7:27"
+        ]
+      },
+      {
+        "boat": "Elm",
+        "times": [
+          "7:30",
+          "7:37"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Ember",
+        "clue": 3,
+        "reason": "7:29 − 9 min = 7:20."
+      },
+      {
+        "boat": "Elm",
+        "clue": 2,
+        "reason": "9 − 2 = 7 minutes. 7:30 + 7 min = 7:37."
+      },
+      {
+        "boat": "Laurel",
+        "clue": 4,
+        "reason": "22 − 7 = 15 minutes. 7:25 − 15 min = 7:10."
+      },
+      {
+        "boat": "Scout",
+        "clue": 1,
+        "reason": "15 − 3 = 12 minutes. 7:15 + 12 min = 7:27."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 19,
+    "title": "The Tollhouse Window",
+    "level": "Steady",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Siskin",
+        "times": [
+          null,
+          "7:51"
+        ]
+      },
+      {
+        "boat": "Penny",
+        "times": [
+          null,
+          "7:46"
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          null,
+          "7:49"
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          null,
+          "7:47"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Tern spent 11 minutes moving and 2 minutes tied up at Mooring Steps.",
+        "boat": "Tern",
+        "other": null,
+        "type": "elapsed",
+        "moving": 11,
+        "stop": 2
+      },
+      {
+        "text": "The Siskin and the Penny took the same amount of time between the posts.",
+        "boat": "Siskin",
+        "other": "Penny",
+        "type": "difference",
+        "minutes": 0
+      },
+      {
+        "text": "Add the trip times for the Moss and the Siskin and you get 33 minutes.",
+        "boat": "Moss",
+        "other": "Siskin",
+        "type": "sum",
+        "minutes": 33
+      },
+      {
+        "text": "The Penny passed Stone Bridge 2 minutes before the Tern.",
+        "boat": "Penny",
+        "other": "Tern",
+        "type": "gap",
+        "minutes": -2
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Siskin",
+      "Penny",
+      "Tern",
+      "Moss"
+    ],
+    "answer": "Moss",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Subtract the trip time from the Tern’s 7:49 entry.",
+    "feedback": {
+      "Tern": "Clue 1 puts the Tern at Stone Bridge at 7:36. Another boat passed the bridge at 7:26, 10 minutes earlier.",
+      "Penny": "Clue 4 puts the Penny at Stone Bridge at 7:34. Another boat passed the bridge at 7:26, 8 minutes earlier.",
+      "Siskin": "Clue 2 puts the Siskin at Stone Bridge at 7:39. Another boat passed the bridge at 7:26, 13 minutes earlier."
+    },
+    "explanation": "The Moss passed Stone Bridge at 7:26, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Siskin",
+        "times": [
+          "7:39",
+          "7:51"
+        ]
+      },
+      {
+        "boat": "Penny",
+        "times": [
+          "7:34",
+          "7:46"
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          "7:36",
+          "7:49"
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          "7:26",
+          "7:47"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Tern",
+        "clue": 1,
+        "reason": "11 + 2 = 13 minutes. 7:49 − 13 min = 7:36."
+      },
+      {
+        "boat": "Penny",
+        "clue": 4,
+        "reason": "7:36 − 2 min = 7:34."
+      },
+      {
+        "boat": "Siskin",
+        "clue": 2,
+        "reason": "Both trips took 12 minutes. 7:51 − 12 min = 7:39."
+      },
+      {
+        "boat": "Moss",
+        "clue": 3,
+        "reason": "33 − 12 = 21 minutes. 7:47 − 21 min = 7:26."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 20,
+    "title": "Footsteps on the Bridge",
+    "level": "Steady",
+    "posts": [
+      "Upper Landing",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Finch",
+        "times": [
+          null,
+          "7:25"
+        ]
+      },
+      {
+        "boat": "Laurel",
+        "times": [
+          "7:00",
+          null
+        ]
+      },
+      {
+        "boat": "Kiwi",
+        "times": [
+          null,
+          "7:23"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          null,
+          "7:12"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Gull and the Kiwi and you get 52 minutes.",
+        "boat": "Gull",
+        "other": "Kiwi",
+        "type": "sum",
+        "minutes": 52
+      },
+      {
+        "text": "The Finch took 6 minutes longer than the Gull to travel between the posts.",
+        "boat": "Finch",
+        "other": "Gull",
+        "type": "difference",
+        "minutes": 6
+      },
+      {
+        "text": "The Kiwi took 6 minutes less than the Laurel to travel between the posts.",
+        "boat": "Kiwi",
+        "other": "Laurel",
+        "type": "difference",
+        "minutes": -6
+      },
+      {
+        "text": "The Laurel spent 29 minutes moving and 7 minutes tied up at Mooring Steps.",
+        "boat": "Laurel",
+        "other": null,
+        "type": "elapsed",
+        "moving": 29,
+        "stop": 7
+      }
+    ],
+    "question": "When did the Finch leave Upper Landing?",
+    "target": {
+      "boat": "Finch",
+      "column": 0
+    },
+    "options": [
+      "6:54",
+      "6:57",
+      "7:01",
+      "7:04"
+    ],
+    "answer": "6:57",
+    "hint": "Start with clue 4. Count the time tied up as well as the time moving. Add the trip time to the Laurel’s 7:00 entry.",
+    "feedback": {
+      "6:54": "The 7:25 entry at Ferry Bell would give the Finch a 31-minute trip. Compare that with the Gull’s 22 minutes. The difference doesn’t fit clue 2.",
+      "7:04": "The 7:25 entry at Ferry Bell would give the Finch a 21-minute trip. Compare that with the Gull’s 22 minutes. The difference doesn’t fit clue 2.",
+      "7:01": "The 7:25 entry at Ferry Bell would give the Finch a 24-minute trip. Compare that with the Gull’s 22 minutes. The difference doesn’t fit clue 2."
+    },
+    "explanation": "The Finch left Upper Landing at 6:57.",
+    "solution": [
+      {
+        "boat": "Finch",
+        "times": [
+          "6:57",
+          "7:25"
+        ]
+      },
+      {
+        "boat": "Laurel",
+        "times": [
+          "7:00",
+          "7:36"
+        ]
+      },
+      {
+        "boat": "Kiwi",
+        "times": [
+          "6:53",
+          "7:23"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          "6:50",
+          "7:12"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Laurel",
+        "clue": 4,
+        "reason": "29 + 7 = 36 minutes. 7:00 + 36 min = 7:36."
+      },
+      {
+        "boat": "Kiwi",
+        "clue": 3,
+        "reason": "36 − 6 = 30 minutes. 7:23 − 30 min = 6:53."
+      },
+      {
+        "boat": "Gull",
+        "clue": 1,
+        "reason": "52 − 30 = 22 minutes. 7:12 − 22 min = 6:50."
+      },
+      {
+        "boat": "Finch",
+        "clue": 2,
+        "reason": "22 + 6 = 28 minutes. 7:25 − 28 min = 6:57."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 21,
+    "title": "A Warm West Wind",
+    "level": "Steady",
+    "posts": [
+      "Stone Bridge",
+      "Mooring Steps"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Plum",
+        "times": [
+          null,
+          "7:06"
+        ]
+      },
+      {
+        "boat": "Finch",
+        "times": [
+          null,
+          "7:00"
+        ]
+      },
+      {
+        "boat": "Rye",
+        "times": [
+          "6:59",
+          null
+        ]
+      },
+      {
+        "boat": "Cork",
+        "times": [
+          null,
+          "7:02"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Cork and the Plum and you get 21 minutes.",
+        "boat": "Cork",
+        "other": "Plum",
+        "type": "sum",
+        "minutes": 21
+      },
+      {
+        "text": "The Rye took 10 minutes from Stone Bridge to Mooring Steps.",
+        "boat": "Rye",
+        "other": null,
+        "type": "elapsed",
+        "moving": 10,
+        "stop": 0
+      },
+      {
+        "text": "The Plum passed Stone Bridge 2 minutes after the Finch.",
+        "boat": "Plum",
+        "other": "Finch",
+        "type": "gap",
+        "minutes": 2
+      },
+      {
+        "text": "Add the trip times for the Finch and the Rye and you get 15 minutes.",
+        "boat": "Finch",
+        "other": "Rye",
+        "type": "sum",
+        "minutes": 15
+      }
+    ],
+    "question": "When did the Cork pass Stone Bridge?",
+    "target": {
+      "boat": "Cork",
+      "column": 0
+    },
+    "options": [
+      "6:44",
+      "6:48",
+      "6:50",
+      "6:52"
+    ],
+    "answer": "6:50",
+    "hint": "Start with clue 2. Add the trip time to the Rye’s 6:59 entry.",
+    "feedback": {
+      "6:52": "The 7:02 entry at Mooring Steps would give the Cork a 10-minute trip. With the Plum’s 9 minutes, that adds up to 19, but clue 1 requires 21.",
+      "6:48": "The 7:02 entry at Mooring Steps would give the Cork a 14-minute trip. With the Plum’s 9 minutes, that adds up to 23, but clue 1 requires 21.",
+      "6:44": "The 7:02 entry at Mooring Steps would give the Cork a 18-minute trip. With the Plum’s 9 minutes, that adds up to 27, but clue 1 requires 21."
+    },
+    "explanation": "The Cork passed Stone Bridge at 6:50.",
+    "solution": [
+      {
+        "boat": "Plum",
+        "times": [
+          "6:57",
+          "7:06"
+        ]
+      },
+      {
+        "boat": "Finch",
+        "times": [
+          "6:55",
+          "7:00"
+        ]
+      },
+      {
+        "boat": "Rye",
+        "times": [
+          "6:59",
+          "7:09"
+        ]
+      },
+      {
+        "boat": "Cork",
+        "times": [
+          "6:50",
+          "7:02"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Rye",
+        "clue": 2,
+        "reason": "6:59 + 10 min = 7:09."
+      },
+      {
+        "boat": "Finch",
+        "clue": 4,
+        "reason": "15 − 10 = 5 minutes. 7:00 − 5 min = 6:55."
+      },
+      {
+        "boat": "Plum",
+        "clue": 3,
+        "reason": "6:55 + 2 min = 6:57."
+      },
+      {
+        "boat": "Cork",
+        "clue": 1,
+        "reason": "21 − 9 = 12 minutes. 7:02 − 12 min = 6:50."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 22,
+    "title": "The Carved Oar",
+    "level": "Steady",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Swift",
+        "times": [
+          null,
+          "7:47"
+        ]
+      },
+      {
+        "boat": "Laurel",
+        "times": [
+          null,
+          "7:50"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          null,
+          "7:57"
+        ]
+      },
+      {
+        "boat": "Swan",
+        "times": [
+          null,
+          "7:59"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Swan and the Gull took the same amount of time between the posts.",
+        "boat": "Swan",
+        "other": "Gull",
+        "type": "difference",
+        "minutes": 0
+      },
+      {
+        "text": "The Swift spent 16 minutes moving and 2 minutes tied up at Mooring Steps.",
+        "boat": "Swift",
+        "other": null,
+        "type": "elapsed",
+        "moving": 16,
+        "stop": 2
+      },
+      {
+        "text": "Add the trip times for the Gull and the Laurel and you get 46 minutes.",
+        "boat": "Gull",
+        "other": "Laurel",
+        "type": "sum",
+        "minutes": 46
+      },
+      {
+        "text": "The Laurel passed Stone Bridge 2 minutes before the Swift.",
+        "boat": "Laurel",
+        "other": "Swift",
+        "type": "gap",
+        "minutes": -2
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Swift",
+      "Laurel",
+      "Gull",
+      "Swan"
+    ],
+    "answer": "Laurel",
+    "hint": "Start with clue 2. Count the time tied up as well as the time moving. Subtract the trip time from the Swift’s 7:47 entry.",
+    "feedback": {
+      "Swift": "Clue 2 puts the Swift at Stone Bridge at 7:29. Another boat passed the bridge at 7:27, 2 minutes earlier.",
+      "Gull": "Clue 3 puts the Gull at Stone Bridge at 7:34. Another boat passed the bridge at 7:27, 7 minutes earlier.",
+      "Swan": "Clue 1 puts the Swan at Stone Bridge at 7:36. Another boat passed the bridge at 7:27, 9 minutes earlier."
+    },
+    "explanation": "The Laurel passed Stone Bridge at 7:27, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Swift",
+        "times": [
+          "7:29",
+          "7:47"
+        ]
+      },
+      {
+        "boat": "Laurel",
+        "times": [
+          "7:27",
+          "7:50"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          "7:34",
+          "7:57"
+        ]
+      },
+      {
+        "boat": "Swan",
+        "times": [
+          "7:36",
+          "7:59"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Swift",
+        "clue": 2,
+        "reason": "16 + 2 = 18 minutes. 7:47 − 18 min = 7:29."
+      },
+      {
+        "boat": "Laurel",
+        "clue": 4,
+        "reason": "7:29 − 2 min = 7:27."
+      },
+      {
+        "boat": "Gull",
+        "clue": 3,
+        "reason": "46 − 23 = 23 minutes. 7:57 − 23 min = 7:34."
+      },
+      {
+        "boat": "Swan",
+        "clue": 1,
+        "reason": "Both trips took 23 minutes. 7:59 − 23 min = 7:36."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 23,
+    "title": "Light Through the Willows",
+    "level": "Steady",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Thistle",
+        "times": [
+          "6:19",
+          null
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          null,
+          "6:38"
+        ]
+      },
+      {
+        "boat": "Quill",
+        "times": [
+          "6:27",
+          null
+        ]
+      },
+      {
+        "boat": "Acorn",
+        "times": [
+          null,
+          "6:42"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Acorn passed Stone Bridge 13 minutes after the Kite.",
+        "boat": "Acorn",
+        "other": "Kite",
+        "type": "gap",
+        "minutes": 13
+      },
+      {
+        "text": "The Kite spent 14 minutes moving and 7 minutes tied up at Mooring Steps.",
+        "boat": "Kite",
+        "other": null,
+        "type": "elapsed",
+        "moving": 14,
+        "stop": 7
+      },
+      {
+        "text": "Add the trip times for the Quill and the Thistle and you get 39 minutes.",
+        "boat": "Quill",
+        "other": "Thistle",
+        "type": "sum",
+        "minutes": 39
+      },
+      {
+        "text": "The Thistle took 5 minutes longer than the Acorn to travel between the posts.",
+        "boat": "Thistle",
+        "other": "Acorn",
+        "type": "difference",
+        "minutes": 5
+      }
+    ],
+    "question": "When did the Quill pass Ferry Bell?",
+    "target": {
+      "boat": "Quill",
+      "column": 1
+    },
+    "options": [
+      "6:44",
+      "6:46",
+      "6:49",
+      "6:55"
+    ],
+    "answer": "6:49",
+    "hint": "Start with clue 2. Count the time tied up as well as the time moving. Subtract the trip time from the Kite’s 6:38 entry.",
+    "feedback": {
+      "6:55": "The 6:27 entry at Stone Bridge would give the Quill a 28-minute trip. With the Thistle’s 17 minutes, that adds up to 45, but clue 3 requires 39.",
+      "6:46": "The 6:27 entry at Stone Bridge would give the Quill a 19-minute trip. With the Thistle’s 17 minutes, that adds up to 36, but clue 3 requires 39.",
+      "6:44": "The 6:27 entry at Stone Bridge would give the Quill a 17-minute trip. With the Thistle’s 17 minutes, that adds up to 34, but clue 3 requires 39."
+    },
+    "explanation": "The Quill passed Ferry Bell at 6:49.",
+    "solution": [
+      {
+        "boat": "Thistle",
+        "times": [
+          "6:19",
+          "6:36"
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          "6:17",
+          "6:38"
+        ]
+      },
+      {
+        "boat": "Quill",
+        "times": [
+          "6:27",
+          "6:49"
+        ]
+      },
+      {
+        "boat": "Acorn",
+        "times": [
+          "6:30",
+          "6:42"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Kite",
+        "clue": 2,
+        "reason": "14 + 7 = 21 minutes. 6:38 − 21 min = 6:17."
+      },
+      {
+        "boat": "Acorn",
+        "clue": 1,
+        "reason": "6:17 + 13 min = 6:30."
+      },
+      {
+        "boat": "Thistle",
+        "clue": 4,
+        "reason": "12 + 5 = 17 minutes. 6:19 + 17 min = 6:36."
+      },
+      {
+        "boat": "Quill",
+        "clue": 3,
+        "reason": "39 − 17 = 22 minutes. 6:27 + 22 min = 6:49."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 24,
+    "title": "The Old Ferry Token",
+    "level": "Steady",
+    "posts": [
+      "Mooring Steps",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Fox",
+        "times": [
+          null,
+          "7:43"
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "7:22",
+          null
+        ]
+      },
+      {
+        "boat": "Star",
+        "times": [
+          null,
+          "7:21"
+        ]
+      },
+      {
+        "boat": "Robin",
+        "times": [
+          "7:27",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Star and the Nutmeg and you get 21 minutes.",
+        "boat": "Star",
+        "other": "Nutmeg",
+        "type": "sum",
+        "minutes": 21
+      },
+      {
+        "text": "The Fox took 2 minutes less than the Star to travel between the posts.",
+        "boat": "Fox",
+        "other": "Star",
+        "type": "difference",
+        "minutes": -2
+      },
+      {
+        "text": "The Robin spent 6 minutes moving and 4 minutes tied up at Mooring Steps.",
+        "boat": "Robin",
+        "other": null,
+        "type": "elapsed",
+        "moving": 6,
+        "stop": 4
+      },
+      {
+        "text": "The Nutmeg passed Ferry Bell 4 minutes before the Robin.",
+        "boat": "Nutmeg",
+        "other": "Robin",
+        "type": "gap",
+        "minutes": -4
+      }
+    ],
+    "question": "When did the Fox reach Mooring Steps?",
+    "target": {
+      "boat": "Fox",
+      "column": 0
+    },
+    "options": [
+      "7:27",
+      "7:29",
+      "7:35",
+      "7:38"
+    ],
+    "answer": "7:35",
+    "hint": "Start with clue 3. Count the time tied up as well as the time moving. Add the trip time to the Robin’s 7:27 entry.",
+    "feedback": {
+      "7:38": "The 7:43 entry at Ferry Bell would give the Fox a 5-minute trip. Compare that with the Star’s 10 minutes. The difference doesn’t fit clue 2.",
+      "7:27": "The 7:43 entry at Ferry Bell would give the Fox a 16-minute trip. Compare that with the Star’s 10 minutes. The difference doesn’t fit clue 2.",
+      "7:29": "The 7:43 entry at Ferry Bell would give the Fox a 14-minute trip. Compare that with the Star’s 10 minutes. The difference doesn’t fit clue 2."
+    },
+    "explanation": "The Fox reached Mooring Steps at 7:35.",
+    "solution": [
+      {
+        "boat": "Fox",
+        "times": [
+          "7:35",
+          "7:43"
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "7:22",
+          "7:33"
+        ]
+      },
+      {
+        "boat": "Star",
+        "times": [
+          "7:11",
+          "7:21"
+        ]
+      },
+      {
+        "boat": "Robin",
+        "times": [
+          "7:27",
+          "7:37"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Robin",
+        "clue": 3,
+        "reason": "6 + 4 = 10 minutes. 7:27 + 10 min = 7:37."
+      },
+      {
+        "boat": "Nutmeg",
+        "clue": 4,
+        "reason": "7:37 − 4 min = 7:33."
+      },
+      {
+        "boat": "Star",
+        "clue": 1,
+        "reason": "21 − 11 = 10 minutes. 7:21 − 10 min = 7:11."
+      },
+      {
+        "boat": "Fox",
+        "clue": 2,
+        "reason": "10 − 2 = 8 minutes. 7:43 − 8 min = 7:35."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 25,
+    "title": "Four Brass Bells",
+    "level": "Steady",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Holly",
+        "times": [
+          null,
+          "7:43"
+        ]
+      },
+      {
+        "boat": "Pearl",
+        "times": [
+          null,
+          "7:33"
+        ]
+      },
+      {
+        "boat": "Scout",
+        "times": [
+          null,
+          "7:40"
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          null,
+          "7:38"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Pearl took 10 minutes less than the Kite to travel between the posts.",
+        "boat": "Pearl",
+        "other": "Kite",
+        "type": "difference",
+        "minutes": -10
+      },
+      {
+        "text": "The Kite passed Stone Bridge 12 minutes before the Scout.",
+        "boat": "Kite",
+        "other": "Scout",
+        "type": "gap",
+        "minutes": -12
+      },
+      {
+        "text": "Add the trip times for the Holly and the Pearl and you get 33 minutes.",
+        "boat": "Holly",
+        "other": "Pearl",
+        "type": "sum",
+        "minutes": 33
+      },
+      {
+        "text": "The Scout spent 5 minutes moving and 8 minutes tied up at Mooring Steps.",
+        "boat": "Scout",
+        "other": null,
+        "type": "elapsed",
+        "moving": 5,
+        "stop": 8
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Holly",
+      "Pearl",
+      "Scout",
+      "Kite"
+    ],
+    "answer": "Kite",
+    "hint": "Start with clue 4. Count the time tied up as well as the time moving. Subtract the trip time from the Scout’s 7:40 entry.",
+    "feedback": {
+      "Scout": "Clue 4 puts the Scout at Stone Bridge at 7:27. Another boat passed the bridge at 7:15, 12 minutes earlier.",
+      "Pearl": "Clue 1 puts the Pearl at Stone Bridge at 7:20. Another boat passed the bridge at 7:15, 5 minutes earlier.",
+      "Holly": "Clue 3 puts the Holly at Stone Bridge at 7:23. Another boat passed the bridge at 7:15, 8 minutes earlier."
+    },
+    "explanation": "The Kite passed Stone Bridge at 7:15, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Holly",
+        "times": [
+          "7:23",
+          "7:43"
+        ]
+      },
+      {
+        "boat": "Pearl",
+        "times": [
+          "7:20",
+          "7:33"
+        ]
+      },
+      {
+        "boat": "Scout",
+        "times": [
+          "7:27",
+          "7:40"
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          "7:15",
+          "7:38"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Scout",
+        "clue": 4,
+        "reason": "5 + 8 = 13 minutes. 7:40 − 13 min = 7:27."
+      },
+      {
+        "boat": "Kite",
+        "clue": 2,
+        "reason": "7:27 − 12 min = 7:15."
+      },
+      {
+        "boat": "Pearl",
+        "clue": 1,
+        "reason": "23 − 10 = 13 minutes. 7:33 − 13 min = 7:20."
+      },
+      {
+        "boat": "Holly",
+        "clue": 3,
+        "reason": "33 − 13 = 20 minutes. 7:43 − 20 min = 7:23."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 26,
+    "title": "A Note from the Landing",
+    "level": "Steady",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Poppy",
+        "times": [
+          "6:29",
+          null
+        ]
+      },
+      {
+        "boat": "Ivy",
+        "times": [
+          "6:17",
+          null
+        ]
+      },
+      {
+        "boat": "Quill",
+        "times": [
+          null,
+          "6:38"
+        ]
+      },
+      {
+        "boat": "Scout",
+        "times": [
+          null,
+          "6:59"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Poppy and the Scout and you get 42 minutes.",
+        "boat": "Poppy",
+        "other": "Scout",
+        "type": "sum",
+        "minutes": 42
+      },
+      {
+        "text": "The Ivy took 4 minutes less than the Poppy to travel between the posts.",
+        "boat": "Ivy",
+        "other": "Poppy",
+        "type": "difference",
+        "minutes": -4
+      },
+      {
+        "text": "The Scout took 12 minutes longer than the Quill to travel between the posts.",
+        "boat": "Scout",
+        "other": "Quill",
+        "type": "difference",
+        "minutes": 12
+      },
+      {
+        "text": "The Quill spent 9 minutes moving and 2 minutes tied up at Mooring Steps.",
+        "boat": "Quill",
+        "other": null,
+        "type": "elapsed",
+        "moving": 9,
+        "stop": 2
+      }
+    ],
+    "question": "When did the Ivy pass Ferry Bell?",
+    "target": {
+      "boat": "Ivy",
+      "column": 1
+    },
+    "options": [
+      "6:25",
+      "6:29",
+      "6:32",
+      "6:33"
+    ],
+    "answer": "6:32",
+    "hint": "Start with clue 4. Count the time tied up as well as the time moving. Subtract the trip time from the Quill’s 6:38 entry.",
+    "feedback": {
+      "6:25": "The 6:17 entry at Stone Bridge would give the Ivy a 8-minute trip. Compare that with the Poppy’s 19 minutes. The difference doesn’t fit clue 2.",
+      "6:29": "The 6:17 entry at Stone Bridge would give the Ivy a 12-minute trip. Compare that with the Poppy’s 19 minutes. The difference doesn’t fit clue 2.",
+      "6:33": "The 6:17 entry at Stone Bridge would give the Ivy a 16-minute trip. Compare that with the Poppy’s 19 minutes. The difference doesn’t fit clue 2."
+    },
+    "explanation": "The Ivy passed Ferry Bell at 6:32.",
+    "solution": [
+      {
+        "boat": "Poppy",
+        "times": [
+          "6:29",
+          "6:48"
+        ]
+      },
+      {
+        "boat": "Ivy",
+        "times": [
+          "6:17",
+          "6:32"
+        ]
+      },
+      {
+        "boat": "Quill",
+        "times": [
+          "6:27",
+          "6:38"
+        ]
+      },
+      {
+        "boat": "Scout",
+        "times": [
+          "6:36",
+          "6:59"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Quill",
+        "clue": 4,
+        "reason": "9 + 2 = 11 minutes. 6:38 − 11 min = 6:27."
+      },
+      {
+        "boat": "Scout",
+        "clue": 3,
+        "reason": "11 + 12 = 23 minutes. 6:59 − 23 min = 6:36."
+      },
+      {
+        "boat": "Poppy",
+        "clue": 1,
+        "reason": "42 − 23 = 19 minutes. 6:29 + 19 min = 6:48."
+      },
+      {
+        "boat": "Ivy",
+        "clue": 2,
+        "reason": "19 − 4 = 15 minutes. 6:17 + 15 min = 6:32."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 27,
+    "title": "The Lower Orchard",
+    "level": "Steady",
+    "posts": [
+      "Upper Landing",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Scout",
+        "times": [
+          "6:50",
+          null
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "7:04",
+          null
+        ]
+      },
+      {
+        "boat": "Swift",
+        "times": [
+          "7:00",
+          null
+        ]
+      },
+      {
+        "boat": "Penny",
+        "times": [
+          null,
+          "7:31"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Penny spent 17 minutes moving and 7 minutes tied up at Mooring Steps.",
+        "boat": "Penny",
+        "other": null,
+        "type": "elapsed",
+        "moving": 17,
+        "stop": 7
+      },
+      {
+        "text": "The Scout passed Ferry Bell 17 minutes before the Comet.",
+        "boat": "Scout",
+        "other": "Comet",
+        "type": "gap",
+        "minutes": -17
+      },
+      {
+        "text": "Add the trip times for the Swift and the Penny and you get 54 minutes.",
+        "boat": "Swift",
+        "other": "Penny",
+        "type": "sum",
+        "minutes": 54
+      },
+      {
+        "text": "The Comet passed Ferry Bell 1 minute before the Swift.",
+        "boat": "Comet",
+        "other": "Swift",
+        "type": "gap",
+        "minutes": -1
+      }
+    ],
+    "question": "When did the Scout pass Ferry Bell?",
+    "target": {
+      "boat": "Scout",
+      "column": 1
+    },
+    "options": [
+      "7:10",
+      "7:12",
+      "7:13",
+      "7:14"
+    ],
+    "answer": "7:12",
+    "hint": "Start with clue 1. Count the time tied up as well as the time moving. Subtract the trip time from the Penny’s 7:31 entry.",
+    "feedback": {
+      "7:10": "At 7:10, the Scout would be 19 minutes before the Comet at Ferry Bell. Check clue 2 against the Comet’s time of 7:29.",
+      "7:14": "At 7:14, the Scout would be 15 minutes before the Comet at Ferry Bell. Check clue 2 against the Comet’s time of 7:29.",
+      "7:13": "At 7:13, the Scout would be 16 minutes before the Comet at Ferry Bell. Check clue 2 against the Comet’s time of 7:29."
+    },
+    "explanation": "The Scout passed Ferry Bell at 7:12.",
+    "solution": [
+      {
+        "boat": "Scout",
+        "times": [
+          "6:50",
+          "7:12"
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "7:04",
+          "7:29"
+        ]
+      },
+      {
+        "boat": "Swift",
+        "times": [
+          "7:00",
+          "7:30"
+        ]
+      },
+      {
+        "boat": "Penny",
+        "times": [
+          "7:07",
+          "7:31"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Penny",
+        "clue": 1,
+        "reason": "17 + 7 = 24 minutes. 7:31 − 24 min = 7:07."
+      },
+      {
+        "boat": "Swift",
+        "clue": 3,
+        "reason": "54 − 24 = 30 minutes. 7:00 + 30 min = 7:30."
+      },
+      {
+        "boat": "Comet",
+        "clue": 4,
+        "reason": "7:30 − 1 min = 7:29."
+      },
+      {
+        "boat": "Scout",
+        "clue": 2,
+        "reason": "7:29 − 17 min = 7:12."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 28,
+    "title": "The Moon in the Wake",
+    "level": "Steady",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Plum",
+        "times": [
+          null,
+          "7:48"
+        ]
+      },
+      {
+        "boat": "Oriel",
+        "times": [
+          null,
+          "7:40"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          null,
+          "7:54"
+        ]
+      },
+      {
+        "boat": "Laurel",
+        "times": [
+          null,
+          "8:09"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Laurel passed Stone Bridge 18 minutes after the Oriel.",
+        "boat": "Laurel",
+        "other": "Oriel",
+        "type": "gap",
+        "minutes": 18
+      },
+      {
+        "text": "The Plum and the Laurel took the same amount of time between the posts.",
+        "boat": "Plum",
+        "other": "Laurel",
+        "type": "difference",
+        "minutes": 0
+      },
+      {
+        "text": "The Gull spent 17 minutes moving and 3 minutes tied up at Mooring Steps.",
+        "boat": "Gull",
+        "other": null,
+        "type": "elapsed",
+        "moving": 17,
+        "stop": 3
+      },
+      {
+        "text": "The Oriel passed Stone Bridge 5 minutes before the Gull.",
+        "boat": "Oriel",
+        "other": "Gull",
+        "type": "gap",
+        "minutes": -5
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Plum",
+      "Oriel",
+      "Gull",
+      "Laurel"
+    ],
+    "answer": "Plum",
+    "hint": "Start with clue 3. Count the time tied up as well as the time moving. Subtract the trip time from the Gull’s 7:54 entry.",
+    "feedback": {
+      "Gull": "Clue 3 puts the Gull at Stone Bridge at 7:34. Another boat passed the bridge at 7:26, 8 minutes earlier.",
+      "Oriel": "Clue 4 puts the Oriel at Stone Bridge at 7:29. Another boat passed the bridge at 7:26, 3 minutes earlier.",
+      "Laurel": "Clue 1 puts the Laurel at Stone Bridge at 7:47. Another boat passed the bridge at 7:26, 21 minutes earlier."
+    },
+    "explanation": "The Plum passed Stone Bridge at 7:26, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Plum",
+        "times": [
+          "7:26",
+          "7:48"
+        ]
+      },
+      {
+        "boat": "Oriel",
+        "times": [
+          "7:29",
+          "7:40"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          "7:34",
+          "7:54"
+        ]
+      },
+      {
+        "boat": "Laurel",
+        "times": [
+          "7:47",
+          "8:09"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Gull",
+        "clue": 3,
+        "reason": "17 + 3 = 20 minutes. 7:54 − 20 min = 7:34."
+      },
+      {
+        "boat": "Oriel",
+        "clue": 4,
+        "reason": "7:34 − 5 min = 7:29."
+      },
+      {
+        "boat": "Laurel",
+        "clue": 1,
+        "reason": "7:29 + 18 min = 7:47."
+      },
+      {
+        "boat": "Plum",
+        "clue": 2,
+        "reason": "Both trips took 22 minutes. 7:48 − 22 min = 7:26."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 2880,
+      "indispensable_clues": 4
+    }
+  },
+  {
+    "id": 29,
+    "title": "By the Copper Rail",
+    "level": "Stretch",
+    "posts": [
+      "Upper Landing",
+      "Stone Bridge"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Nutmeg",
+        "times": [
+          null,
+          "6:42"
+        ]
+      },
+      {
+        "boat": "Laurel",
+        "times": [
+          "6:49",
+          null
+        ]
+      },
+      {
+        "boat": "Teal",
+        "times": [
+          null,
+          "6:38"
+        ]
+      },
+      {
+        "boat": "Clover",
+        "times": [
+          "6:44",
+          null
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          "6:38",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Nutmeg took 3 minutes less than the Teal to travel between the posts.",
+        "boat": "Nutmeg",
+        "other": "Teal",
+        "type": "difference",
+        "minutes": -3
+      },
+      {
+        "text": "The Laurel took 14 minutes from Upper Landing to Stone Bridge.",
+        "boat": "Laurel",
+        "other": null,
+        "type": "elapsed",
+        "moving": 14,
+        "stop": 0
+      },
+      {
+        "text": "The Tern passed Stone Bridge 12 minutes before the Laurel.",
+        "boat": "Tern",
+        "other": "Laurel",
+        "type": "gap",
+        "minutes": -12
+      },
+      {
+        "text": "The Clover passed Stone Bridge 7 minutes after the Tern.",
+        "boat": "Clover",
+        "other": "Tern",
+        "type": "gap",
+        "minutes": 7
+      },
+      {
+        "text": "Add the trip times for the Teal and the Clover and you get 24 minutes.",
+        "boat": "Teal",
+        "other": "Clover",
+        "type": "sum",
+        "minutes": 24
+      }
+    ],
+    "question": "When did the Nutmeg leave Upper Landing?",
+    "target": {
+      "boat": "Nutmeg",
+      "column": 0
+    },
+    "options": [
+      "6:28",
+      "6:29",
+      "6:35",
+      "6:36"
+    ],
+    "answer": "6:35",
+    "hint": "Start with clue 2. Add the trip time to the Laurel’s 6:49 entry.",
+    "feedback": {
+      "6:36": "The 6:42 entry at Stone Bridge would give the Nutmeg a 6-minute trip. Compare that with the Teal’s 10 minutes. The difference doesn’t fit clue 1.",
+      "6:28": "The 6:42 entry at Stone Bridge would give the Nutmeg a 14-minute trip. Compare that with the Teal’s 10 minutes. The difference doesn’t fit clue 1.",
+      "6:29": "The 6:42 entry at Stone Bridge would give the Nutmeg a 13-minute trip. Compare that with the Teal’s 10 minutes. The difference doesn’t fit clue 1."
+    },
+    "explanation": "The Nutmeg left Upper Landing at 6:35.",
+    "solution": [
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "6:35",
+          "6:42"
+        ]
+      },
+      {
+        "boat": "Laurel",
+        "times": [
+          "6:49",
+          "7:03"
+        ]
+      },
+      {
+        "boat": "Teal",
+        "times": [
+          "6:28",
+          "6:38"
+        ]
+      },
+      {
+        "boat": "Clover",
+        "times": [
+          "6:44",
+          "6:58"
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          "6:38",
+          "6:51"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Laurel",
+        "clue": 2,
+        "reason": "6:49 + 14 min = 7:03."
+      },
+      {
+        "boat": "Tern",
+        "clue": 3,
+        "reason": "7:03 − 12 min = 6:51."
+      },
+      {
+        "boat": "Clover",
+        "clue": 4,
+        "reason": "6:51 + 7 min = 6:58."
+      },
+      {
+        "boat": "Teal",
+        "clue": 5,
+        "reason": "24 − 14 = 10 minutes. 6:38 − 10 min = 6:28."
+      },
+      {
+        "boat": "Nutmeg",
+        "clue": 1,
+        "reason": "10 − 3 = 7 minutes. 6:42 − 7 min = 6:35."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 30,
+    "title": "A Late Arrival",
+    "level": "Stretch",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Thistle",
+        "times": [
+          null,
+          "7:08"
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          null,
+          "7:05"
+        ]
+      },
+      {
+        "boat": "Oriel",
+        "times": [
+          null,
+          "7:12"
+        ]
+      },
+      {
+        "boat": "Clover",
+        "times": [
+          null,
+          "7:01"
+        ]
+      },
+      {
+        "boat": "Ember",
+        "times": [
+          null,
+          "7:03"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Ember and the Oriel and you get 45 minutes.",
+        "boat": "Ember",
+        "other": "Oriel",
+        "type": "sum",
+        "minutes": 45
+      },
+      {
+        "text": "The Clover spent 11 minutes moving and 8 minutes tied up at Mooring Steps.",
+        "boat": "Clover",
+        "other": null,
+        "type": "elapsed",
+        "moving": 11,
+        "stop": 8
+      },
+      {
+        "text": "The Moss passed Stone Bridge 5 minutes after the Clover.",
+        "boat": "Moss",
+        "other": "Clover",
+        "type": "gap",
+        "minutes": 5
+      },
+      {
+        "text": "Add the trip times for the Thistle and the Moss and you get 41 minutes.",
+        "boat": "Thistle",
+        "other": "Moss",
+        "type": "sum",
+        "minutes": 41
+      },
+      {
+        "text": "The Oriel took 1 minute less than the Thistle to travel between the posts.",
+        "boat": "Oriel",
+        "other": "Thistle",
+        "type": "difference",
+        "minutes": -1
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Thistle",
+      "Moss",
+      "Oriel",
+      "Clover",
+      "Ember"
+    ],
+    "answer": "Ember",
+    "hint": "Start with clue 2. Count the time tied up as well as the time moving. Subtract the trip time from the Clover’s 7:01 entry.",
+    "feedback": {
+      "Clover": "Clue 2 puts the Clover at Stone Bridge at 6:42. Another boat passed the bridge at 6:40, 2 minutes earlier.",
+      "Moss": "Clue 3 puts the Moss at Stone Bridge at 6:47. Another boat passed the bridge at 6:40, 7 minutes earlier.",
+      "Thistle": "Clue 4 puts the Thistle at Stone Bridge at 6:45. Another boat passed the bridge at 6:40, 5 minutes earlier.",
+      "Oriel": "Clue 5 puts the Oriel at Stone Bridge at 6:50. Another boat passed the bridge at 6:40, 10 minutes earlier."
+    },
+    "explanation": "The Ember passed Stone Bridge at 6:40, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Thistle",
+        "times": [
+          "6:45",
+          "7:08"
+        ]
+      },
+      {
+        "boat": "Moss",
+        "times": [
+          "6:47",
+          "7:05"
+        ]
+      },
+      {
+        "boat": "Oriel",
+        "times": [
+          "6:50",
+          "7:12"
+        ]
+      },
+      {
+        "boat": "Clover",
+        "times": [
+          "6:42",
+          "7:01"
+        ]
+      },
+      {
+        "boat": "Ember",
+        "times": [
+          "6:40",
+          "7:03"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Clover",
+        "clue": 2,
+        "reason": "11 + 8 = 19 minutes. 7:01 − 19 min = 6:42."
+      },
+      {
+        "boat": "Moss",
+        "clue": 3,
+        "reason": "6:42 + 5 min = 6:47."
+      },
+      {
+        "boat": "Thistle",
+        "clue": 4,
+        "reason": "41 − 18 = 23 minutes. 7:08 − 23 min = 6:45."
+      },
+      {
+        "boat": "Oriel",
+        "clue": 5,
+        "reason": "23 − 1 = 22 minutes. 7:12 − 22 min = 6:50."
+      },
+      {
+        "boat": "Ember",
+        "clue": 1,
+        "reason": "45 − 22 = 23 minutes. 7:03 − 23 min = 6:40."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 31,
+    "title": "Folding the Sails",
+    "level": "Stretch",
+    "posts": [
+      "Mooring Steps",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Kite",
+        "times": [
+          "6:31",
+          null
+        ]
+      },
+      {
+        "boat": "Holly",
+        "times": [
+          null,
+          "6:30"
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "6:17",
+          null
+        ]
+      },
+      {
+        "boat": "Cork",
+        "times": [
+          "6:37",
+          null
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          null,
+          "6:41"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Nutmeg passed Ferry Bell 12 minutes before the Cork.",
+        "boat": "Nutmeg",
+        "other": "Cork",
+        "type": "gap",
+        "minutes": -12
+      },
+      {
+        "text": "The Kite took 4 minutes longer than the Holly to travel between the posts.",
+        "boat": "Kite",
+        "other": "Holly",
+        "type": "difference",
+        "minutes": 4
+      },
+      {
+        "text": "Add the trip times for the Holly and the Gull and you get 23 minutes.",
+        "boat": "Holly",
+        "other": "Gull",
+        "type": "sum",
+        "minutes": 23
+      },
+      {
+        "text": "The Cork passed Ferry Bell 1 minute after the Kite.",
+        "boat": "Cork",
+        "other": "Kite",
+        "type": "gap",
+        "minutes": 1
+      },
+      {
+        "text": "The Gull spent 10 minutes moving and 5 minutes tied up at Mooring Steps.",
+        "boat": "Gull",
+        "other": null,
+        "type": "elapsed",
+        "moving": 10,
+        "stop": 5
+      }
+    ],
+    "question": "When did the Nutmeg pass Ferry Bell?",
+    "target": {
+      "boat": "Nutmeg",
+      "column": 1
+    },
+    "options": [
+      "6:30",
+      "6:32",
+      "6:35",
+      "6:38"
+    ],
+    "answer": "6:32",
+    "hint": "Start with clue 5. Count the time tied up as well as the time moving. Subtract the trip time from the Gull’s 6:41 entry.",
+    "feedback": {
+      "6:38": "At 6:38, the Nutmeg would be 6 minutes before the Cork at Ferry Bell. Check clue 1 against the Cork’s time of 6:44.",
+      "6:30": "At 6:30, the Nutmeg would be 14 minutes before the Cork at Ferry Bell. Check clue 1 against the Cork’s time of 6:44.",
+      "6:35": "At 6:35, the Nutmeg would be 9 minutes before the Cork at Ferry Bell. Check clue 1 against the Cork’s time of 6:44."
+    },
+    "explanation": "The Nutmeg passed Ferry Bell at 6:32.",
+    "solution": [
+      {
+        "boat": "Kite",
+        "times": [
+          "6:31",
+          "6:43"
+        ]
+      },
+      {
+        "boat": "Holly",
+        "times": [
+          "6:22",
+          "6:30"
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "6:17",
+          "6:32"
+        ]
+      },
+      {
+        "boat": "Cork",
+        "times": [
+          "6:37",
+          "6:44"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          "6:26",
+          "6:41"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Gull",
+        "clue": 5,
+        "reason": "10 + 5 = 15 minutes. 6:41 − 15 min = 6:26."
+      },
+      {
+        "boat": "Holly",
+        "clue": 3,
+        "reason": "23 − 15 = 8 minutes. 6:30 − 8 min = 6:22."
+      },
+      {
+        "boat": "Kite",
+        "clue": 2,
+        "reason": "8 + 4 = 12 minutes. 6:31 + 12 min = 6:43."
+      },
+      {
+        "boat": "Cork",
+        "clue": 4,
+        "reason": "6:43 + 1 min = 6:44."
+      },
+      {
+        "boat": "Nutmeg",
+        "clue": 1,
+        "reason": "6:44 − 12 min = 6:32."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 32,
+    "title": "On the Far Bank",
+    "level": "Stretch",
+    "posts": [
+      "Upper Landing",
+      "Stone Bridge"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Laurel",
+        "times": [
+          "6:40",
+          null
+        ]
+      },
+      {
+        "boat": "Lily",
+        "times": [
+          "6:36",
+          null
+        ]
+      },
+      {
+        "boat": "Lark",
+        "times": [
+          null,
+          "6:45"
+        ]
+      },
+      {
+        "boat": "Teal",
+        "times": [
+          "6:26",
+          null
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          null,
+          "6:38"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Lily passed Stone Bridge 10 minutes before the Laurel.",
+        "boat": "Lily",
+        "other": "Laurel",
+        "type": "gap",
+        "minutes": -10
+      },
+      {
+        "text": "The Laurel passed Stone Bridge 23 minutes after the Teal.",
+        "boat": "Laurel",
+        "other": "Teal",
+        "type": "gap",
+        "minutes": 23
+      },
+      {
+        "text": "The Lark left Upper Landing 9 minutes after the Tern.",
+        "boat": "Lark",
+        "other": "Tern",
+        "type": "gap",
+        "minutes": 9
+      },
+      {
+        "text": "The Tern took 6 minutes longer than the Lily to travel between the posts.",
+        "boat": "Tern",
+        "other": "Lily",
+        "type": "difference",
+        "minutes": 6
+      },
+      {
+        "text": "The Teal took 8 minutes from Upper Landing to Stone Bridge.",
+        "boat": "Teal",
+        "other": null,
+        "type": "elapsed",
+        "moving": 8,
+        "stop": 0
+      }
+    ],
+    "question": "When did the Lark leave Upper Landing?",
+    "target": {
+      "boat": "Lark",
+      "column": 0
+    },
+    "options": [
+      "6:22",
+      "6:23",
+      "6:30",
+      "6:31"
+    ],
+    "answer": "6:30",
+    "hint": "Start with clue 5. Add the trip time to the Teal’s 6:26 entry.",
+    "feedback": {
+      "6:31": "At 6:31, the Lark would be 10 minutes after the Tern at Upper Landing. Check clue 3 against the Tern’s time of 6:21.",
+      "6:22": "At 6:22, the Lark would be 1 minute after the Tern at Upper Landing. Check clue 3 against the Tern’s time of 6:21.",
+      "6:23": "At 6:23, the Lark would be 2 minutes after the Tern at Upper Landing. Check clue 3 against the Tern’s time of 6:21."
+    },
+    "explanation": "The Lark left Upper Landing at 6:30.",
+    "solution": [
+      {
+        "boat": "Laurel",
+        "times": [
+          "6:40",
+          "6:57"
+        ]
+      },
+      {
+        "boat": "Lily",
+        "times": [
+          "6:36",
+          "6:47"
+        ]
+      },
+      {
+        "boat": "Lark",
+        "times": [
+          "6:30",
+          "6:45"
+        ]
+      },
+      {
+        "boat": "Teal",
+        "times": [
+          "6:26",
+          "6:34"
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          "6:21",
+          "6:38"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Teal",
+        "clue": 5,
+        "reason": "6:26 + 8 min = 6:34."
+      },
+      {
+        "boat": "Laurel",
+        "clue": 2,
+        "reason": "6:34 + 23 min = 6:57."
+      },
+      {
+        "boat": "Lily",
+        "clue": 1,
+        "reason": "6:57 − 10 min = 6:47."
+      },
+      {
+        "boat": "Tern",
+        "clue": 4,
+        "reason": "11 + 6 = 17 minutes. 6:38 − 17 min = 6:21."
+      },
+      {
+        "boat": "Lark",
+        "clue": 3,
+        "reason": "6:21 + 9 min = 6:30."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 33,
+    "title": "The Bell Ringer’s Log",
+    "level": "Stretch",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Teal",
+        "times": [
+          null,
+          "7:20"
+        ]
+      },
+      {
+        "boat": "Cricket",
+        "times": [
+          null,
+          "7:11"
+        ]
+      },
+      {
+        "boat": "Acorn",
+        "times": [
+          null,
+          "7:14"
+        ]
+      },
+      {
+        "boat": "Scout",
+        "times": [
+          null,
+          "7:06"
+        ]
+      },
+      {
+        "boat": "Kiwi",
+        "times": [
+          null,
+          "7:24"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "The Scout took 5 minutes less than the Kiwi to travel between the posts.",
+        "boat": "Scout",
+        "other": "Kiwi",
+        "type": "difference",
+        "minutes": -5
+      },
+      {
+        "text": "The Teal and the Cricket took the same amount of time between the posts.",
+        "boat": "Teal",
+        "other": "Cricket",
+        "type": "difference",
+        "minutes": 0
+      },
+      {
+        "text": "Add the trip times for the Cricket and the Scout and you get 36 minutes.",
+        "boat": "Cricket",
+        "other": "Scout",
+        "type": "sum",
+        "minutes": 36
+      },
+      {
+        "text": "The Acorn spent 12 minutes moving and 2 minutes tied up at Mooring Steps.",
+        "boat": "Acorn",
+        "other": null,
+        "type": "elapsed",
+        "moving": 12,
+        "stop": 2
+      },
+      {
+        "text": "Add the trip times for the Kiwi and the Acorn and you get 33 minutes.",
+        "boat": "Kiwi",
+        "other": "Acorn",
+        "type": "sum",
+        "minutes": 33
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Teal",
+      "Cricket",
+      "Acorn",
+      "Scout",
+      "Kiwi"
+    ],
+    "answer": "Cricket",
+    "hint": "Start with clue 4. Count the time tied up as well as the time moving. Subtract the trip time from the Acorn’s 7:14 entry.",
+    "feedback": {
+      "Acorn": "Clue 4 puts the Acorn at Stone Bridge at 7:00. Another boat passed the bridge at 6:49, 11 minutes earlier.",
+      "Kiwi": "Clue 5 puts the Kiwi at Stone Bridge at 7:05. Another boat passed the bridge at 6:49, 16 minutes earlier.",
+      "Scout": "Clue 1 puts the Scout at Stone Bridge at 6:52. Another boat passed the bridge at 6:49, 3 minutes earlier.",
+      "Teal": "Clue 2 puts the Teal at Stone Bridge at 6:58. Another boat passed the bridge at 6:49, 9 minutes earlier."
+    },
+    "explanation": "The Cricket passed Stone Bridge at 6:49, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Teal",
+        "times": [
+          "6:58",
+          "7:20"
+        ]
+      },
+      {
+        "boat": "Cricket",
+        "times": [
+          "6:49",
+          "7:11"
+        ]
+      },
+      {
+        "boat": "Acorn",
+        "times": [
+          "7:00",
+          "7:14"
+        ]
+      },
+      {
+        "boat": "Scout",
+        "times": [
+          "6:52",
+          "7:06"
+        ]
+      },
+      {
+        "boat": "Kiwi",
+        "times": [
+          "7:05",
+          "7:24"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Acorn",
+        "clue": 4,
+        "reason": "12 + 2 = 14 minutes. 7:14 − 14 min = 7:00."
+      },
+      {
+        "boat": "Kiwi",
+        "clue": 5,
+        "reason": "33 − 14 = 19 minutes. 7:24 − 19 min = 7:05."
+      },
+      {
+        "boat": "Scout",
+        "clue": 1,
+        "reason": "19 − 5 = 14 minutes. 7:06 − 14 min = 6:52."
+      },
+      {
+        "boat": "Cricket",
+        "clue": 3,
+        "reason": "36 − 14 = 22 minutes. 7:11 − 22 min = 6:49."
+      },
+      {
+        "boat": "Teal",
+        "clue": 2,
+        "reason": "Both trips took 22 minutes. 7:20 − 22 min = 6:58."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 34,
+    "title": "The Last of the Sun",
+    "level": "Stretch",
+    "posts": [
+      "Upper Landing",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Quill",
+        "times": [
+          null,
+          "8:01"
+        ]
+      },
+      {
+        "boat": "Dipper",
+        "times": [
+          "7:32",
+          null
+        ]
+      },
+      {
+        "boat": "Jade",
+        "times": [
+          "7:34",
+          null
+        ]
+      },
+      {
+        "boat": "Fern",
+        "times": [
+          null,
+          "7:49"
+        ]
+      },
+      {
+        "boat": "Minnow",
+        "times": [
+          null,
+          "8:14"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Fern and the Dipper and you get 54 minutes.",
+        "boat": "Fern",
+        "other": "Dipper",
+        "type": "sum",
+        "minutes": 54
+      },
+      {
+        "text": "The Dipper took 9 minutes less than the Minnow to travel between the posts.",
+        "boat": "Dipper",
+        "other": "Minnow",
+        "type": "difference",
+        "minutes": -9
+      },
+      {
+        "text": "Add the trip times for the Jade and the Quill and you get 71 minutes.",
+        "boat": "Jade",
+        "other": "Quill",
+        "type": "sum",
+        "minutes": 71
+      },
+      {
+        "text": "The Minnow spent 29 minutes moving and 8 minutes tied up at Mooring Steps.",
+        "boat": "Minnow",
+        "other": null,
+        "type": "elapsed",
+        "moving": 29,
+        "stop": 8
+      },
+      {
+        "text": "The Quill left Upper Landing 4 minutes after the Fern.",
+        "boat": "Quill",
+        "other": "Fern",
+        "type": "gap",
+        "minutes": 4
+      }
+    ],
+    "question": "When did the Jade pass Ferry Bell?",
+    "target": {
+      "boat": "Jade",
+      "column": 1
+    },
+    "options": [
+      "8:06",
+      "8:11",
+      "8:13",
+      "8:14"
+    ],
+    "answer": "8:11",
+    "hint": "Start with clue 4. Count the time tied up as well as the time moving. Subtract the trip time from the Minnow’s 8:14 entry.",
+    "feedback": {
+      "8:06": "The 7:34 entry at Upper Landing would give the Jade a 32-minute trip. With the Quill’s 34 minutes, that adds up to 66, but clue 3 requires 71.",
+      "8:13": "The 7:34 entry at Upper Landing would give the Jade a 39-minute trip. With the Quill’s 34 minutes, that adds up to 73, but clue 3 requires 71.",
+      "8:14": "The 7:34 entry at Upper Landing would give the Jade a 40-minute trip. With the Quill’s 34 minutes, that adds up to 74, but clue 3 requires 71."
+    },
+    "explanation": "The Jade passed Ferry Bell at 8:11.",
+    "solution": [
+      {
+        "boat": "Quill",
+        "times": [
+          "7:27",
+          "8:01"
+        ]
+      },
+      {
+        "boat": "Dipper",
+        "times": [
+          "7:32",
+          "8:00"
+        ]
+      },
+      {
+        "boat": "Jade",
+        "times": [
+          "7:34",
+          "8:11"
+        ]
+      },
+      {
+        "boat": "Fern",
+        "times": [
+          "7:23",
+          "7:49"
+        ]
+      },
+      {
+        "boat": "Minnow",
+        "times": [
+          "7:37",
+          "8:14"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Minnow",
+        "clue": 4,
+        "reason": "29 + 8 = 37 minutes. 8:14 − 37 min = 7:37."
+      },
+      {
+        "boat": "Dipper",
+        "clue": 2,
+        "reason": "37 − 9 = 28 minutes. 7:32 + 28 min = 8:00."
+      },
+      {
+        "boat": "Fern",
+        "clue": 1,
+        "reason": "54 − 28 = 26 minutes. 7:49 − 26 min = 7:23."
+      },
+      {
+        "boat": "Quill",
+        "clue": 5,
+        "reason": "7:23 + 4 min = 7:27."
+      },
+      {
+        "boat": "Jade",
+        "clue": 3,
+        "reason": "71 − 34 = 37 minutes. 7:34 + 37 min = 8:11."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 35,
+    "title": "A Ribbon on the Bow",
+    "level": "Stretch",
+    "posts": [
+      "Stone Bridge",
+      "Mooring Steps"
+    ],
+    "includes_stop": false,
+    "table": [
+      {
+        "boat": "Poppy",
+        "times": [
+          "7:33",
+          null
+        ]
+      },
+      {
+        "boat": "Daisy",
+        "times": [
+          "7:30",
+          null
+        ]
+      },
+      {
+        "boat": "Ember",
+        "times": [
+          null,
+          "7:38"
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          null,
+          "7:35"
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "7:20",
+          null
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Comet and the Ember and you get 20 minutes.",
+        "boat": "Comet",
+        "other": "Ember",
+        "type": "sum",
+        "minutes": 20
+      },
+      {
+        "text": "The Ember took 13 minutes from Stone Bridge to Mooring Steps.",
+        "boat": "Ember",
+        "other": null,
+        "type": "elapsed",
+        "moving": 13,
+        "stop": 0
+      },
+      {
+        "text": "The Daisy took 6 minutes longer than the Comet to travel between the posts.",
+        "boat": "Daisy",
+        "other": "Comet",
+        "type": "difference",
+        "minutes": 6
+      },
+      {
+        "text": "The Nutmeg took 4 minutes longer than the Poppy to travel between the posts.",
+        "boat": "Nutmeg",
+        "other": "Poppy",
+        "type": "difference",
+        "minutes": 4
+      },
+      {
+        "text": "The Poppy reached Mooring Steps 2 minutes before the Daisy.",
+        "boat": "Poppy",
+        "other": "Daisy",
+        "type": "gap",
+        "minutes": -2
+      }
+    ],
+    "question": "When did the Nutmeg reach Mooring Steps?",
+    "target": {
+      "boat": "Nutmeg",
+      "column": 1
+    },
+    "options": [
+      "7:30",
+      "7:32",
+      "7:35",
+      "7:37"
+    ],
+    "answer": "7:32",
+    "hint": "Start with clue 2. Subtract the trip time from the Ember’s 7:38 entry.",
+    "feedback": {
+      "7:30": "The 7:20 entry at Stone Bridge would give the Nutmeg a 10-minute trip. Compare that with the Poppy’s 8 minutes. The difference doesn’t fit clue 4.",
+      "7:37": "The 7:20 entry at Stone Bridge would give the Nutmeg a 17-minute trip. Compare that with the Poppy’s 8 minutes. The difference doesn’t fit clue 4.",
+      "7:35": "The 7:20 entry at Stone Bridge would give the Nutmeg a 15-minute trip. Compare that with the Poppy’s 8 minutes. The difference doesn’t fit clue 4."
+    },
+    "explanation": "The Nutmeg reached Mooring Steps at 7:32.",
+    "solution": [
+      {
+        "boat": "Poppy",
+        "times": [
+          "7:33",
+          "7:41"
+        ]
+      },
+      {
+        "boat": "Daisy",
+        "times": [
+          "7:30",
+          "7:43"
+        ]
+      },
+      {
+        "boat": "Ember",
+        "times": [
+          "7:25",
+          "7:38"
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "7:28",
+          "7:35"
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "7:20",
+          "7:32"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Ember",
+        "clue": 2,
+        "reason": "7:38 − 13 min = 7:25."
+      },
+      {
+        "boat": "Comet",
+        "clue": 1,
+        "reason": "20 − 13 = 7 minutes. 7:35 − 7 min = 7:28."
+      },
+      {
+        "boat": "Daisy",
+        "clue": 3,
+        "reason": "7 + 6 = 13 minutes. 7:30 + 13 min = 7:43."
+      },
+      {
+        "boat": "Poppy",
+        "clue": 5,
+        "reason": "7:43 − 2 min = 7:41."
+      },
+      {
+        "boat": "Nutmeg",
+        "clue": 4,
+        "reason": "8 + 4 = 12 minutes. 7:20 + 12 min = 7:32."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 36,
+    "title": "As the Mist Lifts",
+    "level": "Stretch",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Tern",
+        "times": [
+          null,
+          "7:32"
+        ]
+      },
+      {
+        "boat": "Siskin",
+        "times": [
+          null,
+          "7:33"
+        ]
+      },
+      {
+        "boat": "Fox",
+        "times": [
+          null,
+          "7:21"
+        ]
+      },
+      {
+        "boat": "Robin",
+        "times": [
+          null,
+          "7:18"
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          null,
+          "7:42"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Comet and the Fox and you get 42 minutes.",
+        "boat": "Comet",
+        "other": "Fox",
+        "type": "sum",
+        "minutes": 42
+      },
+      {
+        "text": "Add the trip times for the Siskin and the Robin and you get 23 minutes.",
+        "boat": "Siskin",
+        "other": "Robin",
+        "type": "sum",
+        "minutes": 23
+      },
+      {
+        "text": "The Robin passed Stone Bridge 10 minutes before the Tern.",
+        "boat": "Robin",
+        "other": "Tern",
+        "type": "gap",
+        "minutes": -10
+      },
+      {
+        "text": "The Fox passed Stone Bridge 21 minutes before the Siskin.",
+        "boat": "Fox",
+        "other": "Siskin",
+        "type": "gap",
+        "minutes": -21
+      },
+      {
+        "text": "The Tern spent 10 minutes moving and 6 minutes tied up at Mooring Steps.",
+        "boat": "Tern",
+        "other": null,
+        "type": "elapsed",
+        "moving": 10,
+        "stop": 6
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Tern",
+      "Siskin",
+      "Fox",
+      "Robin",
+      "Comet"
+    ],
+    "answer": "Fox",
+    "hint": "Start with clue 5. Count the time tied up as well as the time moving. Subtract the trip time from the Tern’s 7:32 entry.",
+    "feedback": {
+      "Tern": "Clue 5 puts the Tern at Stone Bridge at 7:16. Another boat passed the bridge at 7:01, 15 minutes earlier.",
+      "Robin": "Clue 3 puts the Robin at Stone Bridge at 7:06. Another boat passed the bridge at 7:01, 5 minutes earlier.",
+      "Siskin": "Clue 2 puts the Siskin at Stone Bridge at 7:22. Another boat passed the bridge at 7:01, 21 minutes earlier.",
+      "Comet": "Clue 1 puts the Comet at Stone Bridge at 7:20. Another boat passed the bridge at 7:01, 19 minutes earlier."
+    },
+    "explanation": "The Fox passed Stone Bridge at 7:01, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Tern",
+        "times": [
+          "7:16",
+          "7:32"
+        ]
+      },
+      {
+        "boat": "Siskin",
+        "times": [
+          "7:22",
+          "7:33"
+        ]
+      },
+      {
+        "boat": "Fox",
+        "times": [
+          "7:01",
+          "7:21"
+        ]
+      },
+      {
+        "boat": "Robin",
+        "times": [
+          "7:06",
+          "7:18"
+        ]
+      },
+      {
+        "boat": "Comet",
+        "times": [
+          "7:20",
+          "7:42"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Tern",
+        "clue": 5,
+        "reason": "10 + 6 = 16 minutes. 7:32 − 16 min = 7:16."
+      },
+      {
+        "boat": "Robin",
+        "clue": 3,
+        "reason": "7:16 − 10 min = 7:06."
+      },
+      {
+        "boat": "Siskin",
+        "clue": 2,
+        "reason": "23 − 12 = 11 minutes. 7:33 − 11 min = 7:22."
+      },
+      {
+        "boat": "Fox",
+        "clue": 4,
+        "reason": "7:22 − 21 min = 7:01."
+      },
+      {
+        "boat": "Comet",
+        "clue": 1,
+        "reason": "42 − 20 = 22 minutes. 7:42 − 22 min = 7:20."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 37,
+    "title": "Supper by the River",
+    "level": "Stretch",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Rye",
+        "times": [
+          "7:08",
+          null
+        ]
+      },
+      {
+        "boat": "Finch",
+        "times": [
+          "7:03",
+          null
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          "7:19",
+          null
+        ]
+      },
+      {
+        "boat": "Jade",
+        "times": [
+          null,
+          "7:30"
+        ]
+      },
+      {
+        "boat": "Fox",
+        "times": [
+          null,
+          "7:19"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Finch and the Fox and you get 41 minutes.",
+        "boat": "Finch",
+        "other": "Fox",
+        "type": "sum",
+        "minutes": 41
+      },
+      {
+        "text": "The Jade took 1 minute longer than the Finch to travel between the posts.",
+        "boat": "Jade",
+        "other": "Finch",
+        "type": "difference",
+        "minutes": 1
+      },
+      {
+        "text": "The Gull spent 11 minutes moving and 5 minutes tied up at Mooring Steps.",
+        "boat": "Gull",
+        "other": null,
+        "type": "elapsed",
+        "moving": 11,
+        "stop": 5
+      },
+      {
+        "text": "Add the trip times for the Rye and the Gull and you get 37 minutes.",
+        "boat": "Rye",
+        "other": "Gull",
+        "type": "sum",
+        "minutes": 37
+      },
+      {
+        "text": "The Fox took 2 minutes longer than the Rye to travel between the posts.",
+        "boat": "Fox",
+        "other": "Rye",
+        "type": "difference",
+        "minutes": 2
+      }
+    ],
+    "question": "When did the Jade pass Stone Bridge?",
+    "target": {
+      "boat": "Jade",
+      "column": 0
+    },
+    "options": [
+      "7:04",
+      "7:05",
+      "7:11",
+      "7:17"
+    ],
+    "answer": "7:11",
+    "hint": "Start with clue 3. Count the time tied up as well as the time moving. Add the trip time to the Gull’s 7:19 entry.",
+    "feedback": {
+      "7:05": "The 7:30 entry at Ferry Bell would give the Jade a 25-minute trip. Compare that with the Finch’s 18 minutes. The difference doesn’t fit clue 2.",
+      "7:04": "The 7:30 entry at Ferry Bell would give the Jade a 26-minute trip. Compare that with the Finch’s 18 minutes. The difference doesn’t fit clue 2.",
+      "7:17": "The 7:30 entry at Ferry Bell would give the Jade a 13-minute trip. Compare that with the Finch’s 18 minutes. The difference doesn’t fit clue 2."
+    },
+    "explanation": "The Jade passed Stone Bridge at 7:11.",
+    "solution": [
+      {
+        "boat": "Rye",
+        "times": [
+          "7:08",
+          "7:29"
+        ]
+      },
+      {
+        "boat": "Finch",
+        "times": [
+          "7:03",
+          "7:21"
+        ]
+      },
+      {
+        "boat": "Gull",
+        "times": [
+          "7:19",
+          "7:35"
+        ]
+      },
+      {
+        "boat": "Jade",
+        "times": [
+          "7:11",
+          "7:30"
+        ]
+      },
+      {
+        "boat": "Fox",
+        "times": [
+          "6:56",
+          "7:19"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Gull",
+        "clue": 3,
+        "reason": "11 + 5 = 16 minutes. 7:19 + 16 min = 7:35."
+      },
+      {
+        "boat": "Rye",
+        "clue": 4,
+        "reason": "37 − 16 = 21 minutes. 7:08 + 21 min = 7:29."
+      },
+      {
+        "boat": "Fox",
+        "clue": 5,
+        "reason": "21 + 2 = 23 minutes. 7:19 − 23 min = 6:56."
+      },
+      {
+        "boat": "Finch",
+        "clue": 1,
+        "reason": "41 − 23 = 18 minutes. 7:03 + 18 min = 7:21."
+      },
+      {
+        "boat": "Jade",
+        "clue": 2,
+        "reason": "18 + 1 = 19 minutes. 7:30 − 19 min = 7:11."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 38,
+    "title": "Three Stars Overhead",
+    "level": "Stretch",
+    "posts": [
+      "Mooring Steps",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Elm",
+        "times": [
+          null,
+          "6:47"
+        ]
+      },
+      {
+        "boat": "Robin",
+        "times": [
+          null,
+          "6:55"
+        ]
+      },
+      {
+        "boat": "Thistle",
+        "times": [
+          null,
+          "6:30"
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "6:31",
+          null
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          null,
+          "6:43"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Robin and the Kite and you get 26 minutes.",
+        "boat": "Robin",
+        "other": "Kite",
+        "type": "sum",
+        "minutes": 26
+      },
+      {
+        "text": "The Kite reached Mooring Steps 9 minutes after the Thistle.",
+        "boat": "Kite",
+        "other": "Thistle",
+        "type": "gap",
+        "minutes": 9
+      },
+      {
+        "text": "Add the trip times for the Nutmeg and the Elm and you get 19 minutes.",
+        "boat": "Nutmeg",
+        "other": "Elm",
+        "type": "sum",
+        "minutes": 19
+      },
+      {
+        "text": "The Elm reached Mooring Steps 8 minutes before the Robin.",
+        "boat": "Elm",
+        "other": "Robin",
+        "type": "gap",
+        "minutes": -8
+      },
+      {
+        "text": "The Thistle spent 4 minutes moving and 6 minutes tied up at Mooring Steps.",
+        "boat": "Thistle",
+        "other": null,
+        "type": "elapsed",
+        "moving": 4,
+        "stop": 6
+      }
+    ],
+    "question": "When did the Nutmeg pass Ferry Bell?",
+    "target": {
+      "boat": "Nutmeg",
+      "column": 1
+    },
+    "options": [
+      "6:36",
+      "6:38",
+      "6:39",
+      "6:41"
+    ],
+    "answer": "6:38",
+    "hint": "Start with clue 5. Count the time tied up as well as the time moving. Subtract the trip time from the Thistle’s 6:30 entry.",
+    "feedback": {
+      "6:36": "The 6:31 entry at Mooring Steps would give the Nutmeg a 5-minute trip. With the Elm’s 12 minutes, that adds up to 17, but clue 3 requires 19.",
+      "6:39": "The 6:31 entry at Mooring Steps would give the Nutmeg a 8-minute trip. With the Elm’s 12 minutes, that adds up to 20, but clue 3 requires 19.",
+      "6:41": "The 6:31 entry at Mooring Steps would give the Nutmeg a 10-minute trip. With the Elm’s 12 minutes, that adds up to 22, but clue 3 requires 19."
+    },
+    "explanation": "The Nutmeg passed Ferry Bell at 6:38.",
+    "solution": [
+      {
+        "boat": "Elm",
+        "times": [
+          "6:35",
+          "6:47"
+        ]
+      },
+      {
+        "boat": "Robin",
+        "times": [
+          "6:43",
+          "6:55"
+        ]
+      },
+      {
+        "boat": "Thistle",
+        "times": [
+          "6:20",
+          "6:30"
+        ]
+      },
+      {
+        "boat": "Nutmeg",
+        "times": [
+          "6:31",
+          "6:38"
+        ]
+      },
+      {
+        "boat": "Kite",
+        "times": [
+          "6:29",
+          "6:43"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Thistle",
+        "clue": 5,
+        "reason": "4 + 6 = 10 minutes. 6:30 − 10 min = 6:20."
+      },
+      {
+        "boat": "Kite",
+        "clue": 2,
+        "reason": "6:20 + 9 min = 6:29."
+      },
+      {
+        "boat": "Robin",
+        "clue": 1,
+        "reason": "26 − 14 = 12 minutes. 6:55 − 12 min = 6:43."
+      },
+      {
+        "boat": "Elm",
+        "clue": 4,
+        "reason": "6:43 − 8 min = 6:35."
+      },
+      {
+        "boat": "Nutmeg",
+        "clue": 3,
+        "reason": "19 − 12 = 7 minutes. 6:31 + 7 min = 6:38."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 39,
+    "title": "The Quiet Reach",
+    "level": "Stretch",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Flame",
+        "times": [
+          null,
+          "7:54"
+        ]
+      },
+      {
+        "boat": "Fox",
+        "times": [
+          null,
+          "7:59"
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          null,
+          "8:09"
+        ]
+      },
+      {
+        "boat": "Kiwi",
+        "times": [
+          null,
+          "7:40"
+        ]
+      },
+      {
+        "boat": "Robin",
+        "times": [
+          null,
+          "7:47"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Flame and the Robin and you get 36 minutes.",
+        "boat": "Flame",
+        "other": "Robin",
+        "type": "sum",
+        "minutes": 36
+      },
+      {
+        "text": "The Tern passed Stone Bridge 2 minutes after the Fox.",
+        "boat": "Tern",
+        "other": "Fox",
+        "type": "gap",
+        "minutes": 2
+      },
+      {
+        "text": "The Fox took 1 minute less than the Flame to travel between the posts.",
+        "boat": "Fox",
+        "other": "Flame",
+        "type": "difference",
+        "minutes": -1
+      },
+      {
+        "text": "The Robin spent 13 minutes moving and 8 minutes tied up at Mooring Steps.",
+        "boat": "Robin",
+        "other": null,
+        "type": "elapsed",
+        "moving": 13,
+        "stop": 8
+      },
+      {
+        "text": "The Kiwi took 10 minutes less than the Tern to travel between the posts.",
+        "boat": "Kiwi",
+        "other": "Tern",
+        "type": "difference",
+        "minutes": -10
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Flame",
+      "Fox",
+      "Tern",
+      "Kiwi",
+      "Robin"
+    ],
+    "answer": "Robin",
+    "hint": "Start with clue 4. Count the time tied up as well as the time moving. Subtract the trip time from the Robin’s 7:47 entry.",
+    "feedback": {
+      "Flame": "Clue 1 puts the Flame at Stone Bridge at 7:39. Another boat passed the bridge at 7:26, 13 minutes earlier.",
+      "Fox": "Clue 3 puts the Fox at Stone Bridge at 7:45. Another boat passed the bridge at 7:26, 19 minutes earlier.",
+      "Tern": "Clue 2 puts the Tern at Stone Bridge at 7:47. Another boat passed the bridge at 7:26, 21 minutes earlier.",
+      "Kiwi": "Clue 5 puts the Kiwi at Stone Bridge at 7:28. Another boat passed the bridge at 7:26, 2 minutes earlier."
+    },
+    "explanation": "The Robin passed Stone Bridge at 7:26, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Flame",
+        "times": [
+          "7:39",
+          "7:54"
+        ]
+      },
+      {
+        "boat": "Fox",
+        "times": [
+          "7:45",
+          "7:59"
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          "7:47",
+          "8:09"
+        ]
+      },
+      {
+        "boat": "Kiwi",
+        "times": [
+          "7:28",
+          "7:40"
+        ]
+      },
+      {
+        "boat": "Robin",
+        "times": [
+          "7:26",
+          "7:47"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Robin",
+        "clue": 4,
+        "reason": "13 + 8 = 21 minutes. 7:47 − 21 min = 7:26."
+      },
+      {
+        "boat": "Flame",
+        "clue": 1,
+        "reason": "36 − 21 = 15 minutes. 7:54 − 15 min = 7:39."
+      },
+      {
+        "boat": "Fox",
+        "clue": 3,
+        "reason": "15 − 1 = 14 minutes. 7:59 − 14 min = 7:45."
+      },
+      {
+        "boat": "Tern",
+        "clue": 2,
+        "reason": "7:45 + 2 min = 7:47."
+      },
+      {
+        "boat": "Kiwi",
+        "clue": 5,
+        "reason": "22 − 10 = 12 minutes. 7:40 − 12 min = 7:28."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  },
+  {
+    "id": 40,
+    "title": "One Last Crossing",
+    "level": "Stretch",
+    "posts": [
+      "Stone Bridge",
+      "Ferry Bell"
+    ],
+    "includes_stop": true,
+    "table": [
+      {
+        "boat": "Robin",
+        "times": [
+          null,
+          "7:47"
+        ]
+      },
+      {
+        "boat": "Lily",
+        "times": [
+          null,
+          "7:39"
+        ]
+      },
+      {
+        "boat": "Cork",
+        "times": [
+          null,
+          "8:01"
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          null,
+          "7:42"
+        ]
+      },
+      {
+        "boat": "Ivy",
+        "times": [
+          null,
+          "7:38"
+        ]
+      }
+    ],
+    "clues": [
+      {
+        "text": "Add the trip times for the Tern and the Ivy and you get 30 minutes.",
+        "boat": "Tern",
+        "other": "Ivy",
+        "type": "sum",
+        "minutes": 30
+      },
+      {
+        "text": "The Robin passed Stone Bridge 11 minutes after the Lily.",
+        "boat": "Robin",
+        "other": "Lily",
+        "type": "gap",
+        "minutes": 11
+      },
+      {
+        "text": "Add the trip times for the Cork and the Robin and you get 36 minutes.",
+        "boat": "Cork",
+        "other": "Robin",
+        "type": "sum",
+        "minutes": 36
+      },
+      {
+        "text": "The Ivy took 8 minutes less than the Cork to travel between the posts.",
+        "boat": "Ivy",
+        "other": "Cork",
+        "type": "difference",
+        "minutes": -8
+      },
+      {
+        "text": "The Lily spent 16 minutes moving and 3 minutes tied up at Mooring Steps.",
+        "boat": "Lily",
+        "other": null,
+        "type": "elapsed",
+        "moving": 16,
+        "stop": 3
+      }
+    ],
+    "question": "Which boat passed Stone Bridge first?",
+    "target": null,
+    "options": [
+      "Robin",
+      "Lily",
+      "Cork",
+      "Tern",
+      "Ivy"
+    ],
+    "answer": "Lily",
+    "hint": "Start with clue 5. Count the time tied up as well as the time moving. Subtract the trip time from the Lily’s 7:39 entry.",
+    "feedback": {
+      "Robin": "Clue 2 puts the Robin at Stone Bridge at 7:31. Another boat passed the bridge at 7:20, 11 minutes earlier.",
+      "Cork": "Clue 3 puts the Cork at Stone Bridge at 7:41. Another boat passed the bridge at 7:20, 21 minutes earlier.",
+      "Ivy": "Clue 4 puts the Ivy at Stone Bridge at 7:26. Another boat passed the bridge at 7:20, 6 minutes earlier.",
+      "Tern": "Clue 1 puts the Tern at Stone Bridge at 7:24. Another boat passed the bridge at 7:20, 4 minutes earlier."
+    },
+    "explanation": "The Lily passed Stone Bridge at 7:20, the earliest crossing.",
+    "solution": [
+      {
+        "boat": "Robin",
+        "times": [
+          "7:31",
+          "7:47"
+        ]
+      },
+      {
+        "boat": "Lily",
+        "times": [
+          "7:20",
+          "7:39"
+        ]
+      },
+      {
+        "boat": "Cork",
+        "times": [
+          "7:41",
+          "8:01"
+        ]
+      },
+      {
+        "boat": "Tern",
+        "times": [
+          "7:24",
+          "7:42"
+        ]
+      },
+      {
+        "boat": "Ivy",
+        "times": [
+          "7:26",
+          "7:38"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "boat": "Lily",
+        "clue": 5,
+        "reason": "16 + 3 = 19 minutes. 7:39 − 19 min = 7:20."
+      },
+      {
+        "boat": "Robin",
+        "clue": 2,
+        "reason": "7:20 + 11 min = 7:31."
+      },
+      {
+        "boat": "Cork",
+        "clue": 3,
+        "reason": "36 − 16 = 20 minutes. 8:01 − 20 min = 7:41."
+      },
+      {
+        "boat": "Ivy",
+        "clue": 4,
+        "reason": "20 − 8 = 12 minutes. 7:38 − 12 min = 7:26."
+      },
+      {
+        "boat": "Tern",
+        "clue": 1,
+        "reason": "30 − 12 = 18 minutes. 7:42 − 18 min = 7:24."
+      }
+    ],
+    "verification": {
+      "solutions": 1,
+      "clock_minutes_examined": 3600,
+      "indispensable_clues": 5
+    }
+  }
+]
