@@ -1,0 +1,3582 @@
+[
+  {
+    "id": 1,
+    "level": "Gentle",
+    "title": "The Carpenter’s Cushions",
+    "story": "A carpenter brings in a sketch for the cushions on his new window seat.",
+    "bolts": [
+      {
+        "name": "Flax Linen",
+        "stock": 15,
+        "keep": 1
+      },
+      {
+        "name": "Pine Stripe",
+        "stock": 13,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      10,
+      3,
+      11
+    ],
+    "rules": [
+      {
+        "kind": "apart",
+        "a": 2,
+        "b": 1,
+        "text": "Cut the 11-yard and 3-yard orders from different bolts."
+      }
+    ],
+    "solution": [
+      0,
+      0,
+      1
+    ],
+    "remainders": [
+      2,
+      2
+    ],
+    "conditions": 3,
+    "possibilities": 8,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Flax Linen",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 13,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Pine Stripe",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Gentle",
+    "title": "Market Day",
+    "story": "The pear stand needs a new awning before the Sunday crowd arrives.",
+    "bolts": [
+      {
+        "name": "Sky Cotton",
+        "stock": 17,
+        "keep": 2
+      },
+      {
+        "name": "Peach Dot",
+        "stock": 5,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      2,
+      12,
+      3
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 2,
+        "b": 1,
+        "text": "Use one bolt for both the 3-yard and 12-yard orders."
+      }
+    ],
+    "solution": [
+      1,
+      0,
+      0
+    ],
+    "remainders": [
+      2,
+      3
+    ],
+    "conditions": 3,
+    "possibilities": 8,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Sky Cotton",
+        "orders": [
+          "B",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 15,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Peach Dot",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 2,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "level": "Gentle",
+    "title": "A Box of Bows",
+    "story": "The florist wants enough fabric to tie a bow on every porch rail.",
+    "bolts": [
+      {
+        "name": "Elm Stripe",
+        "stock": 5,
+        "keep": 2
+      },
+      {
+        "name": "Sage Twill",
+        "stock": 19,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      3,
+      13,
+      2
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 0,
+        "a": 0,
+        "text": "Use a bolt other than Elm Stripe for the 3-yard order."
+      }
+    ],
+    "solution": [
+      1,
+      1,
+      0
+    ],
+    "remainders": [
+      3,
+      3
+    ],
+    "conditions": 3,
+    "possibilities": 8,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Elm Stripe",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 2,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Sage Twill",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 16,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "level": "Gentle",
+    "title": "Bluebird Café",
+    "story": "The café owner brings a bent spoon to show the shade of silver she likes.",
+    "bolts": [
+      {
+        "name": "Rose Twill",
+        "stock": 21,
+        "keep": 1
+      },
+      {
+        "name": "Sky Cotton",
+        "stock": 13,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      10,
+      9,
+      11
+    ],
+    "rules": [
+      {
+        "kind": "apart",
+        "a": 2,
+        "b": 1,
+        "text": "Use different bolts for the 11-yard and 9-yard orders."
+      }
+    ],
+    "solution": [
+      0,
+      0,
+      1
+    ],
+    "remainders": [
+      2,
+      2
+    ],
+    "conditions": 3,
+    "possibilities": 8,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Rose Twill",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 19,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Sky Cotton",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "level": "Gentle",
+    "title": "A Swing in Stripes",
+    "story": "Two striped cushions have worn thin in exactly the same spot.",
+    "bolts": [
+      {
+        "name": "Plum Check",
+        "stock": 14,
+        "keep": 1
+      },
+      {
+        "name": "Aster Plaid",
+        "stock": 13,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      11,
+      10,
+      2
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 1,
+        "a": 1,
+        "text": "Skip Aster Plaid when you fill the 10-yard order."
+      }
+    ],
+    "solution": [
+      1,
+      0,
+      0
+    ],
+    "remainders": [
+      2,
+      2
+    ],
+    "conditions": 3,
+    "possibilities": 8,
+    "capacity_fits": 3,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Plum Check",
+        "orders": [
+          "B",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 12,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Aster Plaid",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "level": "Gentle",
+    "title": "The Little Theater",
+    "story": "A gold paper star falls out of the costume director’s envelope.",
+    "bolts": [
+      {
+        "name": "Ivory Lawn",
+        "stock": 5,
+        "keep": 2
+      },
+      {
+        "name": "Bay Twill",
+        "stock": 16,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      11,
+      2,
+      3
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 2,
+        "b": 0,
+        "text": "Use one bolt for both the 3-yard and 11-yard orders."
+      }
+    ],
+    "solution": [
+      1,
+      0,
+      1
+    ],
+    "remainders": [
+      3,
+      2
+    ],
+    "conditions": 3,
+    "possibilities": 8,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Ivory Lawn",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 2,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Bay Twill",
+        "orders": [
+          "A",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 14,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "level": "Gentle",
+    "title": "Tea at Four",
+    "story": "The hotel is bringing back afternoon tea in the garden room.",
+    "bolts": [
+      {
+        "name": "Moss Denim",
+        "stock": 16,
+        "keep": 2
+      },
+      {
+        "name": "Indigo Dot",
+        "stock": 15,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      3,
+      9,
+      13
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 0,
+        "a": 1,
+        "text": "Use a bolt other than Moss Denim for the 9-yard order."
+      }
+    ],
+    "solution": [
+      1,
+      1,
+      0
+    ],
+    "remainders": [
+      3,
+      3
+    ],
+    "conditions": 3,
+    "possibilities": 8,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Moss Denim",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 13,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Indigo Dot",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 12,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "level": "Gentle",
+    "title": "A Wedding Tent",
+    "story": "The bride plans to drape the tent poles and leave the rafters bare.",
+    "bolts": [
+      {
+        "name": "Oat Linen",
+        "stock": 21,
+        "keep": 1
+      },
+      {
+        "name": "Clay Linen",
+        "stock": 13,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      11,
+      8,
+      10
+    ],
+    "rules": [
+      {
+        "kind": "apart",
+        "a": 2,
+        "b": 1,
+        "text": "Use different bolts for the 10-yard and 8-yard orders."
+      }
+    ],
+    "solution": [
+      0,
+      0,
+      1
+    ],
+    "remainders": [
+      2,
+      3
+    ],
+    "conditions": 3,
+    "possibilities": 8,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Oat Linen",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 19,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Clay Linen",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 10,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "level": "Gentle",
+    "title": "The West Window",
+    "story": "By noon the sun has found its way across all six library tables.",
+    "bolts": [
+      {
+        "name": "Birch Print",
+        "stock": 20,
+        "keep": 2
+      },
+      {
+        "name": "Elm Stripe",
+        "stock": 5,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      4,
+      13,
+      3
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 1,
+        "b": 0,
+        "text": "Cut the 13-yard and 4-yard orders from the same bolt."
+      }
+    ],
+    "solution": [
+      0,
+      0,
+      1
+    ],
+    "remainders": [
+      3,
+      2
+    ],
+    "conditions": 3,
+    "possibilities": 8,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Birch Print",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 17,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Elm Stripe",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 3,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "level": "Gentle",
+    "title": "A Day at the Fair",
+    "story": "The pie judges want a tablecloth long enough to hide the empty tins.",
+    "bolts": [
+      {
+        "name": "Peach Dot",
+        "stock": 15,
+        "keep": 2
+      },
+      {
+        "name": "Plum Check",
+        "stock": 21,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      7,
+      13,
+      5,
+      6
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 0,
+        "a": 1,
+        "text": "Keep the 13-yard order off Peach Dot."
+      },
+      {
+        "kind": "apart",
+        "a": 3,
+        "b": 1,
+        "text": "Use different bolts for the 6-yard and 13-yard orders."
+      }
+    ],
+    "solution": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "remainders": [
+      2,
+      3
+    ],
+    "conditions": 4,
+    "possibilities": 16,
+    "capacity_fits": 3,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Peach Dot",
+        "orders": [
+          "A",
+          "D"
+        ],
+        "pieces": 2,
+        "cut": 13,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Plum Check",
+        "orders": [
+          "B",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 18,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "level": "Gentle",
+    "title": "The Brass Band",
+    "story": "The band has picked out trims for its first parade in years.",
+    "bolts": [
+      {
+        "name": "Fern Check",
+        "stock": 14,
+        "keep": 2
+      },
+      {
+        "name": "Oat Linen",
+        "stock": 16,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      6,
+      3,
+      11,
+      5
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 0,
+        "a": 0,
+        "text": "Use a bolt other than Fern Check for the 6-yard order."
+      }
+    ],
+    "solution": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "remainders": [
+      3,
+      2
+    ],
+    "conditions": 3,
+    "possibilities": 16,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Fern Check",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Oat Linen",
+        "orders": [
+          "A",
+          "B",
+          "D"
+        ],
+        "pieces": 3,
+        "cut": 14,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "level": "Gentle",
+    "title": "A Long Lunch",
+    "story": "Two more leaves go into the oak table for the family reunion.",
+    "bolts": [
+      {
+        "name": "Birch Print",
+        "stock": 17,
+        "keep": 1
+      },
+      {
+        "name": "Fig Linen",
+        "stock": 17,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      10,
+      4,
+      2,
+      13
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 1,
+        "a": 2,
+        "text": "The 2-yard order cannot come from Fig Linen."
+      },
+      {
+        "kind": "apart",
+        "a": 2,
+        "b": 1,
+        "text": "Use different bolts for the 2-yard and 4-yard orders."
+      }
+    ],
+    "solution": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "remainders": [
+      2,
+      3
+    ],
+    "conditions": 4,
+    "possibilities": 16,
+    "capacity_fits": 3,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Birch Print",
+        "orders": [
+          "C",
+          "D"
+        ],
+        "pieces": 2,
+        "cut": 15,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Fig Linen",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 14,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "level": "Gentle",
+    "title": "Canvas for the Loft",
+    "story": "The canvas shop sends over a list of cuts for a fleet of toy boats.",
+    "bolts": [
+      {
+        "name": "Oat Linen",
+        "stock": 16,
+        "keep": 2
+      },
+      {
+        "name": "Gold Check",
+        "stock": 13,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      3,
+      11,
+      2,
+      8
+    ],
+    "rules": [
+      {
+        "kind": "apart",
+        "a": 2,
+        "b": 0,
+        "text": "Cut the 2-yard and 3-yard orders from different bolts."
+      },
+      {
+        "kind": "same",
+        "a": 3,
+        "b": 0,
+        "text": "Cut the 8-yard and 3-yard orders from the same bolt."
+      }
+    ],
+    "solution": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "remainders": [
+      3,
+      2
+    ],
+    "conditions": 4,
+    "possibilities": 16,
+    "capacity_fits": 3,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Oat Linen",
+        "orders": [
+          "B",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 13,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Gold Check",
+        "orders": [
+          "A",
+          "D"
+        ],
+        "pieces": 2,
+        "cut": 11,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "level": "Gentle",
+    "title": "The Blue Door",
+    "story": "A new tenant is making curtains for the shop across the street.",
+    "bolts": [
+      {
+        "name": "Rose Twill",
+        "stock": 18,
+        "keep": 2
+      },
+      {
+        "name": "Sage Twill",
+        "stock": 16,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      9,
+      3,
+      13,
+      4
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 3,
+        "b": 1,
+        "text": "Use one bolt for both the 4-yard and 3-yard orders."
+      }
+    ],
+    "solution": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "remainders": [
+      2,
+      3
+    ],
+    "conditions": 3,
+    "possibilities": 16,
+    "capacity_fits": 2,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Rose Twill",
+        "orders": [
+          "A",
+          "B",
+          "D"
+        ],
+        "pieces": 3,
+        "cut": 16,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Sage Twill",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 13,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "level": "Steady",
+    "title": "Ribbons for Every Brim",
+    "story": "The milliner has a whole row of straw hats waiting for their bands.",
+    "bolts": [
+      {
+        "name": "Flax Linen",
+        "stock": 22,
+        "keep": 3
+      },
+      {
+        "name": "Plum Check",
+        "stock": 15,
+        "keep": 1
+      },
+      {
+        "name": "Iris Linen",
+        "stock": 8,
+        "keep": 3
+      }
+    ],
+    "orders": [
+      11,
+      13,
+      5,
+      4
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 2,
+        "b": 1,
+        "text": "Cut the 5-yard and 13-yard orders from the same bolt."
+      }
+    ],
+    "solution": [
+      1,
+      0,
+      0,
+      2
+    ],
+    "remainders": [
+      4,
+      4,
+      4
+    ],
+    "conditions": 4,
+    "possibilities": 81,
+    "capacity_fits": 4,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Flax Linen",
+        "orders": [
+          "B",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 18,
+        "left": 4
+      },
+      {
+        "bolt": 2,
+        "name": "Plum Check",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Iris Linen",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 4,
+        "left": 4
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "level": "Steady",
+    "title": "Summer Stock",
+    "story": "This year the same yardage will dress a palace and a fishing boat.",
+    "bolts": [
+      {
+        "name": "Fog Cotton",
+        "stock": 14,
+        "keep": 3
+      },
+      {
+        "name": "Pine Stripe",
+        "stock": 22,
+        "keep": 1
+      },
+      {
+        "name": "Flax Linen",
+        "stock": 7,
+        "keep": 3
+      }
+    ],
+    "orders": [
+      4,
+      18,
+      2,
+      6
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 1,
+        "a": 2,
+        "text": "The 2-yard order cannot come from Pine Stripe."
+      },
+      {
+        "kind": "same",
+        "a": 3,
+        "b": 0,
+        "text": "Use one bolt for both the 6-yard and 4-yard orders."
+      }
+    ],
+    "solution": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "remainders": [
+      4,
+      4,
+      5
+    ],
+    "conditions": 5,
+    "possibilities": 81,
+    "capacity_fits": 4,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Fog Cotton",
+        "orders": [
+          "A",
+          "D"
+        ],
+        "pieces": 2,
+        "cut": 10,
+        "left": 4
+      },
+      {
+        "bolt": 2,
+        "name": "Pine Stripe",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 18,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Flax Linen",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 2,
+        "left": 5
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "level": "Steady",
+    "title": "The Odd Chair",
+    "story": "One extra chair turns up just as the dining room order comes in.",
+    "bolts": [
+      {
+        "name": "Fog Cotton",
+        "stock": 17,
+        "keep": 2
+      },
+      {
+        "name": "Corn Silk",
+        "stock": 10,
+        "keep": 3
+      },
+      {
+        "name": "Oak Plaid",
+        "stock": 4,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      12,
+      4,
+      2,
+      3
+    ],
+    "rules": [
+      {
+        "kind": "single",
+        "bolt": 1,
+        "text": "Cut at most one order from Corn Silk."
+      },
+      {
+        "kind": "exclude",
+        "bolt": 0,
+        "a": 3,
+        "text": "Skip Fog Cotton when you fill the 3-yard order."
+      }
+    ],
+    "solution": [
+      0,
+      1,
+      0,
+      2
+    ],
+    "remainders": [
+      3,
+      6,
+      1
+    ],
+    "conditions": 5,
+    "possibilities": 81,
+    "capacity_fits": 6,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Fog Cotton",
+        "orders": [
+          "A",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 14,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Corn Silk",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 4,
+        "left": 6
+      },
+      {
+        "bolt": 3,
+        "name": "Oak Plaid",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 3,
+        "left": 1
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "level": "Steady",
+    "title": "Room for Twelve",
+    "story": "The boardinghouse cook has measured every bench in the kitchen.",
+    "bolts": [
+      {
+        "name": "Birch Print",
+        "stock": 23,
+        "keep": 1
+      },
+      {
+        "name": "Indigo Dot",
+        "stock": 12,
+        "keep": 3
+      },
+      {
+        "name": "Flax Linen",
+        "stock": 14,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      19,
+      8,
+      2,
+      6
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 2,
+        "b": 1,
+        "text": "Use one bolt for both the 2-yard and 8-yard orders."
+      }
+    ],
+    "solution": [
+      0,
+      2,
+      2,
+      1
+    ],
+    "remainders": [
+      4,
+      6,
+      4
+    ],
+    "conditions": 4,
+    "possibilities": 81,
+    "capacity_fits": 5,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Birch Print",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 19,
+        "left": 4
+      },
+      {
+        "bolt": 2,
+        "name": "Indigo Dot",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 6,
+        "left": 6
+      },
+      {
+        "bolt": 3,
+        "name": "Flax Linen",
+        "orders": [
+          "B",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 10,
+        "left": 4
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "level": "Steady",
+    "title": "An April Shower",
+    "story": "Rain taps on the glass as the gardener lays out a plan for a canopy.",
+    "bolts": [
+      {
+        "name": "Rust Check",
+        "stock": 11,
+        "keep": 2
+      },
+      {
+        "name": "Ink Stripe",
+        "stock": 11,
+        "keep": 3
+      },
+      {
+        "name": "Fern Check",
+        "stock": 24,
+        "keep": 3
+      }
+    ],
+    "orders": [
+      19,
+      3,
+      4,
+      5
+    ],
+    "rules": [
+      {
+        "kind": "single",
+        "bolt": 1,
+        "text": "Cut at most one order from Ink Stripe."
+      },
+      {
+        "kind": "exclude",
+        "bolt": 0,
+        "a": 3,
+        "text": "Use a bolt other than Rust Check for the 5-yard order."
+      }
+    ],
+    "solution": [
+      2,
+      0,
+      0,
+      1
+    ],
+    "remainders": [
+      4,
+      6,
+      5
+    ],
+    "conditions": 5,
+    "possibilities": 81,
+    "capacity_fits": 5,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Rust Check",
+        "orders": [
+          "B",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 7,
+        "left": 4
+      },
+      {
+        "bolt": 2,
+        "name": "Ink Stripe",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 5,
+        "left": 6
+      },
+      {
+        "bolt": 3,
+        "name": "Fern Check",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 19,
+        "left": 5
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "level": "Steady",
+    "title": "The Paint Box",
+    "story": "A class of young artists is about to get its first set of smocks.",
+    "bolts": [
+      {
+        "name": "Peach Dot",
+        "stock": 6,
+        "keep": 3
+      },
+      {
+        "name": "Corn Silk",
+        "stock": 30,
+        "keep": 3
+      },
+      {
+        "name": "Honey Twill",
+        "stock": 12,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      14,
+      11,
+      2,
+      10
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 1,
+        "b": 0,
+        "text": "Use one bolt for both the 11-yard and 14-yard orders."
+      },
+      {
+        "kind": "apart",
+        "a": 2,
+        "b": 0,
+        "text": "Use different bolts for the 2-yard and 14-yard orders."
+      }
+    ],
+    "solution": [
+      1,
+      1,
+      0,
+      2
+    ],
+    "remainders": [
+      4,
+      5,
+      2
+    ],
+    "conditions": 5,
+    "possibilities": 81,
+    "capacity_fits": 4,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Peach Dot",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 2,
+        "left": 4
+      },
+      {
+        "bolt": 2,
+        "name": "Corn Silk",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 25,
+        "left": 5
+      },
+      {
+        "bolt": 3,
+        "name": "Honey Twill",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 10,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "level": "Steady",
+    "title": "The Ticket Booth",
+    "story": "A volunteer wants a cheerful skirt around the old folding table.",
+    "bolts": [
+      {
+        "name": "Clay Linen",
+        "stock": 12,
+        "keep": 2
+      },
+      {
+        "name": "Pear Twill",
+        "stock": 16,
+        "keep": 1
+      },
+      {
+        "name": "Pine Stripe",
+        "stock": 17,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      7,
+      15,
+      9,
+      3
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 1,
+        "a": 3,
+        "text": "Skip Pear Twill when you fill the 3-yard order."
+      },
+      {
+        "kind": "apart",
+        "a": 3,
+        "b": 0,
+        "text": "Cut the 3-yard and 7-yard orders from different bolts."
+      }
+    ],
+    "solution": [
+      0,
+      1,
+      2,
+      2
+    ],
+    "remainders": [
+      5,
+      1,
+      5
+    ],
+    "conditions": 5,
+    "possibilities": 81,
+    "capacity_fits": 6,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Clay Linen",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 7,
+        "left": 5
+      },
+      {
+        "bolt": 2,
+        "name": "Pear Twill",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 15,
+        "left": 1
+      },
+      {
+        "bolt": 3,
+        "name": "Pine Stripe",
+        "orders": [
+          "C",
+          "D"
+        ],
+        "pieces": 2,
+        "cut": 12,
+        "left": 5
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "level": "Steady",
+    "title": "The Quilting Bee",
+    "story": "The guild brings in a tin of scraps and a list of backing fabrics.",
+    "bolts": [
+      {
+        "name": "Berry Dot",
+        "stock": 9,
+        "keep": 2
+      },
+      {
+        "name": "Fig Linen",
+        "stock": 8,
+        "keep": 2
+      },
+      {
+        "name": "Ink Stripe",
+        "stock": 25,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      6,
+      16,
+      7,
+      4
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 1,
+        "b": 0,
+        "text": "Use one bolt for both the 16-yard and 6-yard orders."
+      }
+    ],
+    "solution": [
+      2,
+      2,
+      0,
+      1
+    ],
+    "remainders": [
+      2,
+      4,
+      3
+    ],
+    "conditions": 4,
+    "possibilities": 81,
+    "capacity_fits": 4,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Berry Dot",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 7,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Fig Linen",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 4,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Ink Stripe",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 22,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "level": "Steady",
+    "title": "A Quiet Car",
+    "story": "The rail museum is putting curtains back in the sleeper car.",
+    "bolts": [
+      {
+        "name": "Fog Cotton",
+        "stock": 18,
+        "keep": 1
+      },
+      {
+        "name": "Peach Dot",
+        "stock": 9,
+        "keep": 1
+      },
+      {
+        "name": "Berry Dot",
+        "stock": 19,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      11,
+      15,
+      5,
+      4
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 0,
+        "a": 0,
+        "text": "Use a bolt other than Fog Cotton for the 11-yard order."
+      },
+      {
+        "kind": "apart",
+        "a": 2,
+        "b": 0,
+        "text": "Cut the 5-yard and 11-yard orders from different bolts."
+      }
+    ],
+    "solution": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "remainders": [
+      3,
+      4,
+      4
+    ],
+    "conditions": 5,
+    "possibilities": 81,
+    "capacity_fits": 4,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Fog Cotton",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 15,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Peach Dot",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 5,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Berry Dot",
+        "orders": [
+          "A",
+          "D"
+        ],
+        "pieces": 2,
+        "cut": 15,
+        "left": 4
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "level": "Steady",
+    "title": "Two Bay Windows",
+    "story": "A patternmaker unfolds a paper tracing as wide as the counter.",
+    "bolts": [
+      {
+        "name": "Lake Blue",
+        "stock": 19,
+        "keep": 1
+      },
+      {
+        "name": "Peach Dot",
+        "stock": 12,
+        "keep": 1
+      },
+      {
+        "name": "Birch Print",
+        "stock": 25,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      18,
+      9,
+      2,
+      8,
+      11
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 2,
+        "a": 2,
+        "text": "The 2-yard order cannot come from Birch Print."
+      },
+      {
+        "kind": "apart",
+        "a": 4,
+        "b": 3,
+        "text": "Use different bolts for the 11-yard and 8-yard orders."
+      }
+    ],
+    "solution": [
+      0,
+      2,
+      1,
+      1,
+      2
+    ],
+    "remainders": [
+      1,
+      2,
+      5
+    ],
+    "conditions": 5,
+    "possibilities": 243,
+    "capacity_fits": 6,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Lake Blue",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 18,
+        "left": 1
+      },
+      {
+        "bolt": 2,
+        "name": "Peach Dot",
+        "orders": [
+          "C",
+          "D"
+        ],
+        "pieces": 2,
+        "cut": 10,
+        "left": 2
+      },
+      {
+        "bolt": 3,
+        "name": "Birch Print",
+        "orders": [
+          "B",
+          "E"
+        ],
+        "pieces": 2,
+        "cut": 20,
+        "left": 5
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "level": "Steady",
+    "title": "The Flower Cart",
+    "story": "A wheelbarrow with a fresh coat of paint needs a bright new lining.",
+    "bolts": [
+      {
+        "name": "Indigo Dot",
+        "stock": 15,
+        "keep": 3
+      },
+      {
+        "name": "Sage Twill",
+        "stock": 30,
+        "keep": 1
+      },
+      {
+        "name": "Pear Twill",
+        "stock": 8,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      10,
+      13,
+      11,
+      3,
+      4
+    ],
+    "rules": [
+      {
+        "kind": "apart",
+        "a": 1,
+        "b": 0,
+        "text": "Cut the 13-yard and 10-yard orders from different bolts."
+      },
+      {
+        "kind": "same",
+        "a": 3,
+        "b": 1,
+        "text": "Cut the 3-yard and 13-yard orders from the same bolt."
+      }
+    ],
+    "solution": [
+      0,
+      1,
+      1,
+      1,
+      2
+    ],
+    "remainders": [
+      5,
+      3,
+      4
+    ],
+    "conditions": 5,
+    "possibilities": 243,
+    "capacity_fits": 4,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Indigo Dot",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 10,
+        "left": 5
+      },
+      {
+        "bolt": 2,
+        "name": "Sage Twill",
+        "orders": [
+          "B",
+          "C",
+          "D"
+        ],
+        "pieces": 3,
+        "cut": 27,
+        "left": 3
+      },
+      {
+        "bolt": 3,
+        "name": "Pear Twill",
+        "orders": [
+          "E"
+        ],
+        "pieces": 1,
+        "cut": 4,
+        "left": 4
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "level": "Steady",
+    "title": "The Cider Press",
+    "story": "The orchard sends in an order for aprons in time for apple season.",
+    "bolts": [
+      {
+        "name": "Indigo Dot",
+        "stock": 23,
+        "keep": 3
+      },
+      {
+        "name": "Gold Check",
+        "stock": 21,
+        "keep": 1
+      },
+      {
+        "name": "Rose Twill",
+        "stock": 17,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      14,
+      11,
+      6,
+      8,
+      9
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 2,
+        "b": 1,
+        "text": "Use one bolt for both the 6-yard and 11-yard orders."
+      },
+      {
+        "kind": "exclude",
+        "bolt": 0,
+        "a": 3,
+        "text": "Keep the 8-yard order off Indigo Dot."
+      }
+    ],
+    "solution": [
+      2,
+      0,
+      0,
+      1,
+      1
+    ],
+    "remainders": [
+      6,
+      4,
+      3
+    ],
+    "conditions": 5,
+    "possibilities": 243,
+    "capacity_fits": 16,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Indigo Dot",
+        "orders": [
+          "B",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 17,
+        "left": 6
+      },
+      {
+        "bolt": 2,
+        "name": "Gold Check",
+        "orders": [
+          "D",
+          "E"
+        ],
+        "pieces": 2,
+        "cut": 17,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Rose Twill",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 14,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "level": "Steady",
+    "title": "A Fresh Start",
+    "story": "A tailor is turning the old post office into a fitting room.",
+    "bolts": [
+      {
+        "name": "Plum Check",
+        "stock": 12,
+        "keep": 2
+      },
+      {
+        "name": "Sand Check",
+        "stock": 14,
+        "keep": 2
+      },
+      {
+        "name": "Rust Check",
+        "stock": 26,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      10,
+      5,
+      6,
+      9,
+      13
+    ],
+    "rules": [
+      {
+        "kind": "single",
+        "bolt": 1,
+        "text": "Cut at most one order from Sand Check."
+      },
+      {
+        "kind": "exclude",
+        "bolt": 1,
+        "a": 3,
+        "text": "Use a bolt other than Sand Check for the 9-yard order."
+      }
+    ],
+    "solution": [
+      1,
+      2,
+      2,
+      0,
+      2
+    ],
+    "remainders": [
+      3,
+      4,
+      2
+    ],
+    "conditions": 5,
+    "possibilities": 243,
+    "capacity_fits": 4,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Plum Check",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 9,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Sand Check",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 10,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Rust Check",
+        "orders": [
+          "B",
+          "C",
+          "E"
+        ],
+        "pieces": 3,
+        "cut": 24,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "level": "Steady",
+    "title": "The Bandstand",
+    "story": "The parks crew wants bunting all the way around the wooden rail.",
+    "bolts": [
+      {
+        "name": "Dove Gray",
+        "stock": 12,
+        "keep": 2
+      },
+      {
+        "name": "Pine Stripe",
+        "stock": 13,
+        "keep": 3
+      },
+      {
+        "name": "Bay Twill",
+        "stock": 29,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      15,
+      10,
+      9,
+      4,
+      8
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 1,
+        "a": 2,
+        "text": "The 9-yard order cannot come from Pine Stripe."
+      },
+      {
+        "kind": "apart",
+        "a": 2,
+        "b": 0,
+        "text": "Use different bolts for the 9-yard and 15-yard orders."
+      }
+    ],
+    "solution": [
+      2,
+      1,
+      0,
+      2,
+      2
+    ],
+    "remainders": [
+      3,
+      3,
+      2
+    ],
+    "conditions": 5,
+    "possibilities": 243,
+    "capacity_fits": 4,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Dove Gray",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 9,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Pine Stripe",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 10,
+        "left": 3
+      },
+      {
+        "bolt": 3,
+        "name": "Bay Twill",
+        "orders": [
+          "A",
+          "D",
+          "E"
+        ],
+        "pieces": 3,
+        "cut": 27,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "level": "Stretch",
+    "title": "Sunday Dinner",
+    "story": "Three generations are bringing their tables to the town hall.",
+    "bolts": [
+      {
+        "name": "Honey Twill",
+        "stock": 13,
+        "keep": 1
+      },
+      {
+        "name": "Rose Twill",
+        "stock": 19,
+        "keep": 2
+      },
+      {
+        "name": "Fern Check",
+        "stock": 16,
+        "keep": 2
+      },
+      {
+        "name": "Clay Linen",
+        "stock": 12,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      16,
+      3,
+      4,
+      11,
+      10
+    ],
+    "rules": [
+      {
+        "kind": "single",
+        "bolt": 2,
+        "text": "Cut at most one order from Fern Check."
+      },
+      {
+        "kind": "either",
+        "options": [
+          0,
+          1
+        ],
+        "a": 4,
+        "text": "Use Honey Twill or Rose Twill for the 10-yard order."
+      }
+    ],
+    "solution": [
+      1,
+      3,
+      3,
+      2,
+      0
+    ],
+    "remainders": [
+      3,
+      3,
+      5,
+      5
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 8,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Honey Twill",
+        "orders": [
+          "E"
+        ],
+        "pieces": 1,
+        "cut": 10,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Rose Twill",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 16,
+        "left": 3
+      },
+      {
+        "bolt": 3,
+        "name": "Fern Check",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 5
+      },
+      {
+        "bolt": 4,
+        "name": "Clay Linen",
+        "orders": [
+          "B",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 7,
+        "left": 5
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "level": "Stretch",
+    "title": "The Reading Nook",
+    "story": "An empty alcove is getting a daybed and a pile of soft pillows.",
+    "bolts": [
+      {
+        "name": "Pear Twill",
+        "stock": 13,
+        "keep": 2
+      },
+      {
+        "name": "Corn Silk",
+        "stock": 20,
+        "keep": 4
+      },
+      {
+        "name": "Plum Check",
+        "stock": 11,
+        "keep": 2
+      },
+      {
+        "name": "Iris Linen",
+        "stock": 15,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      8,
+      6,
+      2,
+      15,
+      11
+    ],
+    "rules": [
+      {
+        "kind": "either",
+        "options": [
+          1,
+          2
+        ],
+        "a": 1,
+        "text": "Use Corn Silk or Plum Check for the 6-yard order."
+      },
+      {
+        "kind": "same",
+        "a": 4,
+        "b": 2,
+        "text": "Use one bolt for both the 11-yard and 2-yard orders."
+      }
+    ],
+    "solution": [
+      0,
+      2,
+      3,
+      1,
+      3
+    ],
+    "remainders": [
+      5,
+      5,
+      5,
+      2
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 8,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Pear Twill",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 8,
+        "left": 5
+      },
+      {
+        "bolt": 2,
+        "name": "Corn Silk",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 15,
+        "left": 5
+      },
+      {
+        "bolt": 3,
+        "name": "Plum Check",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 6,
+        "left": 5
+      },
+      {
+        "bolt": 4,
+        "name": "Iris Linen",
+        "orders": [
+          "C",
+          "E"
+        ],
+        "pieces": 2,
+        "cut": 13,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "level": "Stretch",
+    "title": "A Winter Display",
+    "story": "The shop next door is building a snowy hillside in its window.",
+    "bolts": [
+      {
+        "name": "Rust Check",
+        "stock": 21,
+        "keep": 2
+      },
+      {
+        "name": "Fog Cotton",
+        "stock": 7,
+        "keep": 2
+      },
+      {
+        "name": "Clay Linen",
+        "stock": 9,
+        "keep": 3
+      },
+      {
+        "name": "Plum Check",
+        "stock": 18,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      5,
+      9,
+      3,
+      4,
+      19
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 1,
+        "b": 0,
+        "text": "Cut the 9-yard and 5-yard orders from the same bolt."
+      },
+      {
+        "kind": "either",
+        "options": [
+          2,
+          3
+        ],
+        "a": 3,
+        "text": "Use Clay Linen or Plum Check for the 4-yard order."
+      }
+    ],
+    "solution": [
+      3,
+      3,
+      1,
+      2,
+      0
+    ],
+    "remainders": [
+      2,
+      4,
+      5,
+      4
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 8,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Rust Check",
+        "orders": [
+          "E"
+        ],
+        "pieces": 1,
+        "cut": 19,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Fog Cotton",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 3,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Clay Linen",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 4,
+        "left": 5
+      },
+      {
+        "bolt": 4,
+        "name": "Plum Check",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 14,
+        "left": 4
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "level": "Stretch",
+    "title": "Behind the Scenes",
+    "story": "A stagehand draws a row of dressing rooms on a brown paper bag.",
+    "bolts": [
+      {
+        "name": "Rose Twill",
+        "stock": 16,
+        "keep": 4
+      },
+      {
+        "name": "Pine Stripe",
+        "stock": 27,
+        "keep": 1
+      },
+      {
+        "name": "Flax Linen",
+        "stock": 4,
+        "keep": 1
+      },
+      {
+        "name": "Pear Twill",
+        "stock": 12,
+        "keep": 2
+      }
+    ],
+    "orders": [
+      13,
+      8,
+      11,
+      10,
+      3
+    ],
+    "rules": [
+      {
+        "kind": "either",
+        "options": [
+          1,
+          2
+        ],
+        "a": 3,
+        "text": "Use Pine Stripe or Flax Linen for the 10-yard order."
+      },
+      {
+        "kind": "apart",
+        "a": 4,
+        "b": 0,
+        "text": "Use different bolts for the 3-yard and 13-yard orders."
+      }
+    ],
+    "solution": [
+      1,
+      3,
+      0,
+      1,
+      2
+    ],
+    "remainders": [
+      5,
+      4,
+      1,
+      4
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 7,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Rose Twill",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 5
+      },
+      {
+        "bolt": 2,
+        "name": "Pine Stripe",
+        "orders": [
+          "A",
+          "D"
+        ],
+        "pieces": 2,
+        "cut": 23,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Flax Linen",
+        "orders": [
+          "E"
+        ],
+        "pieces": 1,
+        "cut": 3,
+        "left": 1
+      },
+      {
+        "bolt": 4,
+        "name": "Pear Twill",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 8,
+        "left": 4
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "level": "Stretch",
+    "title": "The Ferry Landing",
+    "story": "A new lunch counter opens at the dock on the first day of spring.",
+    "bolts": [
+      {
+        "name": "Corn Silk",
+        "stock": 13,
+        "keep": 2
+      },
+      {
+        "name": "Fig Linen",
+        "stock": 25,
+        "keep": 3
+      },
+      {
+        "name": "Clay Linen",
+        "stock": 11,
+        "keep": 3
+      },
+      {
+        "name": "Moss Denim",
+        "stock": 13,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      13,
+      6,
+      9,
+      8,
+      11
+    ],
+    "rules": [
+      {
+        "kind": "same",
+        "a": 1,
+        "b": 0,
+        "text": "Cut the 6-yard and 13-yard orders from the same bolt."
+      },
+      {
+        "kind": "either",
+        "options": [
+          0,
+          1
+        ],
+        "a": 2,
+        "text": "Use Corn Silk or Fig Linen for the 9-yard order."
+      }
+    ],
+    "solution": [
+      1,
+      1,
+      0,
+      2,
+      3
+    ],
+    "remainders": [
+      4,
+      6,
+      3,
+      2
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 8,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Corn Silk",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 9,
+        "left": 4
+      },
+      {
+        "bolt": 2,
+        "name": "Fig Linen",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 19,
+        "left": 6
+      },
+      {
+        "bolt": 3,
+        "name": "Clay Linen",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 8,
+        "left": 3
+      },
+      {
+        "bolt": 4,
+        "name": "Moss Denim",
+        "orders": [
+          "E"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 2
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "level": "Stretch",
+    "title": "The Pocket Garden",
+    "story": "A nursery wants rows of hanging pockets for its herb seedlings.",
+    "bolts": [
+      {
+        "name": "Rose Twill",
+        "stock": 27,
+        "keep": 1
+      },
+      {
+        "name": "Birch Print",
+        "stock": 13,
+        "keep": 4
+      },
+      {
+        "name": "Teal Plaid",
+        "stock": 11,
+        "keep": 4
+      },
+      {
+        "name": "Oak Plaid",
+        "stock": 17,
+        "keep": 4
+      }
+    ],
+    "orders": [
+      9,
+      14,
+      10,
+      6,
+      4
+    ],
+    "rules": [
+      {
+        "kind": "apart",
+        "a": 2,
+        "b": 1,
+        "text": "Use different bolts for the 10-yard and 14-yard orders."
+      },
+      {
+        "kind": "either",
+        "options": [
+          1,
+          3
+        ],
+        "a": 3,
+        "text": "Use Birch Print or Oak Plaid for the 6-yard order."
+      }
+    ],
+    "solution": [
+      0,
+      0,
+      3,
+      1,
+      2
+    ],
+    "remainders": [
+      4,
+      7,
+      7,
+      7
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 12,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Rose Twill",
+        "orders": [
+          "A",
+          "B"
+        ],
+        "pieces": 2,
+        "cut": 23,
+        "left": 4
+      },
+      {
+        "bolt": 2,
+        "name": "Birch Print",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 6,
+        "left": 7
+      },
+      {
+        "bolt": 3,
+        "name": "Teal Plaid",
+        "orders": [
+          "E"
+        ],
+        "pieces": 1,
+        "cut": 4,
+        "left": 7
+      },
+      {
+        "bolt": 4,
+        "name": "Oak Plaid",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 10,
+        "left": 7
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "level": "Stretch",
+    "title": "A Square Dance",
+    "story": "The dance caller has saved a sample from last year’s pennants.",
+    "bolts": [
+      {
+        "name": "Berry Dot",
+        "stock": 10,
+        "keep": 4
+      },
+      {
+        "name": "Indigo Dot",
+        "stock": 7,
+        "keep": 2
+      },
+      {
+        "name": "Bay Twill",
+        "stock": 10,
+        "keep": 4
+      },
+      {
+        "name": "Birch Print",
+        "stock": 19,
+        "keep": 3
+      }
+    ],
+    "orders": [
+      6,
+      13,
+      5,
+      2,
+      3
+    ],
+    "rules": [
+      {
+        "kind": "either",
+        "options": [
+          0,
+          3
+        ],
+        "a": 4,
+        "text": "Use Berry Dot or Birch Print for the 3-yard order."
+      },
+      {
+        "kind": "same",
+        "a": 4,
+        "b": 3,
+        "text": "Cut the 3-yard and 2-yard orders from the same bolt."
+      }
+    ],
+    "solution": [
+      2,
+      3,
+      1,
+      0,
+      0
+    ],
+    "remainders": [
+      5,
+      2,
+      4,
+      6
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 12,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Berry Dot",
+        "orders": [
+          "D",
+          "E"
+        ],
+        "pieces": 2,
+        "cut": 5,
+        "left": 5
+      },
+      {
+        "bolt": 2,
+        "name": "Indigo Dot",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 5,
+        "left": 2
+      },
+      {
+        "bolt": 3,
+        "name": "Bay Twill",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 6,
+        "left": 4
+      },
+      {
+        "bolt": 4,
+        "name": "Birch Print",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 13,
+        "left": 6
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "level": "Stretch",
+    "title": "The Cedar Chest",
+    "story": "A faded stack of pillowcases inspires a fresh set for the inn.",
+    "bolts": [
+      {
+        "name": "Lake Blue",
+        "stock": 17,
+        "keep": 1
+      },
+      {
+        "name": "Corn Silk",
+        "stock": 17,
+        "keep": 1
+      },
+      {
+        "name": "Iris Linen",
+        "stock": 12,
+        "keep": 3
+      },
+      {
+        "name": "Sky Cotton",
+        "stock": 5,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      7,
+      8,
+      9,
+      2,
+      14
+    ],
+    "rules": [
+      {
+        "kind": "either",
+        "options": [
+          0,
+          3
+        ],
+        "a": 2,
+        "text": "Use Lake Blue or Sky Cotton for the 9-yard order."
+      },
+      {
+        "kind": "exclude",
+        "bolt": 1,
+        "a": 3,
+        "text": "The 2-yard order cannot come from Corn Silk."
+      }
+    ],
+    "solution": [
+      0,
+      2,
+      0,
+      3,
+      1
+    ],
+    "remainders": [
+      1,
+      3,
+      4,
+      3
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 8,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Lake Blue",
+        "orders": [
+          "A",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 16,
+        "left": 1
+      },
+      {
+        "bolt": 2,
+        "name": "Corn Silk",
+        "orders": [
+          "E"
+        ],
+        "pieces": 1,
+        "cut": 14,
+        "left": 3
+      },
+      {
+        "bolt": 3,
+        "name": "Iris Linen",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 8,
+        "left": 4
+      },
+      {
+        "bolt": 4,
+        "name": "Sky Cotton",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 2,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "level": "Stretch",
+    "title": "The Barn Sale",
+    "story": "The auctioneer wants cloth covers for a long row of display tables.",
+    "bolts": [
+      {
+        "name": "Pear Twill",
+        "stock": 12,
+        "keep": 2
+      },
+      {
+        "name": "Elm Stripe",
+        "stock": 24,
+        "keep": 3
+      },
+      {
+        "name": "Teal Plaid",
+        "stock": 17,
+        "keep": 4
+      },
+      {
+        "name": "Fig Linen",
+        "stock": 13,
+        "keep": 3
+      }
+    ],
+    "orders": [
+      4,
+      18,
+      10,
+      6,
+      9
+    ],
+    "rules": [
+      {
+        "kind": "single",
+        "bolt": 0,
+        "text": "Cut at most one order from Pear Twill."
+      },
+      {
+        "kind": "either",
+        "options": [
+          1,
+          2
+        ],
+        "a": 2,
+        "text": "Use Elm Stripe or Teal Plaid for the 10-yard order."
+      }
+    ],
+    "solution": [
+      3,
+      1,
+      2,
+      3,
+      0
+    ],
+    "remainders": [
+      3,
+      6,
+      7,
+      3
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 8,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Pear Twill",
+        "orders": [
+          "E"
+        ],
+        "pieces": 1,
+        "cut": 9,
+        "left": 3
+      },
+      {
+        "bolt": 2,
+        "name": "Elm Stripe",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 18,
+        "left": 6
+      },
+      {
+        "bolt": 3,
+        "name": "Teal Plaid",
+        "orders": [
+          "C"
+        ],
+        "pieces": 1,
+        "cut": 10,
+        "left": 7
+      },
+      {
+        "bolt": 4,
+        "name": "Fig Linen",
+        "orders": [
+          "A",
+          "D"
+        ],
+        "pieces": 2,
+        "cut": 10,
+        "left": 3
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "level": "Stretch",
+    "title": "The Cake Walk",
+    "story": "The first cake has arrived, but the prize table is still bare.",
+    "bolts": [
+      {
+        "name": "Plum Check",
+        "stock": 28,
+        "keep": 4
+      },
+      {
+        "name": "Berry Dot",
+        "stock": 13,
+        "keep": 2
+      },
+      {
+        "name": "Fig Linen",
+        "stock": 10,
+        "keep": 3
+      },
+      {
+        "name": "Lake Blue",
+        "stock": 18,
+        "keep": 4
+      }
+    ],
+    "orders": [
+      13,
+      11,
+      8,
+      5,
+      9
+    ],
+    "rules": [
+      {
+        "kind": "either",
+        "options": [
+          2,
+          3
+        ],
+        "a": 1,
+        "text": "Use Fig Linen or Lake Blue for the 11-yard order."
+      },
+      {
+        "kind": "apart",
+        "a": 4,
+        "b": 0,
+        "text": "Use different bolts for the 9-yard and 13-yard orders."
+      }
+    ],
+    "solution": [
+      0,
+      3,
+      0,
+      2,
+      1
+    ],
+    "remainders": [
+      7,
+      4,
+      5,
+      7
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 15,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Plum Check",
+        "orders": [
+          "A",
+          "C"
+        ],
+        "pieces": 2,
+        "cut": 21,
+        "left": 7
+      },
+      {
+        "bolt": 2,
+        "name": "Berry Dot",
+        "orders": [
+          "E"
+        ],
+        "pieces": 1,
+        "cut": 9,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Fig Linen",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 5,
+        "left": 5
+      },
+      {
+        "bolt": 4,
+        "name": "Lake Blue",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 7
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "level": "Stretch",
+    "title": "A Place in the Sun",
+    "story": "The porch at the lighthouse needs shades before the next tour.",
+    "bolts": [
+      {
+        "name": "Rust Check",
+        "stock": 9,
+        "keep": 4
+      },
+      {
+        "name": "Gold Check",
+        "stock": 22,
+        "keep": 1
+      },
+      {
+        "name": "Dove Gray",
+        "stock": 12,
+        "keep": 3
+      },
+      {
+        "name": "Indigo Dot",
+        "stock": 15,
+        "keep": 1
+      }
+    ],
+    "orders": [
+      3,
+      11,
+      4,
+      18,
+      5
+    ],
+    "rules": [
+      {
+        "kind": "single",
+        "bolt": 3,
+        "text": "Cut at most one order from Indigo Dot."
+      },
+      {
+        "kind": "either",
+        "options": [
+          0,
+          3
+        ],
+        "a": 0,
+        "text": "Use Rust Check or Indigo Dot for the 3-yard order."
+      }
+    ],
+    "solution": [
+      0,
+      3,
+      2,
+      1,
+      2
+    ],
+    "remainders": [
+      6,
+      4,
+      3,
+      4
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 9,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Rust Check",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 3,
+        "left": 6
+      },
+      {
+        "bolt": 2,
+        "name": "Gold Check",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 18,
+        "left": 4
+      },
+      {
+        "bolt": 3,
+        "name": "Dove Gray",
+        "orders": [
+          "C",
+          "E"
+        ],
+        "pieces": 2,
+        "cut": 9,
+        "left": 3
+      },
+      {
+        "bolt": 4,
+        "name": "Indigo Dot",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 11,
+        "left": 4
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "level": "Stretch",
+    "title": "One Last Cut",
+    "story": "The bell over the door rings once more as you reach for the lights.",
+    "bolts": [
+      {
+        "name": "Rust Check",
+        "stock": 14,
+        "keep": 2
+      },
+      {
+        "name": "Pebble Dot",
+        "stock": 12,
+        "keep": 2
+      },
+      {
+        "name": "Sand Check",
+        "stock": 16,
+        "keep": 4
+      },
+      {
+        "name": "Flax Linen",
+        "stock": 12,
+        "keep": 4
+      }
+    ],
+    "orders": [
+      8,
+      12,
+      5,
+      7,
+      6
+    ],
+    "rules": [
+      {
+        "kind": "exclude",
+        "bolt": 1,
+        "a": 0,
+        "text": "The 8-yard order cannot come from Pebble Dot."
+      },
+      {
+        "kind": "either",
+        "options": [
+          2,
+          3
+        ],
+        "a": 4,
+        "text": "Use Sand Check or Flax Linen for the 6-yard order."
+      }
+    ],
+    "solution": [
+      3,
+      0,
+      2,
+      1,
+      2
+    ],
+    "remainders": [
+      2,
+      5,
+      5,
+      4
+    ],
+    "conditions": 6,
+    "possibilities": 1024,
+    "capacity_fits": 8,
+    "solutions": 1,
+    "answer_table": [
+      {
+        "bolt": 1,
+        "name": "Rust Check",
+        "orders": [
+          "B"
+        ],
+        "pieces": 1,
+        "cut": 12,
+        "left": 2
+      },
+      {
+        "bolt": 2,
+        "name": "Pebble Dot",
+        "orders": [
+          "D"
+        ],
+        "pieces": 1,
+        "cut": 7,
+        "left": 5
+      },
+      {
+        "bolt": 3,
+        "name": "Sand Check",
+        "orders": [
+          "C",
+          "E"
+        ],
+        "pieces": 2,
+        "cut": 11,
+        "left": 5
+      },
+      {
+        "bolt": 4,
+        "name": "Flax Linen",
+        "orders": [
+          "A"
+        ],
+        "pieces": 1,
+        "cut": 8,
+        "left": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F7F1E3">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; font-src 'none'; frame-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The Last Bolt of Linen · LOG · Volume 16</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--paper:#F7F1E3;--pine:#163e35;--green:#1e5145;--gold:#a36d2e;--ink:#242e29;--copper:#764617;--cream:#fffdf6;--line:#c9bca2;--leaf:#e6ecdd;--brick:#842d19;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.45 'Segoe UI',Arial,sans-serif;-webkit-text-size-adjust:100%}
+button,input{font:600 1.125rem/1.25 'Segoe UI',Arial,sans-serif;border:1.5px solid #647565;border-radius:8px;min-height:52px;min-width:52px;padding:.63rem .9rem;background:var(--cream);color:var(--pine);touch-action:manipulation}
+button{cursor:pointer}
+button:hover{box-shadow:0 0 0 2px var(--gold)}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid #904111;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+[hidden]{display:none!important}
+button.primary,button[aria-pressed="true"],.action{background:var(--green);color:white;border-color:var(--pine)}
+button.primary:hover,button[aria-pressed="true"]:hover{background:var(--pine)}
+button.quiet{background:transparent;border-color:transparent;padding-inline:6px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.brand,.title{font-family:var(--serif);font-weight:700;color:var(--pine);line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.3rem,5.4vw,4.75rem);letter-spacing:-.04em}
+h2{font-size:clamp(1.65rem,3vw,2.05rem);letter-spacing:-.02em}
+h3{font-size:1.38rem}
+p{text-wrap:pretty}
+.brand,.row,.spread,.meter,nav,.choice,.toolbar,footer{display:flex;align-items:center;gap:12px}
+.spread{justify-content:space-between}
+.shell{max-width:1140px;width:92%;margin:auto}
+header{padding:12px 0;border-bottom:3px double var(--line)}
+.brand{gap:7px;letter-spacing:-.04em;font-size:1.85rem}
+.owl{width:53px;height:53px;flex-shrink:0}
+.hero,.grid,.list,.work{display:grid;align-items:center;gap:clamp(20px,3.1vw,42px);grid-template-columns:1.1fr 1fr}
+.hero{padding:16px 0;border-bottom:1px solid var(--line)}
+.hero h1{margin:9px 0 12px}
+.hero p:last-child{font-size:1.32rem;max-width:28rem}
+.art{width:100%;display:block;max-width:490px;margin:auto}
+.kicker,.meta{color:var(--copper);font-weight:650;line-height:1.3}
+.kicker{text-transform:uppercase;letter-spacing:.065em}
+.grid,.work,.list{align-items:stretch;margin:25px 0}
+.grid h2,.paper h2{margin-bottom:12px}
+.paper,dialog,.ticket{background:var(--cream);border:1.5px solid #b9ab92;box-shadow:0 3px #9e886332;border-radius:13px}
+.paper,dialog{padding:clamp(18px,2.4vw,29px)}
+.ticket{width:100%;text-align:left;padding:15px 17px;line-height:1.3;gap:8px}
+.ticket .title{display:block;font-size:1.55rem;margin-top:4px}
+.ticket+.ticket{margin-top:12px}
+.ticket .action{display:grid;place-items:center;min-height:52px;padding:10px 13px;border-radius:7px;min-width:72px;text-align:center}
+.ticket.closed .action{background:var(--leaf);color:var(--pine)}
+.ticket .meta{font-size:1.125rem}
+.ticket .finished{color:var(--green)}
+.reader{background:var(--leaf);outline:1px dashed #91a181;outline-offset:-7px;border-color:#9eaa8a;align-content:center}
+.reader p{margin-bottom:14px}
+label{display:block;font-weight:600;margin-bottom:5px}
+input{flex:1;min-width:52px;width:0;font-size:1.3rem;letter-spacing:.23em;text-align:center}
+.err,#storage{color:var(--brick);font-weight:600}
+.err:not(:empty),#storage:not(:empty){margin:10px 0}
+.meter{color:var(--pine);font-weight:650;flex-wrap:wrap}
+progress{border:0;flex:1;min-width:90px;max-width:300px;width:14rem;height:14px;accent-color:var(--green);background:#d6c9ae;border-radius:10px;overflow:hidden}
+progress::-webkit-progress-bar{background:#d6c9ae}
+progress::-webkit-progress-value{background:var(--green)}
+#browse,.bottom{padding-top:17px;border-top:1px solid var(--line)}
+#browse{scroll-margin-top:8px}
+#tabs{margin:18px 0 0;gap:9px}
+#tabs button{flex:1;padding-inline:3px}
+.list{gap:13px;grid-template-columns:1fr 1fr;margin:15px 0}
+.list .ticket{margin:0}
+.bottom{margin-top:20px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);justify-content:center;text-align:center;color:#574832;padding:20px 0;margin-top:20px;font-family:var(--serif)}
+.intro{text-align:center;margin:22px auto 16px}
+.intro h1{font-size:clamp(2.1rem,4.3vw,3.5rem);margin:6px auto}
+.work{grid-template-columns:1fr 1fr;gap:23px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:1.125rem;font-variant-numeric:tabular-nums}
+th,td{padding:10px 5px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead{color:var(--copper)}
+tbody th{font-weight:600;color:var(--pine)}
+.patch{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;background:var(--pine);border-radius:4px;color:white;font-size:1.125rem;width:28px;height:29px;flex-shrink:0}
+.bolt{display:flex;gap:8px;align-items:center;line-height:1.2}
+.stock{margin:9px 0 18px}
+.rules{padding-left:23px;margin:8px 0 0}
+.rules li+li{margin-top:7px}
+.rules li::marker{color:var(--copper);font-weight:bold}
+.assign{margin:12px 0;display:flex;flex-direction:column;gap:8px}
+.choice{display:grid;grid-template-columns:minmax(0,1fr) repeat(var(--count),minmax(52px,.85fr));gap:8px}
+.choice b span{font-family:var(--serif);color:var(--copper);margin-right:3px}.choice b{color:var(--pine);font-size:1.25rem;line-height:1.1}
+.choice button{padding:3px 0;font-size:1.25rem;position:relative}
+.choice button[aria-pressed="true"]{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;box-shadow:inset 0 0 0 3px var(--cream);border:2px solid var(--pine)}
+.choice button[aria-pressed="true"]::after{content:'✓';font-weight:700;font-size:1.125rem;margin-left:2px}
+.toolbar{gap:8px;flex-wrap:wrap;justify-content:space-between;margin-top:10px}
+.toolbar button{padding-inline:8px}
+.summary{display:grid;grid-template-columns:.7fr .8fr 1.35fr;gap:4px 8px;background:var(--leaf);border-radius:8px;padding:10px 13px;color:var(--pine)}
+.summary b{font-weight:650} .summary>*:nth-child(3n+2){text-align:center}.summary>*:nth-child(3n){text-align:right}
+.summary .bad{color:var(--brick)}
+#hint:not(:empty),#response:not(:empty){margin:12px 0 0;padding:10px 12px;color:var(--brick);border-left:4px solid var(--brick);background:#ffede1;font-weight:600}
+#hint:not(:empty){color:#694516;background:#fff1cc;border-color:var(--gold)}
+.wide{width:100%;margin-top:12px}
+dialog{color:var(--ink);width:min(94%,560px);max-height:92vh;overscroll-behavior:contain}
+dialog::backdrop{background:#112c26aa}
+dialog p,.dialogbody{margin:14px 0}
+dialog ol{padding-left:24px}
+dialog li{margin:10px 0}
+body:has(dialog[open]){overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+@media(max-width:890px){
+.shell{max-width:670px}
+.grid,.work,.list{grid-template-columns:minmax(0,1fr)}
+.work{gap:15px}
+.hero{gap:12px}
+.hero p:last-child{font-size:1.125rem}
+.hero h1{font-size:2.5rem}
+}
+@media(max-width:620px){
+header{gap:4px;padding:7px 0}
+.brand{font-size:1.4rem;gap:3px}
+.owl{width:36px;height:36px}
+header:has(#back:not([hidden])) .brand{font-size:1.23rem}
+nav{gap:4px;flex-shrink:0}
+nav button,nav button.quiet{padding:4px}
+.hero{grid-template-columns:1fr;padding:18px 0 7px;gap:3px}
+.hero h1{font-size:clamp(2rem,8.96vw,2.65rem);margin:6px 0}
+.art{max-width:264px}
+.kicker{letter-spacing:.04em}
+.grid,.work{margin:17px 0}
+.ticket{padding:12px;gap:6px}
+.ticket .title{font-size:1.31rem}
+.ticket .action{padding:10px 8px;min-width:67px}
+.row{gap:8px}
+.meter{gap:8px;width:100%}
+.meter progress{max-width:none}
+#browse{align-items:stretch;flex-direction:column}
+.intro{margin:16px auto}
+.intro h1{font-size:2rem}
+.work .paper{padding:15px 12px}
+th,td{padding:8px 3px}
+.bolt{gap:5px}
+.stock{margin:5px 0 13px}
+.choice{gap:6px}
+.choice b{font-size:1.125rem}
+.toolbar{gap:5px}
+.toolbar button{padding-inline:6px}
+footer{text-wrap:balance}
+}
+@media(max-width:365px){
+.shell{width:95%}
+.brand{font-size:1.2rem}
+header:has(#back:not([hidden])) .owl{display:none}
+header:has(#back:not([hidden])) .brand{font-size:1.125rem}
+.ticket{padding:10px 7px}
+.ticket .meta{letter-spacing:-.025em}
+#tabs,.row{gap:5px}
+.choice{gap:4px}.choice b span{display:block}
+.work .paper{padding:13px 8px}
+th,td{padding:8px 2px}
+.toolbar{gap:4px}
+.toolbar button{padding-inline:4px}
+}
+@media(forced-colors:active){button[aria-pressed="true"]{outline:3px double currentColor}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" class="sr"><defs><symbol id="owl" viewBox="0 0 60 60">
+  <path fill="#163f37" d="M8 5c7 1 13 4 16 6q6-2 12 0c3-2 9-5 16-6l-2 15c7 11 1 29-20 36C9 49 3 31 10 20Z"/>
+  <path fill="#f7f1e3" d="M12 13q12 2 18 10 6-8 18-10l-3 6c10 11-5 22-15 13-10 9-25-2-15-13Z"/>
+  <g fill="#163f37"><circle cx="21" cy="25" r="6"/><circle cx="39" cy="25" r="6"/></g>
+  <g fill="#f7f1e3"><circle cx="23" cy="23" r="2"/><circle cx="41" cy="23" r="2"/></g>
+  <path fill="#da9f45" d="m25 31 5-5 5 5-5 6Z"/>
+  <path fill="none" stroke="#eed8a5" stroke-width="2" stroke-linecap="round" d="m20 39 3 3 3-3m8 0 3 3 3-3m-13 6 3 3 3-3"/>
+  <path stroke="#163f37" stroke-width="3" stroke-linecap="round" d="M10 54h40"/>
+ </symbol></defs></svg>
+<div class="shell">
+<header class="spread">
+<div class="brand"><svg aria-hidden="true" class="owl" viewBox="0 0 60 60"><use href="#owl"/></svg>Wren &amp; Reason</div>
+<nav aria-label="Game"><button hidden data-act="back" id="back">Rounds</button><button data-act="help" id="help" class="quiet">How to play</button></nav>
+</header>
+<div id="say" class="sr" role="status" aria-live="polite"></div>
+<div id="storage" role="status"></div>
+<main id="main"></main>
+<footer>LOG · Volume 16 &nbsp; / &nbsp; Eunju Song</footer>
+</div>
+<dialog id="pop" aria-labelledby="heading"></dialog>
+<template id="welcome">
+<div class="hero">
+<div><p class="kicker">LOG · Volume 16</p><h1 tabindex="-1">The Last Bolt of Linen</h1>
+<p>One piece per order. A little cloth left on every bolt. Can you plan all the cuts?</p></div>
+<svg class="art" aria-hidden="true" viewBox="0 0 520 262">
+<defs>
+<pattern id="tartan" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#dba753"/><path d="M12 0v24M0 12h24" stroke="#fff5d8" stroke-width="8" opacity=".65"/><path d="M0 0h24M0 0v24" stroke="#a97534" stroke-width="3"/></pattern>
+<pattern id="sprig" width="42" height="42" patternUnits="userSpaceOnUse"><rect width="42" height="42" fill="#226256"/><g fill="#a7c5a6"><path d="M7 16q9-5 9-10-7 0-9 10m-2 0q-7-9-1-14 4 4 1 14m21 21q9-5 9-10-7 0-9 10m-2 0q-7-9-1-14 4 4 1 14"/></g><path d="M7 18v4m19 17v4" stroke="#e4c98b" stroke-width="2"/></pattern>
+<pattern id="grain" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#f7ebcf"/><path d="M3 0v16m3-16v16" stroke="#b79466" stroke-width="1.6"/></pattern>
+</defs>
+<ellipse cx="262" cy="230" rx="231" ry="14" fill="#dfd2b6"/>
+<g transform="rotate(-6 250 135)" stroke-linejoin="round" stroke-width="3">
+<g stroke="#664728"><path d="M96 145h275c32 0 36 69 1 69H96" fill="url(#tartan)"/><ellipse cx="96" cy="179.5" rx="26" ry="34.5" fill="#f1c87c"/><ellipse cx="96" cy="179.5" rx="18" ry="24" fill="#e3ae57"/><ellipse cx="96" cy="179.5" rx="9" ry="12" fill="#75522d"/><path d="M119 201h269" stroke-dasharray="7 5" opacity=".55"/></g>
+<g stroke="#685338"><path d="M143 91h282c29 0 32 61 0 61H143" fill="url(#grain)"/><ellipse cx="143" cy="121.5" rx="24" ry="30.5" fill="#f6ecd5"/><ellipse cx="143" cy="121.5" rx="15" ry="21" fill="#ead9b5"/><ellipse cx="143" cy="121.5" rx="7" ry="11" fill="#685338"/></g>
+<g stroke="#153d35"><path d="M109 27h275c33 0 35 69 0 69H109" fill="url(#sprig)"/><ellipse cx="109" cy="61.5" rx="27" ry="34.5" fill="#77a58d"/><ellipse cx="109" cy="61.5" rx="19" ry="26" fill="#518672"/><ellipse cx="109" cy="61.5" rx="9" ry="13" fill="#153d35"/><path d="M160 27h26q24 34 0 69h-26q23-34 0-69Z" fill="#ecd4a0"/><path d="M133 78h270" stroke="#ecd4a0" stroke-width="2" stroke-dasharray="5 5"/></g>
+</g>
+<g transform="translate(359 198) rotate(14)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M16 -6 -188 21Q-176 33 -137 28L9 7Z" fill="#abb9ac" stroke="#27473e" stroke-width="3"/>
+<path d="M15 10 -184 -32Q-165 -42 -138 -36L12 -7Z" fill="#dae0d3" stroke="#27473e" stroke-width="3"/>
+<path d="M-9 -1 40 -21M-6 2 34 24" stroke="#714321" stroke-width="16"/><path d="M-9 -1 40 -21M-6 2 34 24" stroke="#eab251" stroke-width="9"/>
+<g fill="none"><g stroke="#714321" stroke-width="17"><ellipse cx="73" cy="-29" rx="36" ry="20"/><ellipse cx="60" cy="25" rx="25" ry="17"/></g><g stroke="#eab251" stroke-width="10"><ellipse cx="73" cy="-29" rx="36" ry="20"/><ellipse cx="60" cy="25" rx="25" ry="17"/></g></g><circle cx="-10" cy="-1" r="9" fill="#edbe62" stroke="#6e4928" stroke-width="3"/><path d="M-14 -1h8" stroke="#6e4928" stroke-width="3"/>
+</g>
+</svg>
+</div>
+</template>
+<script type="application/json" id="data">[{"id":1,"level":"Gentle","title":"The Carpenter’s Cushions","story":"A carpenter brings in a sketch for the cushions on his new window seat.","bolts":[{"name":"Flax Linen","stock":15,"keep":1},{"name":"Pine Stripe","stock":13,"keep":1}],"orders":[10,3,11],"rules":[{"kind":"apart","a":2,"b":1,"text":"Cut the 11-yard and 3-yard orders from different bolts."}],"solution":[0,0,1],"remainders":[2,2],"conditions":3,"possibilities":8,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Flax Linen","orders":["A","B"],"pieces":2,"cut":13,"left":2},{"bolt":2,"name":"Pine Stripe","orders":["C"],"pieces":1,"cut":11,"left":2}]},{"id":2,"level":"Gentle","title":"Market Day","story":"The pear stand needs a new awning before the Sunday crowd arrives.","bolts":[{"name":"Sky Cotton","stock":17,"keep":2},{"name":"Peach Dot","stock":5,"keep":2}],"orders":[2,12,3],"rules":[{"kind":"same","a":2,"b":1,"text":"Use one bolt for both the 3-yard and 12-yard orders."}],"solution":[1,0,0],"remainders":[2,3],"conditions":3,"possibilities":8,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Sky Cotton","orders":["B","C"],"pieces":2,"cut":15,"left":2},{"bolt":2,"name":"Peach Dot","orders":["A"],"pieces":1,"cut":2,"left":3}]},{"id":3,"level":"Gentle","title":"A Box of Bows","story":"The florist wants enough fabric to tie a bow on every porch rail.","bolts":[{"name":"Elm Stripe","stock":5,"keep":2},{"name":"Sage Twill","stock":19,"keep":2}],"orders":[3,13,2],"rules":[{"kind":"exclude","bolt":0,"a":0,"text":"Use a bolt other than Elm Stripe for the 3-yard order."}],"solution":[1,1,0],"remainders":[3,3],"conditions":3,"possibilities":8,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Elm Stripe","orders":["C"],"pieces":1,"cut":2,"left":3},{"bolt":2,"name":"Sage Twill","orders":["A","B"],"pieces":2,"cut":16,"left":3}]},{"id":4,"level":"Gentle","title":"Bluebird Café","story":"The café owner brings a bent spoon to show the shade of silver she likes.","bolts":[{"name":"Rose Twill","stock":21,"keep":1},{"name":"Sky Cotton","stock":13,"keep":2}],"orders":[10,9,11],"rules":[{"kind":"apart","a":2,"b":1,"text":"Use different bolts for the 11-yard and 9-yard orders."}],"solution":[0,0,1],"remainders":[2,2],"conditions":3,"possibilities":8,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Rose Twill","orders":["A","B"],"pieces":2,"cut":19,"left":2},{"bolt":2,"name":"Sky Cotton","orders":["C"],"pieces":1,"cut":11,"left":2}]},{"id":5,"level":"Gentle","title":"A Swing in Stripes","story":"Two striped cushions have worn thin in exactly the same spot.","bolts":[{"name":"Plum Check","stock":14,"keep":1},{"name":"Aster Plaid","stock":13,"keep":1}],"orders":[11,10,2],"rules":[{"kind":"exclude","bolt":1,"a":1,"text":"Skip Aster Plaid when you fill the 10-yard order."}],"solution":[1,0,0],"remainders":[2,2],"conditions":3,"possibilities":8,"capacity_fits":3,"solutions":1,"answer_table":[{"bolt":1,"name":"Plum Check","orders":["B","C"],"pieces":2,"cut":12,"left":2},{"bolt":2,"name":"Aster Plaid","orders":["A"],"pieces":1,"cut":11,"left":2}]},{"id":6,"level":"Gentle","title":"The Little Theater","story":"A gold paper star falls out of the costume director’s envelope.","bolts":[{"name":"Ivory Lawn","stock":5,"keep":2},{"name":"Bay Twill","stock":16,"keep":1}],"orders":[11,2,3],"rules":[{"kind":"same","a":2,"b":0,"text":"Use one bolt for both the 3-yard and 11-yard orders."}],"solution":[1,0,1],"remainders":[3,2],"conditions":3,"possibilities":8,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Ivory Lawn","orders":["B"],"pieces":1,"cut":2,"left":3},{"bolt":2,"name":"Bay Twill","orders":["A","C"],"pieces":2,"cut":14,"left":2}]},{"id":7,"level":"Gentle","title":"Tea at Four","story":"The hotel is bringing back afternoon tea in the garden room.","bolts":[{"name":"Moss Denim","stock":16,"keep":2},{"name":"Indigo Dot","stock":15,"keep":2}],"orders":[3,9,13],"rules":[{"kind":"exclude","bolt":0,"a":1,"text":"Use a bolt other than Moss Denim for the 9-yard order."}],"solution":[1,1,0],"remainders":[3,3],"conditions":3,"possibilities":8,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Moss Denim","orders":["C"],"pieces":1,"cut":13,"left":3},{"bolt":2,"name":"Indigo Dot","orders":["A","B"],"pieces":2,"cut":12,"left":3}]},{"id":8,"level":"Gentle","title":"A Wedding Tent","story":"The bride plans to drape the tent poles and leave the rafters bare.","bolts":[{"name":"Oat Linen","stock":21,"keep":1},{"name":"Clay Linen","stock":13,"keep":2}],"orders":[11,8,10],"rules":[{"kind":"apart","a":2,"b":1,"text":"Use different bolts for the 10-yard and 8-yard orders."}],"solution":[0,0,1],"remainders":[2,3],"conditions":3,"possibilities":8,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Oat Linen","orders":["A","B"],"pieces":2,"cut":19,"left":2},{"bolt":2,"name":"Clay Linen","orders":["C"],"pieces":1,"cut":10,"left":3}]},{"id":9,"level":"Gentle","title":"The West Window","story":"By noon the sun has found its way across all six library tables.","bolts":[{"name":"Birch Print","stock":20,"keep":2},{"name":"Elm Stripe","stock":5,"keep":1}],"orders":[4,13,3],"rules":[{"kind":"same","a":1,"b":0,"text":"Cut the 13-yard and 4-yard orders from the same bolt."}],"solution":[0,0,1],"remainders":[3,2],"conditions":3,"possibilities":8,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Birch Print","orders":["A","B"],"pieces":2,"cut":17,"left":3},{"bolt":2,"name":"Elm Stripe","orders":["C"],"pieces":1,"cut":3,"left":2}]},{"id":10,"level":"Gentle","title":"A Day at the Fair","story":"The pie judges want a tablecloth long enough to hide the empty tins.","bolts":[{"name":"Peach Dot","stock":15,"keep":2},{"name":"Plum Check","stock":21,"keep":2}],"orders":[7,13,5,6],"rules":[{"kind":"exclude","bolt":0,"a":1,"text":"Keep the 13-yard order off Peach Dot."},{"kind":"apart","a":3,"b":1,"text":"Use different bolts for the 6-yard and 13-yard orders."}],"solution":[0,1,1,0],"remainders":[2,3],"conditions":4,"possibilities":16,"capacity_fits":3,"solutions":1,"answer_table":[{"bolt":1,"name":"Peach Dot","orders":["A","D"],"pieces":2,"cut":13,"left":2},{"bolt":2,"name":"Plum Check","orders":["B","C"],"pieces":2,"cut":18,"left":3}]},{"id":11,"level":"Gentle","title":"The Brass Band","story":"The band has picked out trims for its first parade in years.","bolts":[{"name":"Fern Check","stock":14,"keep":2},{"name":"Oat Linen","stock":16,"keep":2}],"orders":[6,3,11,5],"rules":[{"kind":"exclude","bolt":0,"a":0,"text":"Use a bolt other than Fern Check for the 6-yard order."}],"solution":[1,1,0,1],"remainders":[3,2],"conditions":3,"possibilities":16,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Fern Check","orders":["C"],"pieces":1,"cut":11,"left":3},{"bolt":2,"name":"Oat Linen","orders":["A","B","D"],"pieces":3,"cut":14,"left":2}]},{"id":12,"level":"Gentle","title":"A Long Lunch","story":"Two more leaves go into the oak table for the family reunion.","bolts":[{"name":"Birch Print","stock":17,"keep":1},{"name":"Fig Linen","stock":17,"keep":2}],"orders":[10,4,2,13],"rules":[{"kind":"exclude","bolt":1,"a":2,"text":"The 2-yard order cannot come from Fig Linen."},{"kind":"apart","a":2,"b":1,"text":"Use different bolts for the 2-yard and 4-yard orders."}],"solution":[1,1,0,0],"remainders":[2,3],"conditions":4,"possibilities":16,"capacity_fits":3,"solutions":1,"answer_table":[{"bolt":1,"name":"Birch Print","orders":["C","D"],"pieces":2,"cut":15,"left":2},{"bolt":2,"name":"Fig Linen","orders":["A","B"],"pieces":2,"cut":14,"left":3}]},{"id":13,"level":"Gentle","title":"Canvas for the Loft","story":"The canvas shop sends over a list of cuts for a fleet of toy boats.","bolts":[{"name":"Oat Linen","stock":16,"keep":2},{"name":"Gold Check","stock":13,"keep":1}],"orders":[3,11,2,8],"rules":[{"kind":"apart","a":2,"b":0,"text":"Cut the 2-yard and 3-yard orders from different bolts."},{"kind":"same","a":3,"b":0,"text":"Cut the 8-yard and 3-yard orders from the same bolt."}],"solution":[1,0,0,1],"remainders":[3,2],"conditions":4,"possibilities":16,"capacity_fits":3,"solutions":1,"answer_table":[{"bolt":1,"name":"Oat Linen","orders":["B","C"],"pieces":2,"cut":13,"left":3},{"bolt":2,"name":"Gold Check","orders":["A","D"],"pieces":2,"cut":11,"left":2}]},{"id":14,"level":"Gentle","title":"The Blue Door","story":"A new tenant is making curtains for the shop across the street.","bolts":[{"name":"Rose Twill","stock":18,"keep":2},{"name":"Sage Twill","stock":16,"keep":2}],"orders":[9,3,13,4],"rules":[{"kind":"same","a":3,"b":1,"text":"Use one bolt for both the 4-yard and 3-yard orders."}],"solution":[0,0,1,0],"remainders":[2,3],"conditions":3,"possibilities":16,"capacity_fits":2,"solutions":1,"answer_table":[{"bolt":1,"name":"Rose Twill","orders":["A","B","D"],"pieces":3,"cut":16,"left":2},{"bolt":2,"name":"Sage Twill","orders":["C"],"pieces":1,"cut":13,"left":3}]},{"id":15,"level":"Steady","title":"Ribbons for Every Brim","story":"The milliner has a whole row of straw hats waiting for their bands.","bolts":[{"name":"Flax Linen","stock":22,"keep":3},{"name":"Plum Check","stock":15,"keep":1},{"name":"Iris Linen","stock":8,"keep":3}],"orders":[11,13,5,4],"rules":[{"kind":"same","a":2,"b":1,"text":"Cut the 5-yard and 13-yard orders from the same bolt."}],"solution":[1,0,0,2],"remainders":[4,4,4],"conditions":4,"possibilities":81,"capacity_fits":4,"solutions":1,"answer_table":[{"bolt":1,"name":"Flax Linen","orders":["B","C"],"pieces":2,"cut":18,"left":4},{"bolt":2,"name":"Plum Check","orders":["A"],"pieces":1,"cut":11,"left":4},{"bolt":3,"name":"Iris Linen","orders":["D"],"pieces":1,"cut":4,"left":4}]},{"id":16,"level":"Steady","title":"Summer Stock","story":"This year the same yardage will dress a palace and a fishing boat.","bolts":[{"name":"Fog Cotton","stock":14,"keep":3},{"name":"Pine Stripe","stock":22,"keep":1},{"name":"Flax Linen","stock":7,"keep":3}],"orders":[4,18,2,6],"rules":[{"kind":"exclude","bolt":1,"a":2,"text":"The 2-yard order cannot come from Pine Stripe."},{"kind":"same","a":3,"b":0,"text":"Use one bolt for both the 6-yard and 4-yard orders."}],"solution":[0,1,2,0],"remainders":[4,4,5],"conditions":5,"possibilities":81,"capacity_fits":4,"solutions":1,"answer_table":[{"bolt":1,"name":"Fog Cotton","orders":["A","D"],"pieces":2,"cut":10,"left":4},{"bolt":2,"name":"Pine Stripe","orders":["B"],"pieces":1,"cut":18,"left":4},{"bolt":3,"name":"Flax Linen","orders":["C"],"pieces":1,"cut":2,"left":5}]},{"id":17,"level":"Steady","title":"The Odd Chair","story":"One extra chair turns up just as the dining room order comes in.","bolts":[{"name":"Fog Cotton","stock":17,"keep":2},{"name":"Corn Silk","stock":10,"keep":3},{"name":"Oak Plaid","stock":4,"keep":1}],"orders":[12,4,2,3],"rules":[{"kind":"single","bolt":1,"text":"Cut at most one order from Corn Silk."},{"kind":"exclude","bolt":0,"a":3,"text":"Skip Fog Cotton when you fill the 3-yard order."}],"solution":[0,1,0,2],"remainders":[3,6,1],"conditions":5,"possibilities":81,"capacity_fits":6,"solutions":1,"answer_table":[{"bolt":1,"name":"Fog Cotton","orders":["A","C"],"pieces":2,"cut":14,"left":3},{"bolt":2,"name":"Corn Silk","orders":["B"],"pieces":1,"cut":4,"left":6},{"bolt":3,"name":"Oak Plaid","orders":["D"],"pieces":1,"cut":3,"left":1}]},{"id":18,"level":"Steady","title":"Room for Twelve","story":"The boardinghouse cook has measured every bench in the kitchen.","bolts":[{"name":"Birch Print","stock":23,"keep":1},{"name":"Indigo Dot","stock":12,"keep":3},{"name":"Flax Linen","stock":14,"keep":2}],"orders":[19,8,2,6],"rules":[{"kind":"same","a":2,"b":1,"text":"Use one bolt for both the 2-yard and 8-yard orders."}],"solution":[0,2,2,1],"remainders":[4,6,4],"conditions":4,"possibilities":81,"capacity_fits":5,"solutions":1,"answer_table":[{"bolt":1,"name":"Birch Print","orders":["A"],"pieces":1,"cut":19,"left":4},{"bolt":2,"name":"Indigo Dot","orders":["D"],"pieces":1,"cut":6,"left":6},{"bolt":3,"name":"Flax Linen","orders":["B","C"],"pieces":2,"cut":10,"left":4}]},{"id":19,"level":"Steady","title":"An April Shower","story":"Rain taps on the glass as the gardener lays out a plan for a canopy.","bolts":[{"name":"Rust Check","stock":11,"keep":2},{"name":"Ink Stripe","stock":11,"keep":3},{"name":"Fern Check","stock":24,"keep":3}],"orders":[19,3,4,5],"rules":[{"kind":"single","bolt":1,"text":"Cut at most one order from Ink Stripe."},{"kind":"exclude","bolt":0,"a":3,"text":"Use a bolt other than Rust Check for the 5-yard order."}],"solution":[2,0,0,1],"remainders":[4,6,5],"conditions":5,"possibilities":81,"capacity_fits":5,"solutions":1,"answer_table":[{"bolt":1,"name":"Rust Check","orders":["B","C"],"pieces":2,"cut":7,"left":4},{"bolt":2,"name":"Ink Stripe","orders":["D"],"pieces":1,"cut":5,"left":6},{"bolt":3,"name":"Fern Check","orders":["A"],"pieces":1,"cut":19,"left":5}]},{"id":20,"level":"Steady","title":"The Paint Box","story":"A class of young artists is about to get its first set of smocks.","bolts":[{"name":"Peach Dot","stock":6,"keep":3},{"name":"Corn Silk","stock":30,"keep":3},{"name":"Honey Twill","stock":12,"keep":1}],"orders":[14,11,2,10],"rules":[{"kind":"same","a":1,"b":0,"text":"Use one bolt for both the 11-yard and 14-yard orders."},{"kind":"apart","a":2,"b":0,"text":"Use different bolts for the 2-yard and 14-yard orders."}],"solution":[1,1,0,2],"remainders":[4,5,2],"conditions":5,"possibilities":81,"capacity_fits":4,"solutions":1,"answer_table":[{"bolt":1,"name":"Peach Dot","orders":["C"],"pieces":1,"cut":2,"left":4},{"bolt":2,"name":"Corn Silk","orders":["A","B"],"pieces":2,"cut":25,"left":5},{"bolt":3,"name":"Honey Twill","orders":["D"],"pieces":1,"cut":10,"left":2}]},{"id":21,"level":"Steady","title":"The Ticket Booth","story":"A volunteer wants a cheerful skirt around the old folding table.","bolts":[{"name":"Clay Linen","stock":12,"keep":2},{"name":"Pear Twill","stock":16,"keep":1},{"name":"Pine Stripe","stock":17,"keep":2}],"orders":[7,15,9,3],"rules":[{"kind":"exclude","bolt":1,"a":3,"text":"Skip Pear Twill when you fill the 3-yard order."},{"kind":"apart","a":3,"b":0,"text":"Cut the 3-yard and 7-yard orders from different bolts."}],"solution":[0,1,2,2],"remainders":[5,1,5],"conditions":5,"possibilities":81,"capacity_fits":6,"solutions":1,"answer_table":[{"bolt":1,"name":"Clay Linen","orders":["A"],"pieces":1,"cut":7,"left":5},{"bolt":2,"name":"Pear Twill","orders":["B"],"pieces":1,"cut":15,"left":1},{"bolt":3,"name":"Pine Stripe","orders":["C","D"],"pieces":2,"cut":12,"left":5}]},{"id":22,"level":"Steady","title":"The Quilting Bee","story":"The guild brings in a tin of scraps and a list of backing fabrics.","bolts":[{"name":"Berry Dot","stock":9,"keep":2},{"name":"Fig Linen","stock":8,"keep":2},{"name":"Ink Stripe","stock":25,"keep":2}],"orders":[6,16,7,4],"rules":[{"kind":"same","a":1,"b":0,"text":"Use one bolt for both the 16-yard and 6-yard orders."}],"solution":[2,2,0,1],"remainders":[2,4,3],"conditions":4,"possibilities":81,"capacity_fits":4,"solutions":1,"answer_table":[{"bolt":1,"name":"Berry Dot","orders":["C"],"pieces":1,"cut":7,"left":2},{"bolt":2,"name":"Fig Linen","orders":["D"],"pieces":1,"cut":4,"left":4},{"bolt":3,"name":"Ink Stripe","orders":["A","B"],"pieces":2,"cut":22,"left":3}]},{"id":23,"level":"Steady","title":"A Quiet Car","story":"The rail museum is putting curtains back in the sleeper car.","bolts":[{"name":"Fog Cotton","stock":18,"keep":1},{"name":"Peach Dot","stock":9,"keep":1},{"name":"Berry Dot","stock":19,"keep":2}],"orders":[11,15,5,4],"rules":[{"kind":"exclude","bolt":0,"a":0,"text":"Use a bolt other than Fog Cotton for the 11-yard order."},{"kind":"apart","a":2,"b":0,"text":"Cut the 5-yard and 11-yard orders from different bolts."}],"solution":[2,0,1,2],"remainders":[3,4,4],"conditions":5,"possibilities":81,"capacity_fits":4,"solutions":1,"answer_table":[{"bolt":1,"name":"Fog Cotton","orders":["B"],"pieces":1,"cut":15,"left":3},{"bolt":2,"name":"Peach Dot","orders":["C"],"pieces":1,"cut":5,"left":4},{"bolt":3,"name":"Berry Dot","orders":["A","D"],"pieces":2,"cut":15,"left":4}]},{"id":24,"level":"Steady","title":"Two Bay Windows","story":"A patternmaker unfolds a paper tracing as wide as the counter.","bolts":[{"name":"Lake Blue","stock":19,"keep":1},{"name":"Peach Dot","stock":12,"keep":1},{"name":"Birch Print","stock":25,"keep":2}],"orders":[18,9,2,8,11],"rules":[{"kind":"exclude","bolt":2,"a":2,"text":"The 2-yard order cannot come from Birch Print."},{"kind":"apart","a":4,"b":3,"text":"Use different bolts for the 11-yard and 8-yard orders."}],"solution":[0,2,1,1,2],"remainders":[1,2,5],"conditions":5,"possibilities":243,"capacity_fits":6,"solutions":1,"answer_table":[{"bolt":1,"name":"Lake Blue","orders":["A"],"pieces":1,"cut":18,"left":1},{"bolt":2,"name":"Peach Dot","orders":["C","D"],"pieces":2,"cut":10,"left":2},{"bolt":3,"name":"Birch Print","orders":["B","E"],"pieces":2,"cut":20,"left":5}]},{"id":25,"level":"Steady","title":"The Flower Cart","story":"A wheelbarrow with a fresh coat of paint needs a bright new lining.","bolts":[{"name":"Indigo Dot","stock":15,"keep":3},{"name":"Sage Twill","stock":30,"keep":1},{"name":"Pear Twill","stock":8,"keep":2}],"orders":[10,13,11,3,4],"rules":[{"kind":"apart","a":1,"b":0,"text":"Cut the 13-yard and 10-yard orders from different bolts."},{"kind":"same","a":3,"b":1,"text":"Cut the 3-yard and 13-yard orders from the same bolt."}],"solution":[0,1,1,1,2],"remainders":[5,3,4],"conditions":5,"possibilities":243,"capacity_fits":4,"solutions":1,"answer_table":[{"bolt":1,"name":"Indigo Dot","orders":["A"],"pieces":1,"cut":10,"left":5},{"bolt":2,"name":"Sage Twill","orders":["B","C","D"],"pieces":3,"cut":27,"left":3},{"bolt":3,"name":"Pear Twill","orders":["E"],"pieces":1,"cut":4,"left":4}]},{"id":26,"level":"Steady","title":"The Cider Press","story":"The orchard sends in an order for aprons in time for apple season.","bolts":[{"name":"Indigo Dot","stock":23,"keep":3},{"name":"Gold Check","stock":21,"keep":1},{"name":"Rose Twill","stock":17,"keep":2}],"orders":[14,11,6,8,9],"rules":[{"kind":"same","a":2,"b":1,"text":"Use one bolt for both the 6-yard and 11-yard orders."},{"kind":"exclude","bolt":0,"a":3,"text":"Keep the 8-yard order off Indigo Dot."}],"solution":[2,0,0,1,1],"remainders":[6,4,3],"conditions":5,"possibilities":243,"capacity_fits":16,"solutions":1,"answer_table":[{"bolt":1,"name":"Indigo Dot","orders":["B","C"],"pieces":2,"cut":17,"left":6},{"bolt":2,"name":"Gold Check","orders":["D","E"],"pieces":2,"cut":17,"left":4},{"bolt":3,"name":"Rose Twill","orders":["A"],"pieces":1,"cut":14,"left":3}]},{"id":27,"level":"Steady","title":"A Fresh Start","story":"A tailor is turning the old post office into a fitting room.","bolts":[{"name":"Plum Check","stock":12,"keep":2},{"name":"Sand Check","stock":14,"keep":2},{"name":"Rust Check","stock":26,"keep":1}],"orders":[10,5,6,9,13],"rules":[{"kind":"single","bolt":1,"text":"Cut at most one order from Sand Check."},{"kind":"exclude","bolt":1,"a":3,"text":"Use a bolt other than Sand Check for the 9-yard order."}],"solution":[1,2,2,0,2],"remainders":[3,4,2],"conditions":5,"possibilities":243,"capacity_fits":4,"solutions":1,"answer_table":[{"bolt":1,"name":"Plum Check","orders":["D"],"pieces":1,"cut":9,"left":3},{"bolt":2,"name":"Sand Check","orders":["A"],"pieces":1,"cut":10,"left":4},{"bolt":3,"name":"Rust Check","orders":["B","C","E"],"pieces":3,"cut":24,"left":2}]},{"id":28,"level":"Steady","title":"The Bandstand","story":"The parks crew wants bunting all the way around the wooden rail.","bolts":[{"name":"Dove Gray","stock":12,"keep":2},{"name":"Pine Stripe","stock":13,"keep":3},{"name":"Bay Twill","stock":29,"keep":1}],"orders":[15,10,9,4,8],"rules":[{"kind":"exclude","bolt":1,"a":2,"text":"The 9-yard order cannot come from Pine Stripe."},{"kind":"apart","a":2,"b":0,"text":"Use different bolts for the 9-yard and 15-yard orders."}],"solution":[2,1,0,2,2],"remainders":[3,3,2],"conditions":5,"possibilities":243,"capacity_fits":4,"solutions":1,"answer_table":[{"bolt":1,"name":"Dove Gray","orders":["C"],"pieces":1,"cut":9,"left":3},{"bolt":2,"name":"Pine Stripe","orders":["B"],"pieces":1,"cut":10,"left":3},{"bolt":3,"name":"Bay Twill","orders":["A","D","E"],"pieces":3,"cut":27,"left":2}]},{"id":29,"level":"Stretch","title":"Sunday Dinner","story":"Three generations are bringing their tables to the town hall.","bolts":[{"name":"Honey Twill","stock":13,"keep":1},{"name":"Rose Twill","stock":19,"keep":2},{"name":"Fern Check","stock":16,"keep":2},{"name":"Clay Linen","stock":12,"keep":2}],"orders":[16,3,4,11,10],"rules":[{"kind":"single","bolt":2,"text":"Cut at most one order from Fern Check."},{"kind":"either","options":[0,1],"a":4,"text":"Use Honey Twill or Rose Twill for the 10-yard order."}],"solution":[1,3,3,2,0],"remainders":[3,3,5,5],"conditions":6,"possibilities":1024,"capacity_fits":8,"solutions":1,"answer_table":[{"bolt":1,"name":"Honey Twill","orders":["E"],"pieces":1,"cut":10,"left":3},{"bolt":2,"name":"Rose Twill","orders":["A"],"pieces":1,"cut":16,"left":3},{"bolt":3,"name":"Fern Check","orders":["D"],"pieces":1,"cut":11,"left":5},{"bolt":4,"name":"Clay Linen","orders":["B","C"],"pieces":2,"cut":7,"left":5}]},{"id":30,"level":"Stretch","title":"The Reading Nook","story":"An empty alcove is getting a daybed and a pile of soft pillows.","bolts":[{"name":"Pear Twill","stock":13,"keep":2},{"name":"Corn Silk","stock":20,"keep":4},{"name":"Plum Check","stock":11,"keep":2},{"name":"Iris Linen","stock":15,"keep":2}],"orders":[8,6,2,15,11],"rules":[{"kind":"either","options":[1,2],"a":1,"text":"Use Corn Silk or Plum Check for the 6-yard order."},{"kind":"same","a":4,"b":2,"text":"Use one bolt for both the 11-yard and 2-yard orders."}],"solution":[0,2,3,1,3],"remainders":[5,5,5,2],"conditions":6,"possibilities":1024,"capacity_fits":8,"solutions":1,"answer_table":[{"bolt":1,"name":"Pear Twill","orders":["A"],"pieces":1,"cut":8,"left":5},{"bolt":2,"name":"Corn Silk","orders":["D"],"pieces":1,"cut":15,"left":5},{"bolt":3,"name":"Plum Check","orders":["B"],"pieces":1,"cut":6,"left":5},{"bolt":4,"name":"Iris Linen","orders":["C","E"],"pieces":2,"cut":13,"left":2}]},{"id":31,"level":"Stretch","title":"A Winter Display","story":"The shop next door is building a snowy hillside in its window.","bolts":[{"name":"Rust Check","stock":21,"keep":2},{"name":"Fog Cotton","stock":7,"keep":2},{"name":"Clay Linen","stock":9,"keep":3},{"name":"Plum Check","stock":18,"keep":2}],"orders":[5,9,3,4,19],"rules":[{"kind":"same","a":1,"b":0,"text":"Cut the 9-yard and 5-yard orders from the same bolt."},{"kind":"either","options":[2,3],"a":3,"text":"Use Clay Linen or Plum Check for the 4-yard order."}],"solution":[3,3,1,2,0],"remainders":[2,4,5,4],"conditions":6,"possibilities":1024,"capacity_fits":8,"solutions":1,"answer_table":[{"bolt":1,"name":"Rust Check","orders":["E"],"pieces":1,"cut":19,"left":2},{"bolt":2,"name":"Fog Cotton","orders":["C"],"pieces":1,"cut":3,"left":4},{"bolt":3,"name":"Clay Linen","orders":["D"],"pieces":1,"cut":4,"left":5},{"bolt":4,"name":"Plum Check","orders":["A","B"],"pieces":2,"cut":14,"left":4}]},{"id":32,"level":"Stretch","title":"Behind the Scenes","story":"A stagehand draws a row of dressing rooms on a brown paper bag.","bolts":[{"name":"Rose Twill","stock":16,"keep":4},{"name":"Pine Stripe","stock":27,"keep":1},{"name":"Flax Linen","stock":4,"keep":1},{"name":"Pear Twill","stock":12,"keep":2}],"orders":[13,8,11,10,3],"rules":[{"kind":"either","options":[1,2],"a":3,"text":"Use Pine Stripe or Flax Linen for the 10-yard order."},{"kind":"apart","a":4,"b":0,"text":"Use different bolts for the 3-yard and 13-yard orders."}],"solution":[1,3,0,1,2],"remainders":[5,4,1,4],"conditions":6,"possibilities":1024,"capacity_fits":7,"solutions":1,"answer_table":[{"bolt":1,"name":"Rose Twill","orders":["C"],"pieces":1,"cut":11,"left":5},{"bolt":2,"name":"Pine Stripe","orders":["A","D"],"pieces":2,"cut":23,"left":4},{"bolt":3,"name":"Flax Linen","orders":["E"],"pieces":1,"cut":3,"left":1},{"bolt":4,"name":"Pear Twill","orders":["B"],"pieces":1,"cut":8,"left":4}]},{"id":33,"level":"Stretch","title":"The Ferry Landing","story":"A new lunch counter opens at the dock on the first day of spring.","bolts":[{"name":"Corn Silk","stock":13,"keep":2},{"name":"Fig Linen","stock":25,"keep":3},{"name":"Clay Linen","stock":11,"keep":3},{"name":"Moss Denim","stock":13,"keep":1}],"orders":[13,6,9,8,11],"rules":[{"kind":"same","a":1,"b":0,"text":"Cut the 6-yard and 13-yard orders from the same bolt."},{"kind":"either","options":[0,1],"a":2,"text":"Use Corn Silk or Fig Linen for the 9-yard order."}],"solution":[1,1,0,2,3],"remainders":[4,6,3,2],"conditions":6,"possibilities":1024,"capacity_fits":8,"solutions":1,"answer_table":[{"bolt":1,"name":"Corn Silk","orders":["C"],"pieces":1,"cut":9,"left":4},{"bolt":2,"name":"Fig Linen","orders":["A","B"],"pieces":2,"cut":19,"left":6},{"bolt":3,"name":"Clay Linen","orders":["D"],"pieces":1,"cut":8,"left":3},{"bolt":4,"name":"Moss Denim","orders":["E"],"pieces":1,"cut":11,"left":2}]},{"id":34,"level":"Stretch","title":"The Pocket Garden","story":"A nursery wants rows of hanging pockets for its herb seedlings.","bolts":[{"name":"Rose Twill","stock":27,"keep":1},{"name":"Birch Print","stock":13,"keep":4},{"name":"Teal Plaid","stock":11,"keep":4},{"name":"Oak Plaid","stock":17,"keep":4}],"orders":[9,14,10,6,4],"rules":[{"kind":"apart","a":2,"b":1,"text":"Use different bolts for the 10-yard and 14-yard orders."},{"kind":"either","options":[1,3],"a":3,"text":"Use Birch Print or Oak Plaid for the 6-yard order."}],"solution":[0,0,3,1,2],"remainders":[4,7,7,7],"conditions":6,"possibilities":1024,"capacity_fits":12,"solutions":1,"answer_table":[{"bolt":1,"name":"Rose Twill","orders":["A","B"],"pieces":2,"cut":23,"left":4},{"bolt":2,"name":"Birch Print","orders":["D"],"pieces":1,"cut":6,"left":7},{"bolt":3,"name":"Teal Plaid","orders":["E"],"pieces":1,"cut":4,"left":7},{"bolt":4,"name":"Oak Plaid","orders":["C"],"pieces":1,"cut":10,"left":7}]},{"id":35,"level":"Stretch","title":"A Square Dance","story":"The dance caller has saved a sample from last year’s pennants.","bolts":[{"name":"Berry Dot","stock":10,"keep":4},{"name":"Indigo Dot","stock":7,"keep":2},{"name":"Bay Twill","stock":10,"keep":4},{"name":"Birch Print","stock":19,"keep":3}],"orders":[6,13,5,2,3],"rules":[{"kind":"either","options":[0,3],"a":4,"text":"Use Berry Dot or Birch Print for the 3-yard order."},{"kind":"same","a":4,"b":3,"text":"Cut the 3-yard and 2-yard orders from the same bolt."}],"solution":[2,3,1,0,0],"remainders":[5,2,4,6],"conditions":6,"possibilities":1024,"capacity_fits":12,"solutions":1,"answer_table":[{"bolt":1,"name":"Berry Dot","orders":["D","E"],"pieces":2,"cut":5,"left":5},{"bolt":2,"name":"Indigo Dot","orders":["C"],"pieces":1,"cut":5,"left":2},{"bolt":3,"name":"Bay Twill","orders":["A"],"pieces":1,"cut":6,"left":4},{"bolt":4,"name":"Birch Print","orders":["B"],"pieces":1,"cut":13,"left":6}]},{"id":36,"level":"Stretch","title":"The Cedar Chest","story":"A faded stack of pillowcases inspires a fresh set for the inn.","bolts":[{"name":"Lake Blue","stock":17,"keep":1},{"name":"Corn Silk","stock":17,"keep":1},{"name":"Iris Linen","stock":12,"keep":3},{"name":"Sky Cotton","stock":5,"keep":1}],"orders":[7,8,9,2,14],"rules":[{"kind":"either","options":[0,3],"a":2,"text":"Use Lake Blue or Sky Cotton for the 9-yard order."},{"kind":"exclude","bolt":1,"a":3,"text":"The 2-yard order cannot come from Corn Silk."}],"solution":[0,2,0,3,1],"remainders":[1,3,4,3],"conditions":6,"possibilities":1024,"capacity_fits":8,"solutions":1,"answer_table":[{"bolt":1,"name":"Lake Blue","orders":["A","C"],"pieces":2,"cut":16,"left":1},{"bolt":2,"name":"Corn Silk","orders":["E"],"pieces":1,"cut":14,"left":3},{"bolt":3,"name":"Iris Linen","orders":["B"],"pieces":1,"cut":8,"left":4},{"bolt":4,"name":"Sky Cotton","orders":["D"],"pieces":1,"cut":2,"left":3}]},{"id":37,"level":"Stretch","title":"The Barn Sale","story":"The auctioneer wants cloth covers for a long row of display tables.","bolts":[{"name":"Pear Twill","stock":12,"keep":2},{"name":"Elm Stripe","stock":24,"keep":3},{"name":"Teal Plaid","stock":17,"keep":4},{"name":"Fig Linen","stock":13,"keep":3}],"orders":[4,18,10,6,9],"rules":[{"kind":"single","bolt":0,"text":"Cut at most one order from Pear Twill."},{"kind":"either","options":[1,2],"a":2,"text":"Use Elm Stripe or Teal Plaid for the 10-yard order."}],"solution":[3,1,2,3,0],"remainders":[3,6,7,3],"conditions":6,"possibilities":1024,"capacity_fits":8,"solutions":1,"answer_table":[{"bolt":1,"name":"Pear Twill","orders":["E"],"pieces":1,"cut":9,"left":3},{"bolt":2,"name":"Elm Stripe","orders":["B"],"pieces":1,"cut":18,"left":6},{"bolt":3,"name":"Teal Plaid","orders":["C"],"pieces":1,"cut":10,"left":7},{"bolt":4,"name":"Fig Linen","orders":["A","D"],"pieces":2,"cut":10,"left":3}]},{"id":38,"level":"Stretch","title":"The Cake Walk","story":"The first cake has arrived, but the prize table is still bare.","bolts":[{"name":"Plum Check","stock":28,"keep":4},{"name":"Berry Dot","stock":13,"keep":2},{"name":"Fig Linen","stock":10,"keep":3},{"name":"Lake Blue","stock":18,"keep":4}],"orders":[13,11,8,5,9],"rules":[{"kind":"either","options":[2,3],"a":1,"text":"Use Fig Linen or Lake Blue for the 11-yard order."},{"kind":"apart","a":4,"b":0,"text":"Use different bolts for the 9-yard and 13-yard orders."}],"solution":[0,3,0,2,1],"remainders":[7,4,5,7],"conditions":6,"possibilities":1024,"capacity_fits":15,"solutions":1,"answer_table":[{"bolt":1,"name":"Plum Check","orders":["A","C"],"pieces":2,"cut":21,"left":7},{"bolt":2,"name":"Berry Dot","orders":["E"],"pieces":1,"cut":9,"left":4},{"bolt":3,"name":"Fig Linen","orders":["D"],"pieces":1,"cut":5,"left":5},{"bolt":4,"name":"Lake Blue","orders":["B"],"pieces":1,"cut":11,"left":7}]},{"id":39,"level":"Stretch","title":"A Place in the Sun","story":"The porch at the lighthouse needs shades before the next tour.","bolts":[{"name":"Rust Check","stock":9,"keep":4},{"name":"Gold Check","stock":22,"keep":1},{"name":"Dove Gray","stock":12,"keep":3},{"name":"Indigo Dot","stock":15,"keep":1}],"orders":[3,11,4,18,5],"rules":[{"kind":"single","bolt":3,"text":"Cut at most one order from Indigo Dot."},{"kind":"either","options":[0,3],"a":0,"text":"Use Rust Check or Indigo Dot for the 3-yard order."}],"solution":[0,3,2,1,2],"remainders":[6,4,3,4],"conditions":6,"possibilities":1024,"capacity_fits":9,"solutions":1,"answer_table":[{"bolt":1,"name":"Rust Check","orders":["A"],"pieces":1,"cut":3,"left":6},{"bolt":2,"name":"Gold Check","orders":["D"],"pieces":1,"cut":18,"left":4},{"bolt":3,"name":"Dove Gray","orders":["C","E"],"pieces":2,"cut":9,"left":3},{"bolt":4,"name":"Indigo Dot","orders":["B"],"pieces":1,"cut":11,"left":4}]},{"id":40,"level":"Stretch","title":"One Last Cut","story":"The bell over the door rings once more as you reach for the lights.","bolts":[{"name":"Rust Check","stock":14,"keep":2},{"name":"Pebble Dot","stock":12,"keep":2},{"name":"Sand Check","stock":16,"keep":4},{"name":"Flax Linen","stock":12,"keep":4}],"orders":[8,12,5,7,6],"rules":[{"kind":"exclude","bolt":1,"a":0,"text":"The 8-yard order cannot come from Pebble Dot."},{"kind":"either","options":[2,3],"a":4,"text":"Use Sand Check or Flax Linen for the 6-yard order."}],"solution":[3,0,2,1,2],"remainders":[2,5,5,4],"conditions":6,"possibilities":1024,"capacity_fits":8,"solutions":1,"answer_table":[{"bolt":1,"name":"Rust Check","orders":["B"],"pieces":1,"cut":12,"left":2},{"bolt":2,"name":"Pebble Dot","orders":["D"],"pieces":1,"cut":7,"left":5},{"bolt":3,"name":"Sand Check","orders":["C","E"],"pieces":2,"cut":11,"left":5},{"bolt":4,"name":"Flax Linen","orders":["A"],"pieces":1,"cut":8,"left":4}]}]</script>
+<script>
+'use strict';
+const el=s=>document.getElementById(s), main=el('main'), pop=el('pop'), levels=['Gentle','Steady','Stretch'], rounds=JSON.parse(el('data').textContent);
+const key='wr.log.vol16.linen.v1', boltID=j=>j+1,orderID=i=>'ABCDE'[i], pad=n=>String(n).padStart(2,'0');
+const stage=id=>rounds[id-1], done=id=>state.done.includes(id), openFor=id=>state.open||id<=2;
+function load(){
+ let saved={};try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
+ const open=saved.open===true, limit=n=>Number.isInteger(n)&&n>0&&n<=(open?40:2);
+ const drafts={};
+ for(const s of rounds)if(limit(s.id)&&Array.isArray(saved.drafts?.[s.id])){
+  drafts[s.id]=s.orders.map((_,i)=>{const j=saved.drafts[s.id][i];return Number.isInteger(j)&&j>=0&&j<s.bolts.length?j:-1});
+ }
+ const complete=Array.isArray(saved.done)?[...new Set(saved.done.filter(limit))]:[];
+ return {open,done:complete,drafts,last:limit(saved.last)?saved.last:0,level:levels.includes(saved.level)?saved.level:levels[0]};
+}
+let state=load(), current=null, picks=[], expanded=state.open;
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{el('storage').textContent='Storage is off. Keep this tab open to hold your progress.'}}
+function say(message){el('say').textContent=message}
+function topOfPage(){main.querySelector('h1').focus();window.scrollTo(0,0)}
+function act(action,text,css='',v=''){return '<button data-act="'+action+'" class="'+css+'" data-v="'+v+'">'+text+'</button>'}
+function gauge(){return '<div class="meter"><span>'+state.done.length+' of 40 solved</span><progress max="40" value="'+state.done.length+'" aria-label="Rounds solved"></progress></div>'}
+function ticket(s){
+ const locked=!openFor(s.id), mark=done(s.id), pending=state.drafts[s.id]?.some(n=>n>=0);
+ return '<button data-act="play" data-v="'+s.id+'" class="ticket spread'+(locked?' closed':'')+'"><span><span class="meta'+(mark?' finished':'')+'">'+(mark?'✓ Solved':'Round')+' '+pad(s.id)+' · '+s.level+'</span><span class="title">'+s.title+'</span></span><span class="action">'+(locked?'Locked':mark?'Review':pending?'Resume':'Play')+'</span></button>';
+}
+function entry(prefix){
+ return '<p>Use the four-digit code on page 267 of <em>The Last Bolt of Linen</em>.</p><label for="'+prefix+'code">Book code</label><div class="row"><input id="'+prefix+'code" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="'+prefix+'error">'+act('unlock','Unlock','primary')+'</div><div class="err" id="'+prefix+'error" role="alert"></div>';
+}
+function showList(){
+ el('rounds').innerHTML=rounds.filter(s=>s.level===state.level).map(ticket).join('');
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===state.level)));
+}
+function landing(jump=false){
+ current=null;el('back').hidden=true;el('help').textContent='How to play';
+ let next=rounds.find(s=>s.id===state.last&&!done(s.id))||rounds.find(s=>!done(s.id));
+ let first=state.open?(next?'<h2>At the cutting table</h2>'+ticket(next):'<h2>Every cut is accounted for.</h2><p>Choose any round below to revisit your work.</p>'):'<h2>Try two rounds</h2>'+rounds.slice(0,2).map(ticket).join('');
+ let second=state.open?'<h2>40 rounds unlocked</h2><p>Choose any level or pick up where you left off.</p>'+gauge():'<h2>Play all 40 rounds</h2>'+entry('');
+ main.innerHTML=el('welcome').innerHTML+'<div class="grid"><section>'+first+'</section><section class="paper reader">'+second+'</section></div><div class="spread" id="browse">'+(state.open?'<h2>Round list</h2>':gauge())+'<button data-act="toggle" aria-expanded="'+expanded+'" aria-controls="catalog">'+(expanded?'Hide rounds':'Browse all rounds')+'</button></div><section id="catalog" '+(expanded?'':'hidden')+'><div class="row" id="tabs" role="group" aria-label="Filter by level">'+levels.map(x=>act('level',x,'',x)).join('')+'</div><div class="list" id="rounds"></div></section><div class="bottom spread"><span>Progress stays on this device.</span>'+act('reset','Reset progress','quiet')+'</div>';
+ showList();
+ if(jump){document.querySelector('#tabs [aria-pressed=true]').focus();el('browse').scrollIntoView()}else topOfPage();
+}
+function modal(title,content,back='Close'){
+ pop.innerHTML='<h2 id="heading">'+title+'</h2><div class="dialogbody">'+content+'</div>'+act('close',back,'wide');
+ pop.showModal();pop.scrollTop=0;
+}
+function unlock(){
+ const prefix=pop.open?'modal':'', input=el(prefix+'code');
+ if(input.value.trim()!=='1616'){input.setAttribute('aria-invalid','true');el(prefix+'error').textContent='That code doesn’t match. Try the four digits on page 267.';input.focus();return}
+ const target=pop.open?Number(pop.dataset.target):0;
+ if(pop.open)pop.close();state.open=true;expanded=true;save();
+ if(target)play(target);else landing();say('All 40 rounds are unlocked.');
+}
+function help(){
+ modal('How to play','<ol><li>Each bolt is a roll of cloth. All lengths are in yards. “Keep” is the least you must leave on that bolt. You can leave more.</li><li>Read the cutting notes. Pick one bolt number for each order. Cut the whole order in one piece. A bolt can fill several orders if they fit.</li><li>Watch the yardage left on each bolt as you go. Pick a different number to change a cut, or tap the same number again to undo it.</li><li>Select “Check cuts” for a specific tip on a conflict or to finish the round.</li></ol><p>If a bolt starts with 10 yards and you must keep 2, you can cut up to 8 yards in all.</p>');
+}
+function used(s,a,j){return s.orders.reduce((sum,w,i)=>sum+(a[i]===j?w:0),0)}
+function ledger(s,a){
+ return '<table class="stock" aria-label="Cloth in yards"><thead><tr><th scope="col">Bolt</th><th scope="col">Start</th><th scope="col">Keep</th><th scope="col">Left</th></tr></thead><tbody>'+s.bolts.map((b,j)=>'<tr><th scope="row"><span class="bolt"><span class="patch">'+boltID(j)+'</span>'+b.name+'</span></th><td>'+b.stock+'</td><td>'+b.keep+'</td><td id="left'+j+'">'+(b.stock-used(s,a,j))+'</td></tr>').join('')+'</tbody></table>';
+}
+function notes(s){return '<h3>Cutting notes</h3><ol class="rules">'+s.rules.map(t=>'<li>'+t.text+'</li>').join('')+'</ol>'}
+function play(id){
+ const s=stage(id);if(!s)return;
+ if(!openFor(id)){pop.dataset.target=id;modal('Unlock round '+pad(id),entry('modal'),'Back to the list');el('modalcode').focus();return}
+ current=s;state.last=s.id;state.level=s.level;picks=state.drafts[id]??=s.orders.map(()=>-1);
+ el('back').hidden=false;el('help').textContent='Help';
+ const matrix=s.orders.map((w,i)=>'<div class="choice" role="group" aria-label="Order '+orderID(i)+', '+w+' yards"><b><span>'+orderID(i)+'</span> '+w+' yd</b>'+s.bolts.map((b,j)=>'<button data-act="cut" data-i="'+i+'" data-j="'+j+'" aria-label="Order '+orderID(i)+', '+w+' yards from bolt '+boltID(j)+', '+b.name+'">'+boltID(j)+'</button>').join('')+'</div>').join('');
+ main.innerHTML='<div class="intro"><p class="kicker" id="roundno">Round '+pad(id)+' · '+s.level+(done(id)?' · ✓ Solved':'')+'</p><h1 tabindex="-1">'+s.title+'</h1><p>'+s.story+'</p></div><div class="work"><section class="paper"><h2>Cloth on hand</h2><p>All lengths are in yards. “Keep” is the reserve. Leave at least that much on each bolt.</p>'+ledger(s,picks)+notes(s)+'</section><section class="paper"><h2>Plan the cuts</h2><p>Choose a bolt number for each order. Keep each order in one piece.</p><div class="assign" style="--count:'+s.bolts.length+'">'+matrix+'</div><div class="summary" id="summary" aria-live="polite" aria-atomic="true" aria-label="Pieces assigned and cloth left on each bolt"></div><div class="toolbar">'+act('guide','See notes')+act('hint','Hint')+act('clear','Clear cuts','quiet')+'</div><div id="hint" role="status"></div><div id="response" role="alert"></div>'+act('check','Check cuts','primary wide')+'</section></div><div class="bottom spread" id="bottom">'+gauge()+act('back','All rounds')+'</div>';
+ refresh();topOfPage();
+}
+function refresh(){
+ const s=current;
+ document.querySelectorAll('.choice button').forEach(b=>b.setAttribute('aria-pressed',String(picks[+b.dataset.i]===+b.dataset.j)));
+ el('summary').innerHTML='<b>Bolt</b><b>Pieces</b><b>Left</b>'+s.bolts.map((b,j)=>{
+  const left=b.stock-used(s,picks,j),bad=left<b.keep;
+  el('left'+j).textContent=left;
+  return '<span>'+boltID(j)+'</span><span>'+picks.filter(k=>k===j).length+'</span><span class="'+(bad?'bad':'')+'">'+(bad?(b.keep-left)+' yd short':left+' yd')+'</span>';
+ }).join('');
+ el('response').textContent='';save();
+}
+function issue(s,a){
+ for(const [j,b] of s.bolts.entries()){
+  const amount=used(s,a,j);
+  if(amount>b.stock-b.keep)return 'Bolt '+boltID(j)+' ('+b.name+') has '+b.stock+' yd. Keep '+b.keep+' yd, so you can cut only '+(b.stock-b.keep)+' yd. Your cuts add up to '+amount+' yd.';
+ }
+ for(const [i,r] of s.rules.entries()){
+  const u=a[r.a],v=a[r.b];
+  if(r.kind==='single'?a.filter(j=>j===r.bolt).length>1:
+     r.kind==='either'?u>=0&&!r.options.includes(u):
+     r.kind==='exclude'?u===r.bolt:
+     u>=0&&v>=0&&((u===v)!==(r.kind==='same')))return 'Check note '+(i+1)+'. '+r.text;
+ }
+ const blank=a.indexOf(-1);
+ if(blank>=0)return 'Pick a bolt for the '+s.orders[blank]+'-yard order before you finish.';
+ return '';
+}
+function hint(){
+ const s=current,t=s.rules.find(r=>r.kind==='same'),n=Math.max(...s.orders),target=t?s.orders[t.a]+s.orders[t.b]:n;
+ const fit=s.bolts.map((b,j)=>b.stock-b.keep>=target?boltID(j):null).filter(Boolean);
+ const [long,second]=[...s.orders].sort((a,b)=>b-a),biggest=Math.max(...s.bolts.map(b=>b.stock-b.keep));
+ if(!t&&s.bolts.length===2&&long+second>biggest&&fit.length>1){
+  el('hint').textContent='The two longest cuts need '+long+' + '+second+' = '+(long+second)+' yd. Even the largest usable length is only '+biggest+' yd. Put those cuts on separate bolts, then check the notes.';return;
+ }
+ const start=t?'The '+s.orders[t.a]+'-yard and '+s.orders[t.b]+'-yard orders need '+target+' yd on one bolt. ':'Start with the longest order, '+n+' yd. ';
+ el('hint').textContent=start+(fit.length===1?'Only bolt '+fit[0]+' has room after you set aside the amount to keep.':'After setting aside the cloth to keep, compare bolts '+(fit.length>2?fit.slice(0,-1).join(', ')+', and '+fit[fit.length-1]:fit.join(' and '))+'. Which choice leaves room for the other orders?');
+}
+function check(){
+ const s=current,problem=issue(s,picks);
+ if(problem){el('response').textContent=problem;el('response').scrollIntoView({block:'nearest'});return}
+ if(!picks.every((j,i)=>s.solution[i]===j)){el('response').textContent='Please review the cutting notes.';return}
+ if(!done(s.id))state.done.push(s.id);save();
+ el('roundno').textContent='Round '+pad(s.id)+' · '+s.level+' · ✓ Solved';el('bottom').innerHTML=gauge()+act('back','All rounds');
+ const next=rounds.find(item=>item.id>s.id&&openFor(item.id)&&!done(item.id))||rounds.find(item=>openFor(item.id)&&!done(item.id))||rounds.find(item=>!done(item.id));
+ const result=s.bolts.map((b,j)=>'<li><b>'+b.name+'</b> · '+s.orders.filter((w,k)=>picks[k]===j).join(' + ')+' yd cut, '+s.remainders[j]+' yd left.</li>').join('');
+ modal(next?'Round '+pad(s.id)+' solved':'All 40 rounds solved','<p>Every order fits, with enough cloth left on each bolt.</p><ul>'+result+'</ul>'+gauge()+(next?act('next',openFor(next.id)?'Next round · '+pad(next.id):'Unlock more rounds','primary wide',next.id):'')+act('back','All rounds','wide'),'Review cuts');
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-act]');if(!b)return;
+ const a=b.dataset.act,v=b.dataset.v;
+ if(a==='unlock')return unlock();
+ if(a==='close')return pop.close();
+ if(a==='help')return help();
+ if(a==='play')return play(+v);
+ if(a==='next'){pop.close();return play(+v)}
+ if(a==='back'){if(pop.open)pop.close();expanded=true;return landing(true)}
+ if(a==='level'){state.level=v;showList();save();say(v+' rounds.');return}
+ if(a==='toggle'){expanded=!expanded;el('catalog').hidden=!expanded;b.textContent=expanded?'Hide rounds':'Browse all rounds';b.setAttribute('aria-expanded',String(expanded));return}
+ if(a==='reset')return modal('Reset the cutting table?','<p>Erase all your cuts and solved marks on this device? Any rounds you unlocked will stay open.</p>'+act('erase','Erase progress','primary wide'),'Keep my progress');
+ if(a==='erase'){pop.close();state.done=[];state.drafts={};state.last=0;state.level=levels[0];save();landing();say('Your cuts and solved marks have been cleared.');return}
+ if(a==='guide')return modal('Round '+pad(current.id)+' · Yards',ledger(current,picks).replaceAll('id="left','id="copy')+notes(current),'Return to my cuts');
+ if(a==='hint')return hint();
+ if(a==='cut'){const i=+b.dataset.i,j=+b.dataset.j;picks[i]=picks[i]===j?-1:j;return refresh()}
+ if(a==='clear'){picks.fill(-1);el('hint').textContent='';refresh();say('All cuts in this round have been cleared.');return}
+ if(a==='check')return check();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('#code,#modalcode'))unlock()});
+landing();
+</script>
+</body>
+</html>
+
