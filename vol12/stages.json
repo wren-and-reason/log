@@ -1,0 +1,2932 @@
+[
+  {
+    "id": 1,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "DLLB",
+      "WDWL",
+      "WWBL",
+      "WDLW"
+    ],
+    "pins": [
+      [
+        1,
+        1,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile B needs a dot on its right edge."
+    ],
+    "turns": [
+      0,
+      0,
+      90,
+      0
+    ],
+    "solved": [
+      "DLLB",
+      "WDWL",
+      "LWWB",
+      "WDLW"
+    ],
+    "path": [
+      1,
+      3,
+      2
+    ],
+    "title": "The herb pots",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–D–C",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 2,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "BWLW",
+      "BBBD",
+      "WWBB",
+      "BBWW"
+    ],
+    "pins": [
+      [
+        1,
+        0,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile B needs a bar on its top edge."
+    ],
+    "turns": [
+      90,
+      180,
+      0,
+      0
+    ],
+    "solved": [
+      "WBWL",
+      "BDBB",
+      "WWBB",
+      "BBWW"
+    ],
+    "path": [
+      0,
+      2,
+      3
+    ],
+    "title": "A copper ladle",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–C–D",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 3,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "DDWW",
+      "WWLD",
+      "DWLW",
+      "DLLD"
+    ],
+    "pins": [
+      [
+        2,
+        3,
+        "L"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile C needs a leaf on its left edge."
+    ],
+    "turns": [
+      270,
+      270,
+      90,
+      0
+    ],
+    "solved": [
+      "DWWD",
+      "WLDW",
+      "WDWL",
+      "DLLD"
+    ],
+    "path": [
+      1,
+      0,
+      2
+    ],
+    "title": "Sun on the bricks",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–A–C",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 4,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "WWLL",
+      "LDWW",
+      "LDLL",
+      "WDWL"
+    ],
+    "pins": [
+      [
+        2,
+        2,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile C needs a dot on its bottom edge."
+    ],
+    "turns": [
+      0,
+      0,
+      90,
+      0
+    ],
+    "solved": [
+      "WWLL",
+      "LDWW",
+      "LLDL",
+      "WDWL"
+    ],
+    "path": [
+      0,
+      1,
+      3
+    ],
+    "title": "The little spillway",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–D",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 5,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "LBBL",
+      "WBWL",
+      "WLLW",
+      "LLWW"
+    ],
+    "pins": [
+      [
+        0,
+        3,
+        "L"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile A needs a leaf on its left edge."
+    ],
+    "turns": [
+      270,
+      180,
+      180,
+      90
+    ],
+    "solved": [
+      "BBLL",
+      "WLWB",
+      "LWWL",
+      "WLLW"
+    ],
+    "path": [
+      1,
+      3,
+      2
+    ],
+    "title": "A shady doorstep",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–D–C",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 6,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "BWLW",
+      "BLLL",
+      "WLDW",
+      "WLLW"
+    ],
+    "pins": [
+      [
+        1,
+        1,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile B needs a bar on its right edge."
+    ],
+    "turns": [
+      270,
+      90,
+      90,
+      270
+    ],
+    "solved": [
+      "WLWB",
+      "LBLL",
+      "WWLD",
+      "LLWW"
+    ],
+    "path": [
+      0,
+      2,
+      3
+    ],
+    "title": "Teacups for two",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–C–D",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 7,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "WBBW",
+      "DBWW",
+      "WLWB",
+      "BDLB"
+    ],
+    "pins": [
+      [
+        2,
+        3,
+        "L"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile C needs a leaf on its left edge."
+    ],
+    "turns": [
+      180,
+      90,
+      180,
+      0
+    ],
+    "solved": [
+      "BWWB",
+      "WDBW",
+      "WBWL",
+      "BDLB"
+    ],
+    "path": [
+      1,
+      0,
+      2
+    ],
+    "title": "The willow screen",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–A–C",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 8,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "WWBL",
+      "BLWW",
+      "BBBL",
+      "WBWD"
+    ],
+    "pins": [
+      [
+        2,
+        3,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile C needs a bar on its left edge."
+    ],
+    "turns": [
+      0,
+      0,
+      270,
+      180
+    ],
+    "solved": [
+      "WWBL",
+      "BLWW",
+      "BBLB",
+      "WDWB"
+    ],
+    "path": [
+      0,
+      1,
+      3
+    ],
+    "title": "A corner of blue",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–D",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 9,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "LLDD",
+      "DWLW",
+      "WLLW",
+      "WWDL"
+    ],
+    "pins": [
+      [
+        1,
+        1,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile B needs a dot on its right edge."
+    ],
+    "turns": [
+      90,
+      90,
+      180,
+      270
+    ],
+    "solved": [
+      "DLLD",
+      "WDWL",
+      "LWWL",
+      "WDLW"
+    ],
+    "path": [
+      1,
+      3,
+      2
+    ],
+    "title": "The orange peel",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–D–C",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 10,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "BWLW",
+      "LBBL",
+      "LWWB",
+      "BWWB"
+    ],
+    "pins": [
+      [
+        1,
+        1,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile B needs a bar on its right edge."
+    ],
+    "turns": [
+      270,
+      0,
+      270,
+      90
+    ],
+    "solved": [
+      "WLWB",
+      "LBBL",
+      "WWBL",
+      "BBWW"
+    ],
+    "path": [
+      0,
+      2,
+      3
+    ],
+    "title": "One cool stone",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–C–D",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 11,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "WWBL",
+      "BLWW",
+      "LWBW",
+      "BBLL"
+    ],
+    "pins": [
+      [
+        3,
+        1,
+        "L"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile D needs a leaf on its right edge."
+    ],
+    "turns": [
+      90,
+      90,
+      270,
+      180
+    ],
+    "solved": [
+      "LWWB",
+      "WBLW",
+      "WBWL",
+      "LLBB"
+    ],
+    "path": [
+      1,
+      0,
+      2
+    ],
+    "title": "Pots on the sill",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–A–C",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 12,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "DLWW",
+      "BWWD",
+      "LLDD",
+      "WDWL"
+    ],
+    "pins": [
+      [
+        2,
+        3,
+        "L"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile C needs a leaf on its left edge."
+    ],
+    "turns": [
+      180,
+      90,
+      180,
+      180
+    ],
+    "solved": [
+      "WWDL",
+      "DBWW",
+      "DDLL",
+      "WLWD"
+    ],
+    "path": [
+      0,
+      1,
+      3
+    ],
+    "title": "A sparrow lands",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–D",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 13,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "BDDB",
+      "WDWB",
+      "DBWW",
+      "BBWW"
+    ],
+    "pins": [
+      [
+        1,
+        1,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile B needs a dot on its right edge."
+    ],
+    "turns": [
+      180,
+      0,
+      270,
+      90
+    ],
+    "solved": [
+      "DBBD",
+      "WDWB",
+      "BWWD",
+      "WBBW"
+    ],
+    "path": [
+      1,
+      3,
+      2
+    ],
+    "title": "The side basin",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–D–C",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 14,
+    "size": 2,
+    "level": "Gentle",
+    "tiles": [
+      "BWDW",
+      "BBBD",
+      "WBBW",
+      "BBWW"
+    ],
+    "pins": [
+      [
+        1,
+        1,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile B needs a dot on its right edge."
+    ],
+    "turns": [
+      90,
+      180,
+      90,
+      0
+    ],
+    "solved": [
+      "WBWD",
+      "BDBB",
+      "WWBB",
+      "BBWW"
+    ],
+    "path": [
+      0,
+      2,
+      3
+    ],
+    "title": "At the garden tap",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–C–D",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 15,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "DWWD",
+      "BWDW",
+      "WBDW",
+      "DWWD",
+      "WDWB",
+      "WBBW",
+      "WWBD",
+      "BWWD",
+      "BDBB"
+    ],
+    "pins": [
+      [
+        8,
+        2,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile I needs a bar on its bottom edge."
+    ],
+    "turns": [
+      270,
+      180,
+      270,
+      0,
+      90,
+      0,
+      0,
+      90,
+      0
+    ],
+    "solved": [
+      "WWDD",
+      "DWBW",
+      "BDWW",
+      "DWWD",
+      "BWDW",
+      "WBBW",
+      "WWBD",
+      "DBWW",
+      "BDBB"
+    ],
+    "path": [
+      0,
+      1,
+      2,
+      5,
+      4,
+      3,
+      6,
+      7
+    ],
+    "title": "Water under glass",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–C–F–E–D–G–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 16,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "WLLW",
+      "LWBW",
+      "BBWW",
+      "LWWB",
+      "WWBB",
+      "BLLB",
+      "BBBL",
+      "BWWL",
+      "LLWW"
+    ],
+    "pins": [
+      [
+        6,
+        2,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile G needs a bar on its bottom edge."
+    ],
+    "turns": [
+      180,
+      0,
+      90,
+      270,
+      180,
+      0,
+      0,
+      270,
+      0
+    ],
+    "solved": [
+      "LWWL",
+      "LWBW",
+      "WBBW",
+      "WWBL",
+      "BBWW",
+      "BLLB",
+      "BBBL",
+      "WWLB",
+      "LLWW"
+    ],
+    "path": [
+      2,
+      1,
+      0,
+      3,
+      4,
+      7,
+      8
+    ],
+    "title": "An olive branch",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "C–B–A–D–E–H–I",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 17,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "LLWW",
+      "LWWL",
+      "BWLW",
+      "WBWL",
+      "LWWL",
+      "WWBB",
+      "WLBW",
+      "LBWW",
+      "LBBB"
+    ],
+    "pins": [
+      [
+        8,
+        1,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile I needs a bar on its right edge."
+    ],
+    "turns": [
+      270,
+      90,
+      90,
+      180,
+      270,
+      270,
+      90,
+      0,
+      180
+    ],
+    "solved": [
+      "LWWL",
+      "LLWW",
+      "WBWL",
+      "WLWB",
+      "WWLL",
+      "WBBW",
+      "WWLB",
+      "LBWW",
+      "BBLB"
+    ],
+    "path": [
+      2,
+      5,
+      4,
+      1,
+      0,
+      3,
+      6,
+      7
+    ],
+    "title": "Wind on the steps",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "C–F–E–B–A–D–G–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 18,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "BWWB",
+      "DWBW",
+      "WWDD",
+      "DBBB",
+      "DWWD",
+      "BDWW",
+      "WWBB",
+      "DDWW",
+      "DDBD"
+    ],
+    "pins": [
+      [
+        8,
+        1,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile I needs a bar on its right edge."
+    ],
+    "turns": [
+      270,
+      180,
+      180,
+      90,
+      0,
+      90,
+      90,
+      90,
+      270
+    ],
+    "solved": [
+      "WWBB",
+      "BWDW",
+      "DDWW",
+      "BDBB",
+      "DWWD",
+      "WBDW",
+      "BWWB",
+      "WDDW",
+      "DBDD"
+    ],
+    "path": [
+      0,
+      1,
+      2,
+      5,
+      4,
+      7,
+      6
+    ],
+    "title": "The clay lantern",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–C–F–E–H–G",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 19,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "BDBB",
+      "BWWB",
+      "DWWD",
+      "WLBW",
+      "WBDW",
+      "BDDD",
+      "LWWB",
+      "WDWB",
+      "WDBW"
+    ],
+    "pins": [
+      [
+        0,
+        3,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile A needs a bar on its left edge."
+    ],
+    "turns": [
+      270,
+      0,
+      180,
+      180,
+      0,
+      270,
+      270,
+      270,
+      270
+    ],
+    "solved": [
+      "DBBB",
+      "BWWB",
+      "WDDW",
+      "BWWL",
+      "WBDW",
+      "DDDB",
+      "WWBL",
+      "DWBW",
+      "DBWW"
+    ],
+    "path": [
+      2,
+      1,
+      4,
+      3,
+      6,
+      7,
+      8
+    ],
+    "title": "A striped apron",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "C–B–E–D–G–H–I",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 20,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "WBLW",
+      "BWDW",
+      "WLLW",
+      "BWWD",
+      "BWDW",
+      "WWBB",
+      "DWWL",
+      "BBWW",
+      "LBBB"
+    ],
+    "pins": [
+      [
+        8,
+        2,
+        "L"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile I needs a leaf on its bottom edge."
+    ],
+    "turns": [
+      90,
+      0,
+      270,
+      0,
+      180,
+      270,
+      270,
+      0,
+      180
+    ],
+    "solved": [
+      "WWBL",
+      "BWDW",
+      "LLWW",
+      "BWWD",
+      "DWBW",
+      "WBBW",
+      "WWLD",
+      "BBWW",
+      "BBLB"
+    ],
+    "path": [
+      0,
+      1,
+      2,
+      5,
+      4,
+      3,
+      6,
+      7
+    ],
+    "title": "The kitchen arch",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–C–F–E–D–G–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 21,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "LWWB",
+      "WDWB",
+      "WWDD",
+      "BWWD",
+      "WLWD",
+      "WWDB",
+      "DDDB",
+      "LWWD",
+      "WBDW"
+    ],
+    "pins": [
+      [
+        6,
+        2,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile G needs a dot on its bottom edge."
+    ],
+    "turns": [
+      0,
+      90,
+      270,
+      270,
+      90,
+      180,
+      0,
+      0,
+      0
+    ],
+    "solved": [
+      "LWWB",
+      "BWDW",
+      "WDDW",
+      "WWDB",
+      "DWLW",
+      "DBWW",
+      "DDDB",
+      "LWWD",
+      "WBDW"
+    ],
+    "path": [
+      2,
+      1,
+      0,
+      3,
+      4,
+      5,
+      8,
+      7
+    ],
+    "title": "A lace curtain",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "C–B–A–D–E–F–I–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 22,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "DLLL",
+      "DLWW",
+      "WDLW",
+      "WWLL",
+      "WDLW",
+      "DWLW",
+      "LWDW",
+      "WWDL",
+      "DWWL"
+    ],
+    "pins": [
+      [
+        0,
+        0,
+        "L"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile A needs a leaf on its top edge."
+    ],
+    "turns": [
+      270,
+      180,
+      270,
+      90,
+      270,
+      90,
+      90,
+      0,
+      180
+    ],
+    "solved": [
+      "LLLD",
+      "WWDL",
+      "DLWW",
+      "LWWL",
+      "DLWW",
+      "WDWL",
+      "WLWD",
+      "WWDL",
+      "WLDW"
+    ],
+    "path": [
+      1,
+      2,
+      5,
+      8,
+      7,
+      4,
+      3,
+      6
+    ],
+    "title": "Beneath the lime tree",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–C–F–I–H–E–D–G",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 23,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "LBBB",
+      "BWWB",
+      "WLBW",
+      "LWWL",
+      "LWBW",
+      "BWWB",
+      "LWWB",
+      "WLBW",
+      "BLBB"
+    ],
+    "pins": [
+      [
+        8,
+        1,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile I needs a bar on its right edge."
+    ],
+    "turns": [
+      180,
+      270,
+      270,
+      0,
+      180,
+      180,
+      270,
+      270,
+      90
+    ],
+    "solved": [
+      "BBLB",
+      "WWBB",
+      "LBWW",
+      "LWWL",
+      "BWLW",
+      "WBBW",
+      "WWBL",
+      "LBWW",
+      "BBLB"
+    ],
+    "path": [
+      1,
+      2,
+      5,
+      4,
+      3,
+      6,
+      7
+    ],
+    "title": "The red bucket",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–C–F–E–D–G–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 24,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "DBBB",
+      "BWWB",
+      "LWWL",
+      "BWWB",
+      "WBWD",
+      "LWWD",
+      "DWWD",
+      "WDWL",
+      "LLWW"
+    ],
+    "pins": [
+      [
+        0,
+        3,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile A needs a dot on its left edge."
+    ],
+    "turns": [
+      270,
+      270,
+      90,
+      0,
+      270,
+      180,
+      270,
+      270,
+      0
+    ],
+    "solved": [
+      "BBBD",
+      "WWBB",
+      "LLWW",
+      "BWWB",
+      "BWDW",
+      "WDLW",
+      "WWDD",
+      "DWLW",
+      "LLWW"
+    ],
+    "path": [
+      1,
+      2,
+      5,
+      4,
+      3,
+      6,
+      7,
+      8
+    ],
+    "title": "An old sundial",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–C–F–E–D–G–H–I",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 25,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "BWWL",
+      "LWWL",
+      "LLLB",
+      "LLWW",
+      "LWBW",
+      "WLBW",
+      "WBLW",
+      "WLWB",
+      "LBWW"
+    ],
+    "pins": [
+      [
+        2,
+        0,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile C needs a bar on its top edge."
+    ],
+    "turns": [
+      0,
+      180,
+      90,
+      180,
+      0,
+      270,
+      180,
+      90,
+      90
+    ],
+    "solved": [
+      "BWWL",
+      "WLLW",
+      "BLLL",
+      "WWLL",
+      "LWBW",
+      "LBWW",
+      "LWWB",
+      "BWLW",
+      "WLBW"
+    ],
+    "path": [
+      1,
+      0,
+      3,
+      4,
+      5,
+      8,
+      7,
+      6
+    ],
+    "title": "A basket of plums",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–A–D–E–F–I–H–G",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 26,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "DWLW",
+      "LDWW",
+      "WWLL",
+      "DDWW",
+      "WLLW",
+      "DWLW",
+      "LDDD",
+      "LWWD",
+      "WWLD"
+    ],
+    "pins": [
+      [
+        6,
+        3,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile G needs a dot on its left edge."
+    ],
+    "turns": [
+      270,
+      270,
+      180,
+      180,
+      0,
+      90,
+      180,
+      0,
+      270
+    ],
+    "solved": [
+      "WLWD",
+      "DWWL",
+      "LLWW",
+      "WWDD",
+      "WLLW",
+      "WDWL",
+      "DDLD",
+      "LWWD",
+      "WLDW"
+    ],
+    "path": [
+      0,
+      3,
+      4,
+      1,
+      2,
+      5,
+      8,
+      7
+    ],
+    "title": "An ivy wall",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–D–E–B–C–F–I–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 27,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "DBBD",
+      "WBDW",
+      "BWWD",
+      "BDBB",
+      "BWWB",
+      "BBWW",
+      "WWBB",
+      "WDWB",
+      "WDBW"
+    ],
+    "pins": [
+      [
+        0,
+        0,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile A needs a dot on its top edge."
+    ],
+    "turns": [
+      0,
+      180,
+      180,
+      180,
+      270,
+      0,
+      90,
+      90,
+      0
+    ],
+    "solved": [
+      "DBBD",
+      "DWWB",
+      "WDBW",
+      "BBBD",
+      "WWBB",
+      "BBWW",
+      "BWWB",
+      "BWDW",
+      "WDBW"
+    ],
+    "path": [
+      2,
+      1,
+      4,
+      5,
+      8,
+      7,
+      6
+    ],
+    "title": "The shaded passage",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "C–B–E–F–I–H–G",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 28,
+    "size": 3,
+    "level": "Steady",
+    "tiles": [
+      "BBLL",
+      "LWWB",
+      "BWWB",
+      "LBBB",
+      "WBBW",
+      "BWWD",
+      "WWBL",
+      "WWBB",
+      "BBBD"
+    ],
+    "pins": [
+      [
+        8,
+        2,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile I needs a dot on its bottom edge."
+    ],
+    "turns": [
+      180,
+      270,
+      90,
+      180,
+      180,
+      180,
+      90,
+      270,
+      270
+    ],
+    "solved": [
+      "LLBB",
+      "WWBL",
+      "BBWW",
+      "BBLB",
+      "BWWB",
+      "WDBW",
+      "LWWB",
+      "WBBW",
+      "BBDB"
+    ],
+    "path": [
+      1,
+      2,
+      5,
+      4,
+      7,
+      6
+    ],
+    "title": "A twine handle",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–C–F–E–H–G",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 29,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "WLBW",
+      "WLBW",
+      "BBLL",
+      "BLWW",
+      "BBWW",
+      "BBLB",
+      "LBWW",
+      "WBBW",
+      "BBLL"
+    ],
+    "pins": [
+      [
+        6,
+        3,
+        "B"
+      ],
+      [
+        8,
+        2,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile G needs a bar on its left edge.",
+      "Tile I needs a bar on its bottom edge."
+    ],
+    "turns": [
+      90,
+      270,
+      180,
+      270,
+      90,
+      0,
+      180,
+      270,
+      180
+    ],
+    "solved": [
+      "WWLB",
+      "LBWW",
+      "LLBB",
+      "LWWB",
+      "WBBW",
+      "BBLB",
+      "WWLB",
+      "BBWW",
+      "LLBB"
+    ],
+    "path": [
+      0,
+      1,
+      4,
+      3,
+      6,
+      7
+    ],
+    "title": "Two shallow pools",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–E–D–G–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 30,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "WWBB",
+      "BWDW",
+      "WWDD",
+      "DBWW",
+      "DWBW",
+      "DDWW",
+      "BDWW",
+      "BWDW",
+      "WDDW"
+    ],
+    "pins": [
+      [
+        1,
+        0,
+        "D"
+      ],
+      [
+        0,
+        0,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile B needs a dot on its top edge.",
+      "Tile A needs a bar on its top edge."
+    ],
+    "turns": [
+      90,
+      180,
+      270,
+      180,
+      180,
+      0,
+      270,
+      180,
+      0
+    ],
+    "solved": [
+      "BWWB",
+      "DWBW",
+      "WDDW",
+      "WWDB",
+      "BWDW",
+      "DDWW",
+      "DWWB",
+      "DWBW",
+      "WDDW"
+    ],
+    "path": [
+      2,
+      1,
+      0,
+      3,
+      4,
+      5,
+      8,
+      7,
+      6
+    ],
+    "title": "Shadows on marble",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "C–B–A–D–E–F–I–H–G",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 31,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "LBWW",
+      "WLWB",
+      "WBLW",
+      "WBLW",
+      "WBWL",
+      "WLBW",
+      "BBWW",
+      "BWLW",
+      "WBBW"
+    ],
+    "pins": [
+      [
+        2,
+        0,
+        "B"
+      ],
+      [
+        7,
+        2,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile C needs a bar on its top edge.",
+      "Tile H needs a bar on its bottom edge."
+    ],
+    "turns": [
+      180,
+      270,
+      270,
+      180,
+      270,
+      0,
+      180,
+      180,
+      270
+    ],
+    "solved": [
+      "WWLB",
+      "LWBW",
+      "BLWW",
+      "LWWB",
+      "BWLW",
+      "WLBW",
+      "WWBB",
+      "LWBW",
+      "BBWW"
+    ],
+    "path": [
+      0,
+      1,
+      2,
+      5,
+      4,
+      3,
+      6,
+      7,
+      8
+    ],
+    "title": "A ring of thyme",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–C–F–E–D–G–H–I",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 32,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "DLLL",
+      "WLLW",
+      "WWDD",
+      "LLWW",
+      "WLLW",
+      "DDLL",
+      "LDWW",
+      "WLLW",
+      "LDLL"
+    ],
+    "pins": [
+      [
+        0,
+        3,
+        "D"
+      ],
+      [
+        8,
+        2,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile A needs a dot on its left edge.",
+      "Tile I needs a dot on its bottom edge."
+    ],
+    "turns": [
+      270,
+      180,
+      270,
+      270,
+      0,
+      0,
+      180,
+      270,
+      90
+    ],
+    "solved": [
+      "LLLD",
+      "LWWL",
+      "WDDW",
+      "LWWL",
+      "WLLW",
+      "DDLL",
+      "WWLD",
+      "LLWW",
+      "LLDL"
+    ],
+    "path": [
+      2,
+      1,
+      4,
+      3,
+      6,
+      7
+    ],
+    "title": "Under the balcony",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "C–B–E–D–G–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 33,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "BBWW",
+      "WWBD",
+      "BDBB",
+      "WWDD",
+      "DWWD",
+      "BDDD",
+      "BDDB",
+      "BDWW",
+      "WWDD"
+    ],
+    "pins": [
+      [
+        5,
+        1,
+        "D"
+      ],
+      [
+        2,
+        1,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile F needs a dot on its right edge.",
+      "Tile C needs a bar on its right edge."
+    ],
+    "turns": [
+      270,
+      270,
+      270,
+      0,
+      90,
+      0,
+      270,
+      180,
+      180
+    ],
+    "solved": [
+      "BWWB",
+      "WBDW",
+      "DBBB",
+      "WWDD",
+      "DDWW",
+      "BDDD",
+      "DDBB",
+      "WWBD",
+      "DDWW"
+    ],
+    "path": [
+      1,
+      0,
+      3,
+      4,
+      7,
+      8
+    ],
+    "title": "The colonnade",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–A–D–E–H–I",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 34,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "WWLL",
+      "LWWL",
+      "LBLL",
+      "WLLW",
+      "WWBL",
+      "BBBL",
+      "WWBL",
+      "WBWL",
+      "WWBL"
+    ],
+    "pins": [
+      [
+        2,
+        0,
+        "L"
+      ],
+      [
+        2,
+        1,
+        "L"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile C needs a leaf on its top edge.",
+      "Tile C needs a leaf on its right edge."
+    ],
+    "turns": [
+      0,
+      90,
+      90,
+      180,
+      270,
+      180,
+      0,
+      90,
+      180
+    ],
+    "solved": [
+      "WWLL",
+      "LLWW",
+      "LLBL",
+      "LWWL",
+      "WBLW",
+      "BLBB",
+      "WWBL",
+      "LWBW",
+      "BLWW"
+    ],
+    "path": [
+      0,
+      1,
+      4,
+      3,
+      6,
+      7,
+      8
+    ],
+    "title": "The far spout",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–E–D–G–H–I",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 35,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "WDLW",
+      "WDWL",
+      "DWWD",
+      "DDWW",
+      "WWDD",
+      "DDDL",
+      "WLDW",
+      "WLDW",
+      "LLDL"
+    ],
+    "pins": [
+      [
+        5,
+        1,
+        "D"
+      ],
+      [
+        8,
+        2,
+        "L"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile F needs a dot on its right edge.",
+      "Tile I needs a leaf on its bottom edge."
+    ],
+    "turns": [
+      180,
+      90,
+      180,
+      180,
+      180,
+      270,
+      180,
+      0,
+      270
+    ],
+    "solved": [
+      "LWWD",
+      "LWDW",
+      "WDDW",
+      "WWDD",
+      "DDWW",
+      "DDLD",
+      "DWWL",
+      "WLDW",
+      "LDLL"
+    ],
+    "path": [
+      2,
+      1,
+      0,
+      3,
+      4,
+      7,
+      6
+    ],
+    "title": "Rain on the vines",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "C–B–A–D–E–H–G",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 36,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "BBWW",
+      "BWDW",
+      "BWWD",
+      "DBBB",
+      "BWWB",
+      "WWDB",
+      "BDBB",
+      "WWBB",
+      "DWWB"
+    ],
+    "pins": [
+      [
+        6,
+        3,
+        "B"
+      ],
+      [
+        3,
+        3,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile G needs a bar on its left edge.",
+      "Tile D needs a dot on its left edge."
+    ],
+    "turns": [
+      180,
+      180,
+      90,
+      270,
+      0,
+      270,
+      90,
+      0,
+      90
+    ],
+    "solved": [
+      "WWBB",
+      "DWBW",
+      "DBWW",
+      "BBBD",
+      "BWWB",
+      "WDBW",
+      "BBDB",
+      "WWBB",
+      "BDWW"
+    ],
+    "path": [
+      0,
+      1,
+      2,
+      5,
+      4,
+      7,
+      8
+    ],
+    "title": "A row of lanterns",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–C–F–E–H–I",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 37,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "LLWW",
+      "LWWB",
+      "BLLB",
+      "LBLL",
+      "WLLW",
+      "BBWW",
+      "LLBL",
+      "WWLL",
+      "BLWW"
+    ],
+    "pins": [
+      [
+        6,
+        2,
+        "L"
+      ],
+      [
+        3,
+        3,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile G needs a leaf on its bottom edge.",
+      "Tile D needs a bar on its left edge."
+    ],
+    "turns": [
+      180,
+      90,
+      180,
+      180,
+      90,
+      0,
+      90,
+      90,
+      90
+    ],
+    "solved": [
+      "WWLL",
+      "BLWW",
+      "LBBL",
+      "LLLB",
+      "WWLL",
+      "BBWW",
+      "LLLB",
+      "LWWL",
+      "WBLW"
+    ],
+    "path": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      7
+    ],
+    "title": "One square of light",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "A–B–E–F–I–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 38,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "DLLL",
+      "WWLL",
+      "WLBW",
+      "LDLL",
+      "WLLW",
+      "BWWL",
+      "LLLD",
+      "WLLW",
+      "WBLW"
+    ],
+    "pins": [
+      [
+        0,
+        0,
+        "D"
+      ],
+      [
+        6,
+        2,
+        "D"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile A needs a dot on its top edge.",
+      "Tile G needs a dot on its bottom edge."
+    ],
+    "turns": [
+      0,
+      0,
+      270,
+      180,
+      180,
+      180,
+      270,
+      90,
+      270
+    ],
+    "solved": [
+      "DLLL",
+      "WWLL",
+      "LBWW",
+      "LLLD",
+      "LWWL",
+      "WLBW",
+      "LLDL",
+      "WWLL",
+      "BLWW"
+    ],
+    "path": [
+      1,
+      2,
+      5,
+      4,
+      7,
+      8
+    ],
+    "title": "A late breeze",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–C–F–E–H–I",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 39,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "WWDB",
+      "BBWW",
+      "BBDB",
+      "DWWB",
+      "BDWW",
+      "BBDD",
+      "WDBW",
+      "BWWD",
+      "BDDD"
+    ],
+    "pins": [
+      [
+        2,
+        0,
+        "B"
+      ],
+      [
+        2,
+        1,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile C needs a bar on its top edge.",
+      "Tile C needs a bar on its right edge."
+    ],
+    "turns": [
+      90,
+      90,
+      0,
+      270,
+      0,
+      90,
+      180,
+      180,
+      0
+    ],
+    "solved": [
+      "BWWD",
+      "WBBW",
+      "BBDB",
+      "WWBD",
+      "BDWW",
+      "DBBD",
+      "BWWD",
+      "WDBW",
+      "BDDD"
+    ],
+    "path": [
+      1,
+      0,
+      3,
+      4,
+      7,
+      6
+    ],
+    "title": "The open courtyard",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "B–A–D–E–H–G",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  },
+  {
+    "id": 40,
+    "size": 3,
+    "level": "Stretch",
+    "tiles": [
+      "BDDD",
+      "WWDD",
+      "WWDB",
+      "DBBD",
+      "WWBD",
+      "BBWW",
+      "BDDB",
+      "BWWB",
+      "BWWB"
+    ],
+    "pins": [
+      [
+        3,
+        3,
+        "B"
+      ],
+      [
+        0,
+        0,
+        "B"
+      ]
+    ],
+    "clues": [
+      "Match every shared edge.",
+      "Join all waves in one channel from top to bottom.",
+      "Tile D needs a bar on its left edge.",
+      "Tile A needs a bar on its top edge."
+    ],
+    "turns": [
+      0,
+      90,
+      270,
+      90,
+      0,
+      0,
+      90,
+      0,
+      180
+    ],
+    "solved": [
+      "BDDD",
+      "DWWD",
+      "WDBW",
+      "DDBB",
+      "WWBD",
+      "BBWW",
+      "BBDD",
+      "BWWB",
+      "WBBW"
+    ],
+    "path": [
+      2,
+      1,
+      4,
+      5,
+      8,
+      7
+    ],
+    "title": "The fountain at night",
+    "edge_order": [
+      "top",
+      "right",
+      "bottom",
+      "left"
+    ],
+    "symbols": {
+      "W": "wave",
+      "D": "dot",
+      "L": "leaf",
+      "B": "bar"
+    },
+    "route": "C–B–E–F–I–H",
+    "pin_order": [
+      "tile_index_zero_based",
+      "edge_index_zero_based",
+      "symbol"
+    ]
+  }
+]
