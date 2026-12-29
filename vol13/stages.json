@@ -1,0 +1,2555 @@
+[
+  {
+    "id": 1,
+    "title": "Sunflower Sunday",
+    "level": "Gentle",
+    "setting": "A jar of sunflower seeds anchors the tablecloth in the breeze.",
+    "seats": [
+      "Lou",
+      "Ken",
+      "Wynn",
+      "Dot",
+      "Joe"
+    ],
+    "given": [
+      null,
+      0,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Joe did not receive from Dot.",
+        "rule": [
+          "skip",
+          3,
+          4
+        ]
+      },
+      {
+        "text": "Wynn did not give to Joe.",
+        "rule": [
+          "skip",
+          2,
+          4
+        ]
+      },
+      {
+        "text": "Dot gave to either Wynn or Joe.",
+        "rule": [
+          "out",
+          3,
+          2,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": 2,
+    "title": "The Basil Basket",
+    "level": "Gentle",
+    "setting": "The basil seeds are tucked into paper sleeves from a bakery.",
+    "seats": [
+      "Elsie",
+      "Tess",
+      "Dot",
+      "Hal",
+      "Glen"
+    ],
+    "given": [
+      2,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Elsie received from either Tess or Hal.",
+        "rule": [
+          "in",
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Tess did not receive from Dot.",
+        "rule": [
+          "skip",
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Glen gave to either Elsie or Hal.",
+        "rule": [
+          "out",
+          4,
+          0,
+          3
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      0,
+      4,
+      1,
+      3
+    ]
+  },
+  {
+    "id": 3,
+    "title": "The Last Sweet Peas",
+    "level": "Gentle",
+    "setting": "Only one envelope of sweet peas is left on the garden bench.",
+    "seats": [
+      "Dan",
+      "Lou",
+      "Bea",
+      "Emma",
+      "Ruby"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      0
+    ],
+    "clues": [
+      {
+        "text": "Emma received from either Dan or Bea.",
+        "rule": [
+          "in",
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Bea received from either Dan or Emma.",
+        "rule": [
+          "in",
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "text": "Emma gave to either Lou or Ruby.",
+        "rule": [
+          "out",
+          3,
+          1,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      4,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Beans by the Gate",
+    "level": "Gentle",
+    "setting": "The striped beans came from a vine that climbed the latch.",
+    "seats": [
+      "Uma",
+      "Fern",
+      "Edna",
+      "Sam",
+      "Bev"
+    ],
+    "given": [
+      null,
+      0,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Fern did not receive from Sam.",
+        "rule": [
+          "skip",
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Sam received from either Uma or Bev.",
+        "rule": [
+          "in",
+          3,
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Edna did not receive from Sam.",
+        "rule": [
+          "skip",
+          3,
+          2
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      0,
+      1,
+      4,
+      2
+    ]
+  },
+  {
+    "id": 5,
+    "title": "A Tin of Dill",
+    "level": "Gentle",
+    "setting": "Dill seeds rattle in a mint tin as the neighbors take their seats.",
+    "seats": [
+      "Lana",
+      "Ada",
+      "Eli",
+      "Rose",
+      "Bea"
+    ],
+    "given": [
+      null,
+      3,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Eli gave to either Lana or Bea.",
+        "rule": [
+          "out",
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Ada received from either Eli or Bea.",
+        "rule": [
+          "in",
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "text": "Lana did not receive from Rose.",
+        "rule": [
+          "skip",
+          3,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      3,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Poppies at Noon",
+    "level": "Gentle",
+    "setting": "The poppy seeds came from the sunny side of the porch.",
+    "seats": [
+      "Hope",
+      "Tess",
+      "Lana",
+      "Faye",
+      "Hugh"
+    ],
+    "given": [
+      1,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Lana did not receive from Hugh.",
+        "rule": [
+          "skip",
+          4,
+          2
+        ]
+      },
+      {
+        "text": "Tess gave to either Lana or Faye.",
+        "rule": [
+          "out",
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Hugh did not give to Hope.",
+        "rule": [
+          "skip",
+          4,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      2,
+      4,
+      0,
+      3
+    ]
+  },
+  {
+    "id": 7,
+    "title": "A Pinch of Parsley",
+    "level": "Gentle",
+    "setting": "Everyone can smell the parsley before the first packet opens.",
+    "seats": [
+      "Ken",
+      "Earl",
+      "Hope",
+      "Lana",
+      "Roy"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      2
+    ],
+    "clues": [
+      {
+        "text": "Earl did not receive from Hope.",
+        "rule": [
+          "skip",
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Lana gave to either Ken or Earl.",
+        "rule": [
+          "out",
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Lana gave to either Ken or Roy.",
+        "rule": [
+          "out",
+          3,
+          0,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      4,
+      3,
+      0,
+      2
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Zinnias for June",
+    "level": "Gentle",
+    "setting": "A pressed zinnia marks the page for this summer’s swap.",
+    "seats": [
+      "Lana",
+      "Eva",
+      "Phil",
+      "Flora",
+      "Faye"
+    ],
+    "given": [
+      null,
+      4,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Lana did not receive from Faye.",
+        "rule": [
+          "skip",
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Eva did not receive from Flora.",
+        "rule": [
+          "skip",
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Lana received from either Phil or Faye.",
+        "rule": [
+          "in",
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      4,
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "id": 9,
+    "title": "The Radish Row",
+    "level": "Gentle",
+    "setting": "The gardeners plan to mark the radish row with painted spoons.",
+    "seats": [
+      "Emma",
+      "Ray",
+      "Andy",
+      "Dan",
+      "Wynn"
+    ],
+    "given": [
+      1,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Dan did not receive from Andy.",
+        "rule": [
+          "skip",
+          2,
+          3
+        ]
+      },
+      {
+        "text": "No arrow connects Dan and Emma.",
+        "rule": [
+          "apart",
+          3,
+          0
+        ]
+      },
+      {
+        "text": "No arrow connects Andy and Emma.",
+        "rule": [
+          "apart",
+          2,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      3,
+      4,
+      2,
+      0
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Peppers on the Porch",
+    "level": "Gentle",
+    "setting": "The pepper packets have little red roofs drawn on the flaps.",
+    "seats": [
+      "Vera",
+      "Earl",
+      "Abel",
+      "Lee",
+      "Wynn"
+    ],
+    "given": [
+      null,
+      null,
+      3,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Wynn did not give to Vera.",
+        "rule": [
+          "skip",
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Vera gave to either Abel or Wynn.",
+        "rule": [
+          "out",
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "text": "Earl gave to either Abel or Wynn.",
+        "rule": [
+          "out",
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      2,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "id": 11,
+    "title": "A Rainy Day for Rye",
+    "level": "Gentle",
+    "setting": "Rain taps the windows as the group sorts rye seeds indoors.",
+    "seats": [
+      "Joe",
+      "Emma",
+      "Uma",
+      "Alma",
+      "Ken"
+    ],
+    "given": [
+      null,
+      null,
+      3,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Ken gave to either Emma or Uma.",
+        "rule": [
+          "out",
+          4,
+          1,
+          2
+        ]
+      },
+      {
+        "text": "No arrow connects Joe and Uma.",
+        "rule": [
+          "apart",
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Alma did not give to Joe.",
+        "rule": [
+          "skip",
+          3,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      0,
+      3,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Sweet Corn Social",
+    "level": "Gentle",
+    "setting": "The last ear of seed corn sits in a blue bowl.",
+    "seats": [
+      "Leo",
+      "Sam",
+      "Dot",
+      "Vera",
+      "Liz"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      2,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Leo gave to Sam or received from Sam.",
+        "rule": [
+          "near",
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Leo did not give to Sam.",
+        "rule": [
+          "skip",
+          0,
+          1
+        ]
+      },
+      {
+        "text": "No arrow connects Vera and Liz.",
+        "rule": [
+          "apart",
+          3,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      0,
+      4,
+      2,
+      1
+    ]
+  },
+  {
+    "id": 13,
+    "title": "The Sage Bundle",
+    "level": "Gentle",
+    "setting": "A sprig of sage is tied to the ledger with kitchen string.",
+    "seats": [
+      "Vera",
+      "Joan",
+      "Neil",
+      "Uma",
+      "Saul"
+    ],
+    "given": [
+      null,
+      null,
+      1,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Joan did not give to Uma.",
+        "rule": [
+          "skip",
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Saul received from either Joan or Uma.",
+        "rule": [
+          "in",
+          4,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Uma received from either Joan or Saul.",
+        "rule": [
+          "in",
+          3,
+          1,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      4,
+      1,
+      0,
+      3
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Lettuce for Two Beds",
+    "level": "Gentle",
+    "setting": "One envelope holds enough lettuce seed for both raised beds.",
+    "seats": [
+      "Walt",
+      "Saul",
+      "Joan",
+      "Gwen",
+      "Dan"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      0
+    ],
+    "clues": [
+      {
+        "text": "No arrow connects Saul and Walt.",
+        "rule": [
+          "apart",
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Saul gave to Joan or received from Joan.",
+        "rule": [
+          "near",
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Joan did not give to Saul.",
+        "rule": [
+          "skip",
+          2,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      2,
+      4,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 15,
+    "title": "The Marigold Map",
+    "level": "Steady",
+    "setting": "Someone has marked the sunniest spots for marigolds on a map.",
+    "seats": [
+      "Theo",
+      "Phil",
+      "Ken",
+      "Ada",
+      "Edna",
+      "Cora"
+    ],
+    "given": [
+      3,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Ken received from either Edna or Cora.",
+        "rule": [
+          "in",
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "text": "Phil received from either Ken or Cora.",
+        "rule": [
+          "in",
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "text": "Follow two arrows from Ken to reach Theo.",
+        "rule": [
+          "two",
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Ada gave to either Phil or Cora.",
+        "rule": [
+          "out",
+          3,
+          1,
+          5
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      0,
+      1,
+      5,
+      2,
+      4
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Squash on the Steps",
+    "level": "Steady",
+    "setting": "The yellow squash seeds have been drying on the back steps.",
+    "seats": [
+      "Iris",
+      "Lou",
+      "Finn",
+      "Ray",
+      "Walt",
+      "Wynn"
+    ],
+    "given": [
+      2,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Lou received from either Ray or Walt.",
+        "rule": [
+          "in",
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "text": "Ray gave to Lou or received from Lou.",
+        "rule": [
+          "near",
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Iris received from either Lou or Wynn.",
+        "rule": [
+          "in",
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "text": "Follow two arrows from Finn to reach Ray.",
+        "rule": [
+          "two",
+          2,
+          3
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      5,
+      4,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "id": 17,
+    "title": "The Carrot Ribbon",
+    "level": "Steady",
+    "setting": "A length of orange ribbon holds the carrot packets together.",
+    "seats": [
+      "Lou",
+      "Edna",
+      "Bea",
+      "Faye",
+      "Sara",
+      "Wynn"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      0
+    ],
+    "clues": [
+      {
+        "text": "No arrow connects Faye and Wynn.",
+        "rule": [
+          "apart",
+          3,
+          5
+        ]
+      },
+      {
+        "text": "Sara did not give to Bea.",
+        "rule": [
+          "skip",
+          4,
+          2
+        ]
+      },
+      {
+        "text": "Edna gave to Sara or received from Sara.",
+        "rule": [
+          "near",
+          1,
+          4
+        ]
+      },
+      {
+        "text": "Follow two arrows from Lou to reach Edna.",
+        "rule": [
+          "two",
+          0,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      3,
+      5,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 18,
+    "title": "A Bowl of Fennel",
+    "level": "Steady",
+    "setting": "The fennel seeds in the bowl smell faintly of licorice.",
+    "seats": [
+      "Neil",
+      "Dot",
+      "Ruby",
+      "Inez",
+      "Dell",
+      "Jude"
+    ],
+    "given": [
+      null,
+      null,
+      0,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Ruby received from either Dot or Inez.",
+        "rule": [
+          "in",
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Inez did not give to Dell.",
+        "rule": [
+          "skip",
+          3,
+          4
+        ]
+      },
+      {
+        "text": "Follow two arrows from Neil to reach Dell.",
+        "rule": [
+          "two",
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Inez gave to Dell or received from Dell.",
+        "rule": [
+          "near",
+          3,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      2,
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": 19,
+    "title": "A Parcel of Peas",
+    "level": "Steady",
+    "setting": "A parcel of shelling peas arrived just as the kettle boiled.",
+    "seats": [
+      "Roy",
+      "Gina",
+      "Kim",
+      "Walt",
+      "Hal",
+      "Tess"
+    ],
+    "given": [
+      null,
+      null,
+      1,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Follow two arrows from Tess to reach Hal.",
+        "rule": [
+          "two",
+          5,
+          4
+        ]
+      },
+      {
+        "text": "Roy gave to Tess or received from Tess.",
+        "rule": [
+          "near",
+          0,
+          5
+        ]
+      },
+      {
+        "text": "No arrow connects Kim and Walt.",
+        "rule": [
+          "apart",
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Tess did not receive from Walt.",
+        "rule": [
+          "skip",
+          3,
+          5
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      0,
+      1,
+      4,
+      2,
+      3
+    ]
+  },
+  {
+    "id": 20,
+    "title": "The Cucumber Fence",
+    "level": "Steady",
+    "setting": "Last year the cucumbers crossed the fence into the next yard.",
+    "seats": [
+      "Earl",
+      "Neil",
+      "Abel",
+      "Hal",
+      "Liz",
+      "Jude"
+    ],
+    "given": [
+      3,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "No arrow connects Jude and Hal.",
+        "rule": [
+          "apart",
+          5,
+          3
+        ]
+      },
+      {
+        "text": "Abel received from either Hal or Liz.",
+        "rule": [
+          "in",
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "text": "Jude gave to either Earl or Neil.",
+        "rule": [
+          "out",
+          5,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Follow two arrows from Liz to reach Earl.",
+        "rule": [
+          "two",
+          4,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      4,
+      1,
+      2,
+      5,
+      0
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Lavender Letters",
+    "level": "Steady",
+    "setting": "A note about lavender is folded into a tiny paper pouch.",
+    "seats": [
+      "Cora",
+      "Jude",
+      "Neil",
+      "Mae",
+      "Vera",
+      "Enid"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      5,
+      null
+    ],
+    "clues": [
+      {
+        "text": "No arrow connects Jude and Mae.",
+        "rule": [
+          "apart",
+          1,
+          3
+        ]
+      },
+      {
+        "text": "No arrow connects Enid and Jude.",
+        "rule": [
+          "apart",
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Follow two arrows from Enid to reach Cora.",
+        "rule": [
+          "two",
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Vera did not receive from Jude.",
+        "rule": [
+          "skip",
+          1,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      2,
+      4,
+      0,
+      5,
+      3
+    ]
+  },
+  {
+    "id": 22,
+    "title": "The Flax Patch",
+    "level": "Steady",
+    "setting": "The neighbors have saved blue flax seeds for the corner lot.",
+    "seats": [
+      "Neil",
+      "Gina",
+      "Ted",
+      "Roy",
+      "Saul",
+      "Theo"
+    ],
+    "given": [
+      5,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Roy did not receive from Gina.",
+        "rule": [
+          "skip",
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Follow two arrows from Ted to reach Neil.",
+        "rule": [
+          "two",
+          2,
+          0
+        ]
+      },
+      {
+        "text": "No arrow connects Neil and Gina.",
+        "rule": [
+          "apart",
+          0,
+          1
+        ]
+      },
+      {
+        "text": "No arrow connects Saul and Gina.",
+        "rule": [
+          "apart",
+          4,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      2,
+      4,
+      1,
+      0,
+      3
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Pumpkins for the Fair",
+    "level": "Steady",
+    "setting": "The smallest packet holds seeds from the largest pumpkin.",
+    "seats": [
+      "Lou",
+      "Hank",
+      "Kit",
+      "Wynn",
+      "Hope",
+      "Jane"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      2,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Follow two arrows from Kit to reach Jane.",
+        "rule": [
+          "two",
+          2,
+          5
+        ]
+      },
+      {
+        "text": "Hope gave to Jane or received from Jane.",
+        "rule": [
+          "near",
+          4,
+          5
+        ]
+      },
+      {
+        "text": "No arrow connects Hope and Lou.",
+        "rule": [
+          "apart",
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Wynn received from either Lou or Hope.",
+        "rule": [
+          "in",
+          3,
+          0,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      0,
+      4,
+      2,
+      5,
+      1
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Thyme at the Window",
+    "level": "Steady",
+    "setting": "The thyme seeds are easier to see by the window.",
+    "seats": [
+      "Hope",
+      "Flora",
+      "Uma",
+      "Bea",
+      "Nora",
+      "Neil"
+    ],
+    "given": [
+      null,
+      4,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Uma did not give to Hope.",
+        "rule": [
+          "skip",
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Neil gave to either Uma or Bea.",
+        "rule": [
+          "out",
+          5,
+          2,
+          3
+        ]
+      },
+      {
+        "text": "No arrow connects Uma and Bea.",
+        "rule": [
+          "apart",
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Follow two arrows from Nora to reach Neil.",
+        "rule": [
+          "two",
+          4,
+          5
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      4,
+      5,
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "id": 25,
+    "title": "The Tomato Postcard",
+    "level": "Steady",
+    "setting": "A postcard shows the tomato plants that grew here last July.",
+    "seats": [
+      "Kay",
+      "Emma",
+      "Kit",
+      "Rene",
+      "Abel",
+      "Hal"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      4,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Follow two arrows from Hal to reach Rene.",
+        "rule": [
+          "two",
+          5,
+          3
+        ]
+      },
+      {
+        "text": "No arrow connects Kit and Emma.",
+        "rule": [
+          "apart",
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Kay did not receive from Kit.",
+        "rule": [
+          "skip",
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Rene received from either Kay or Emma.",
+        "rule": [
+          "in",
+          3,
+          0,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      3,
+      5,
+      4,
+      0,
+      1
+    ]
+  },
+  {
+    "id": 26,
+    "title": "A Garland of Gourds",
+    "level": "Steady",
+    "setting": "Dried gourds hang above the table on a length of twine.",
+    "seats": [
+      "Joe",
+      "Ray",
+      "Faye",
+      "Dan",
+      "Beth",
+      "Rene"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      0
+    ],
+    "clues": [
+      {
+        "text": "Three arrows from Joe lead to Faye.",
+        "rule": [
+          "across",
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Beth gave to either Dan or Rene.",
+        "rule": [
+          "out",
+          4,
+          3,
+          5
+        ]
+      },
+      {
+        "text": "Joe did not give to Ray.",
+        "rule": [
+          "skip",
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Faye gave to Beth or received from Beth.",
+        "rule": [
+          "near",
+          2,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      2,
+      4,
+      1,
+      5,
+      0
+    ]
+  },
+  {
+    "id": 27,
+    "title": "The Lupine Label",
+    "level": "Steady",
+    "setting": "A faded label shows a purple lupine beside a stone wall.",
+    "seats": [
+      "Wynn",
+      "Bea",
+      "Eva",
+      "Carl",
+      "Flora",
+      "Bess"
+    ],
+    "given": [
+      null,
+      null,
+      1,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Three arrows from Eva lead to Carl.",
+        "rule": [
+          "across",
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Flora did not give to Bess.",
+        "rule": [
+          "skip",
+          4,
+          5
+        ]
+      },
+      {
+        "text": "Flora did not give to Eva.",
+        "rule": [
+          "skip",
+          4,
+          2
+        ]
+      },
+      {
+        "text": "No arrow connects Bess and Wynn.",
+        "rule": [
+          "apart",
+          5,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      5,
+      1,
+      4,
+      0,
+      3
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Kale by the Creek",
+    "level": "Steady",
+    "setting": "The kale seeds came from a garden down by the creek.",
+    "seats": [
+      "Gina",
+      "Ted",
+      "Cal",
+      "Ken",
+      "Ava",
+      "Dell"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      2
+    ],
+    "clues": [
+      {
+        "text": "Ava gave to Ken or received from Ken.",
+        "rule": [
+          "near",
+          4,
+          3
+        ]
+      },
+      {
+        "text": "Cal gave to either Gina or Ava.",
+        "rule": [
+          "out",
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Three arrows from Ken lead to Cal.",
+        "rule": [
+          "across",
+          3,
+          2
+        ]
+      },
+      {
+        "text": "No arrow connects Ava and Dell.",
+        "rule": [
+          "apart",
+          4,
+          5
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      5,
+      0,
+      1,
+      3,
+      2
+    ]
+  },
+  {
+    "id": 29,
+    "title": "The Morning Glories",
+    "level": "Stretch",
+    "setting": "The first morning glory of the season opened before breakfast.",
+    "seats": [
+      "Jude",
+      "Dell",
+      "Hank",
+      "Bess",
+      "Cora",
+      "Joe"
+    ],
+    "given": [
+      null,
+      null,
+      4,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "No arrow connects Jude and Hank.",
+        "rule": [
+          "apart",
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Joe gave to either Jude or Dell.",
+        "rule": [
+          "out",
+          5,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Two arrows from Jude do not lead to Joe.",
+        "rule": [
+          "far",
+          0,
+          5
+        ]
+      },
+      {
+        "text": "Jude did not receive from Joe.",
+        "rule": [
+          "skip",
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Hank received from either Jude or Dell.",
+        "rule": [
+          "in",
+          2,
+          0,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      2,
+      4,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "id": 30,
+    "title": "A Pot of Chives",
+    "level": "Stretch",
+    "setting": "A pot of chives holds the place cards upright in the wind.",
+    "seats": [
+      "Fern",
+      "Dell",
+      "Hugh",
+      "Hank",
+      "Iris",
+      "Sam"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      5,
+      null
+    ],
+    "clues": [
+      {
+        "text": "No arrow connects Iris and Dell.",
+        "rule": [
+          "apart",
+          4,
+          1
+        ]
+      },
+      {
+        "text": "Fern did not receive from Hank.",
+        "rule": [
+          "skip",
+          3,
+          0
+        ]
+      },
+      {
+        "text": "No arrow connects Hank and Hugh.",
+        "rule": [
+          "apart",
+          3,
+          2
+        ]
+      },
+      {
+        "text": "Two arrows from Hugh do not lead to Sam.",
+        "rule": [
+          "far",
+          2,
+          5
+        ]
+      },
+      {
+        "text": "Hank gave to either Fern or Dell.",
+        "rule": [
+          "out",
+          3,
+          0,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      4,
+      2,
+      0,
+      1,
+      5,
+      3
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Snapdragons in Ink",
+    "level": "Stretch",
+    "setting": "A neighbor has sketched a snapdragon on each envelope.",
+    "seats": [
+      "Lou",
+      "Jesse",
+      "Vera",
+      "Andy",
+      "Cora",
+      "Nora"
+    ],
+    "given": [
+      null,
+      null,
+      3,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Jesse received from either Andy or Cora.",
+        "rule": [
+          "in",
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "text": "Two arrows from Andy do not lead to Jesse.",
+        "rule": [
+          "far",
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Nora gave to either Lou or Cora.",
+        "rule": [
+          "out",
+          5,
+          0,
+          4
+        ]
+      },
+      {
+        "text": "No arrow connects Andy and Nora.",
+        "rule": [
+          "apart",
+          3,
+          5
+        ]
+      },
+      {
+        "text": "No arrow connects Andy and Jesse.",
+        "rule": [
+          "apart",
+          3,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      2,
+      3,
+      0,
+      1,
+      4
+    ]
+  },
+  {
+    "id": 32,
+    "title": "The Turnip Sack",
+    "level": "Stretch",
+    "setting": "The turnip seeds arrived in a sack sewn from an old apron.",
+    "seats": [
+      "Neil",
+      "Gina",
+      "Elsie",
+      "Roy",
+      "Earl",
+      "Ken"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      4,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "No arrow connects Ken and Elsie.",
+        "rule": [
+          "apart",
+          5,
+          2
+        ]
+      },
+      {
+        "text": "Gina received from either Neil or Ken.",
+        "rule": [
+          "in",
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "text": "Neil received from either Elsie or Ken.",
+        "rule": [
+          "in",
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "text": "Earl did not give to Ken.",
+        "rule": [
+          "skip",
+          4,
+          5
+        ]
+      },
+      {
+        "text": "Two arrows from Ken do not lead to Earl.",
+        "rule": [
+          "far",
+          5,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      3,
+      0,
+      4,
+      2,
+      1
+    ]
+  },
+  {
+    "id": 33,
+    "title": "A Bouquet of Cosmos",
+    "level": "Stretch",
+    "setting": "Pink cosmos flowers lean over the ledger as the swap begins.",
+    "seats": [
+      "Neil",
+      "Dell",
+      "Sara",
+      "Zara",
+      "Edna",
+      "Theo"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      5,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Sara received from either Zara or Theo.",
+        "rule": [
+          "in",
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "text": "Zara received from either Neil or Sara.",
+        "rule": [
+          "in",
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Two arrows from Neil do not lead to Theo.",
+        "rule": [
+          "far",
+          0,
+          5
+        ]
+      },
+      {
+        "text": "Two arrows from Dell do not lead to Zara.",
+        "rule": [
+          "far",
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Dell gave to Neil or received from Neil.",
+        "rule": [
+          "near",
+          1,
+          0
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      4,
+      3,
+      0,
+      5,
+      2
+    ]
+  },
+  {
+    "id": 34,
+    "title": "The Spinach Envelope",
+    "level": "Stretch",
+    "setting": "A green thumbprint marks the envelope of spinach seeds.",
+    "seats": [
+      "Saul",
+      "Ray",
+      "Hank",
+      "Zara",
+      "Kay",
+      "Sara"
+    ],
+    "given": [
+      null,
+      3,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Hank did not give to Ray.",
+        "rule": [
+          "skip",
+          2,
+          1
+        ]
+      },
+      {
+        "text": "No arrow connects Ray and Sara.",
+        "rule": [
+          "apart",
+          1,
+          5
+        ]
+      },
+      {
+        "text": "Two arrows from Ray do not lead to Sara.",
+        "rule": [
+          "far",
+          1,
+          5
+        ]
+      },
+      {
+        "text": "Ray did not receive from Saul.",
+        "rule": [
+          "skip",
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Saul received from either Hank or Kay.",
+        "rule": [
+          "in",
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      5,
+      3,
+      0,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": 35,
+    "title": "The Pansy Border",
+    "level": "Stretch",
+    "setting": "A pencil sketch shows where the new pansies will go.",
+    "seats": [
+      "Ken",
+      "Jesse",
+      "Kay",
+      "Dan",
+      "Vera",
+      "Fern"
+    ],
+    "given": [
+      null,
+      null,
+      0,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Vera did not give to Jesse.",
+        "rule": [
+          "skip",
+          4,
+          1
+        ]
+      },
+      {
+        "text": "Two arrows from Fern do not lead to Kay.",
+        "rule": [
+          "far",
+          5,
+          2
+        ]
+      },
+      {
+        "text": "Two arrows from Ken do not lead to Vera.",
+        "rule": [
+          "far",
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Vera gave to Fern or received from Fern.",
+        "rule": [
+          "near",
+          4,
+          5
+        ]
+      },
+      {
+        "text": "Ken gave to either Dan or Fern.",
+        "rule": [
+          "out",
+          0,
+          3,
+          5
+        ]
+      }
+    ],
+    "answer": [
+      3,
+      4,
+      0,
+      1,
+      5,
+      2
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Okra in the Shade",
+    "level": "Stretch",
+    "setting": "The gardeners count out the round okra seeds under a maple.",
+    "seats": [
+      "Walt",
+      "Phil",
+      "Uma",
+      "Carl",
+      "Mae",
+      "Faye"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      0,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Walt gave to either Phil or Uma.",
+        "rule": [
+          "out",
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Two arrows from Mae do not lead to Uma.",
+        "rule": [
+          "far",
+          4,
+          2
+        ]
+      },
+      {
+        "text": "No arrow connects Faye and Carl.",
+        "rule": [
+          "apart",
+          5,
+          3
+        ]
+      },
+      {
+        "text": "Faye did not receive from Phil.",
+        "rule": [
+          "skip",
+          1,
+          5
+        ]
+      },
+      {
+        "text": "Faye did not receive from Uma.",
+        "rule": [
+          "skip",
+          2,
+          5
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      3,
+      4,
+      0,
+      5,
+      1
+    ]
+  },
+  {
+    "id": 37,
+    "title": "The Melon Slice",
+    "level": "Stretch",
+    "setting": "A slice of melon is drawn beside the date in the ledger.",
+    "seats": [
+      "Walt",
+      "Ken",
+      "Max",
+      "Bea",
+      "Gina",
+      "Uma"
+    ],
+    "given": [
+      2,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Bea gave to Ken or received from Ken.",
+        "rule": [
+          "near",
+          3,
+          1
+        ]
+      },
+      {
+        "text": "Uma gave to either Bea or Gina.",
+        "rule": [
+          "out",
+          5,
+          3,
+          4
+        ]
+      },
+      {
+        "text": "No arrow connects Gina and Ken.",
+        "rule": [
+          "apart",
+          4,
+          1
+        ]
+      },
+      {
+        "text": "Two arrows from Max do not lead to Bea.",
+        "rule": [
+          "far",
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Ken gave to either Bea or Uma.",
+        "rule": [
+          "out",
+          1,
+          3,
+          5
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      5,
+      3,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "id": 38,
+    "title": "A Clover Corner",
+    "level": "Stretch",
+    "setting": "The clover seeds will fill a bare corner by the tool shed.",
+    "seats": [
+      "Ava",
+      "Ken",
+      "Jesse",
+      "Enid",
+      "Saul",
+      "Phil"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      5,
+      null,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Saul gave to either Ken or Enid.",
+        "rule": [
+          "out",
+          4,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "No arrow connects Ava and Enid.",
+        "rule": [
+          "apart",
+          0,
+          3
+        ]
+      },
+      {
+        "text": "Two arrows from Jesse do not lead to Saul.",
+        "rule": [
+          "far",
+          2,
+          4
+        ]
+      },
+      {
+        "text": "Phil did not give to Ava.",
+        "rule": [
+          "skip",
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Saul gave to either Ava or Ken.",
+        "rule": [
+          "out",
+          4,
+          0,
+          1
+        ]
+      }
+    ],
+    "answer": [
+      2,
+      0,
+      3,
+      5,
+      1,
+      4
+    ]
+  },
+  {
+    "id": 39,
+    "title": "The Aster Stamp",
+    "level": "Stretch",
+    "setting": "The final packet in the basket bears a stamp shaped like an aster.",
+    "seats": [
+      "Leon",
+      "Liz",
+      "Lou",
+      "Saul",
+      "Mae",
+      "Gwen"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      2
+    ],
+    "clues": [
+      {
+        "text": "Lou gave to either Leon or Saul.",
+        "rule": [
+          "out",
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "text": "Two arrows from Liz do not lead to Gwen.",
+        "rule": [
+          "far",
+          1,
+          5
+        ]
+      },
+      {
+        "text": "Leon gave to either Liz or Gwen.",
+        "rule": [
+          "out",
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "text": "Leon did not receive from Mae.",
+        "rule": [
+          "skip",
+          4,
+          0
+        ]
+      },
+      {
+        "text": "No arrow connects Mae and Gwen.",
+        "rule": [
+          "apart",
+          4,
+          5
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      4,
+      0,
+      5,
+      3,
+      2
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Hollyhock Homecoming",
+    "level": "Stretch",
+    "setting": "Seeds from the old hollyhocks have made their way back home.",
+    "seats": [
+      "Carl",
+      "Ray",
+      "Kit",
+      "Nora",
+      "Hugh",
+      "Joan"
+    ],
+    "given": [
+      null,
+      null,
+      null,
+      null,
+      2,
+      null
+    ],
+    "clues": [
+      {
+        "text": "Two arrows from Joan do not lead to Nora.",
+        "rule": [
+          "far",
+          5,
+          3
+        ]
+      },
+      {
+        "text": "Hugh did not receive from Nora.",
+        "rule": [
+          "skip",
+          3,
+          4
+        ]
+      },
+      {
+        "text": "Joan gave to either Carl or Nora.",
+        "rule": [
+          "out",
+          5,
+          0,
+          3
+        ]
+      },
+      {
+        "text": "Two arrows from Carl do not lead to Kit.",
+        "rule": [
+          "far",
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Joan gave to either Carl or Hugh.",
+        "rule": [
+          "out",
+          5,
+          0,
+          4
+        ]
+      }
+    ],
+    "answer": [
+      1,
+      4,
+      3,
+      5,
+      2,
+      0
+    ]
+  }
+]
