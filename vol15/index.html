@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en-US" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F7F1E3">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; font-src 'none'; frame-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The Sign Painter’s Missing Vowels · LOG · Volume 15</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--paper:#F7F1E3;--pine:#163e35;--green:#1e5145;--ink:#242e29;--gold:#a36d2e;--brass:#794419;--line:#cab998;--white:#fffcf4;--pale:#e6ebdd;--serif:Georgia,"Times New Roman",serif;--rust:#852e1b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.45 "Segoe UI",Arial,sans-serif;-webkit-text-size-adjust:100%}
+button,input{color:var(--pine);background:var(--white);border:1.5px solid #61786c;border-radius:9px;min-width:52px;min-height:52px;padding:.58rem .95rem;font:600 1.18rem/1.25 "Segoe UI",Arial,sans-serif;touch-action:manipulation}
+button{cursor:pointer}
+button:hover{box-shadow:0 0 0 2px var(--gold)}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid #8c4119;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+[hidden]{display:none!important}
+.primary,[aria-pressed="true"]{color:white;background:var(--green);border-color:var(--pine)}
+.primary:hover,[aria-pressed="true"]:hover{background:var(--pine)}
+.quiet{border-color:transparent;background:none;padding-inline:8px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.wrap{max-width:1152px;margin:auto;width:92%}
+header,.row,.brand,nav,footer,.spread,.meter,.tabs{display:flex;align-items:center;gap:12px}
+header,.spread{justify-content:space-between}
+header{padding:13px 0;border-bottom:3px double var(--line)}
+.brand,h1,h2,h3,.plate,.name{font-family:var(--serif);font-weight:bold;color:var(--pine);line-height:1.12;text-wrap:balance}
+.brand{font-size:1.75rem;letter-spacing:-.8px;gap:8px}
+.owl{height:50px;width:50px;flex-shrink:0}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.25rem,4.8vw,4rem);letter-spacing:-.035em}
+h2{font-size:clamp(1.65rem,3.2vw,2.1rem);letter-spacing:-.025em}
+h3{font-size:1.42rem}
+.over,.eyebrow{font-weight:650;color:var(--brass);line-height:1.35}
+.over{letter-spacing:.085em;text-transform:uppercase}
+.hero,.first,.work,.list{display:grid;gap:clamp(20px,3.7vw,48px);align-items:center}
+.hero{grid-template-columns:1.25fr 1fr;padding:30px 0;border-bottom:1.5px solid var(--line)}
+.hero h1{margin:.45rem 0 .8rem}
+.hero p:last-child{font-size:1.3rem;text-wrap:pretty;max-width:32rem}
+.art{width:100%;display:block;height:auto}
+.first{grid-template-columns:1.24fr 1fr;align-items:stretch;margin:28px 0}
+.first h2{margin-bottom:14px}
+.panel,.card,dialog{background:var(--white);border:1.5px solid #bfaf91;border-radius:15px;box-shadow:0 3px 0 #d7c5a772}
+.panel,dialog{padding:clamp(18px,2.8vw,30px)}
+.card{display:flex;align-items:center;text-align:left;padding:16px 20px;gap:15px;width:100%;line-height:1.3}
+.card .name{font-size:1.68rem;display:block;margin-top:5px}
+.card .go{margin-left:auto}
+.card.new+.card{margin-top:12px}
+.go{padding:.58rem .86rem;border-radius:9px;min-width:82px;text-align:center;display:block}
+.locked .go{background:var(--pale);color:var(--pine)}
+.done{color:var(--green)}
+.reader{background:var(--pale);border-color:#9da586;outline:1px solid #b3bea6;outline-offset:-7px;align-content:center}
+.reader p{margin-bottom:.8rem}
+label{display:block;font-weight:600;margin-bottom:6px}
+.row button{flex:none}.row input{flex:1}input{width:100%;min-width:0;letter-spacing:.25em;text-align:center;font-size:1.4rem}
+.err,#feedback,.warning{color:var(--rust);font-weight:600}
+.err:not(:empty),.warning:not(:empty){margin-top:10px}
+#progress{border-top:1.5px solid var(--line);padding:17px 0 0}
+.meter{font-weight:600;color:var(--pine);flex-wrap:wrap}
+progress{min-width:105px;max-width:300px;flex:1;height:15px;border:0;background:#d6c9ad;accent-color:var(--green);border-radius:1em;overflow:hidden}
+progress::-webkit-progress-bar{background:#d6c9ad}
+progress::-webkit-progress-value{background:var(--green)}
+#catalog{padding-top:22px}
+.tabs{margin:17px 0;gap:8px}
+.tabs button{flex:1;padding:8px 3px}
+.list{grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.casehead{text-align:center;margin:22px 0}
+.casehead h1{font-size:clamp(2rem,4vw,3rem);margin:6px 0 8px}
+.work{grid-template-columns:1fr 1fr;align-items:start}
+#boards{margin:12px 0}
+.sign{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center}
+.sign:last-child{border-bottom:1px solid var(--line)}
+.plate{display:block;font-size:clamp(1.24rem,2.3vw,1.8rem);text-align:center;letter-spacing:.03em;color:var(--white);background:var(--pine);border:1px solid var(--pine);outline:1px solid #d8b271;outline-offset:-5px;padding:16px 5px;border-radius:6px}
+.words{color:var(--pine);font-size:1.125rem;font-weight:600;line-height:1.4}
+#order{color:var(--brass);letter-spacing:.05em;font:bold 1.4rem/1.5 var(--serif);margin:2px 0}
+.notes{padding-inline-start:1.35em;margin:6px 0 14px}
+.notes li{margin-bottom:6px}
+.palette{display:grid;gap:9px;margin:13px auto}
+.vrow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;align-items:center;max-width:100%}
+.vrow button{padding:0;font-size:1.3rem;min-height:55px}
+.vrow button[aria-pressed="true"]{box-shadow:inset 0 0 0 3px var(--white);border:2px solid var(--pine);text-decoration:underline;text-underline-offset:4px}
+.symbol{font-size:1.72rem;color:var(--pine);text-align:center}
+.lead{margin-top:7px}
+.preview{background:var(--pale);padding:13px;border-radius:8px;margin:18px 0 10px}
+#paint{display:flex;gap:6px 18px;flex-wrap:wrap;color:var(--pine);font:700 1.36rem/1.32 var(--serif);margin-top:6px;letter-spacing:.04em}
+.wide{width:100%;margin-top:10px}
+.extras{margin-top:8px;gap:6px;flex-wrap:wrap}.extras button{padding-inline:8px}.checklist .sign{margin:6px 0}.checklist .plate{font-size:1.25rem}
+#hint:empty,#feedback:empty{display:none}
+#feedback,#hint{padding:12px;background:#ffeee1;border-left:4px solid var(--rust);margin-top:10px}
+#hint{background:#ffefca;color:#684114;border-color:var(--gold)}
+#foot{border-top:1px solid var(--line);margin-top:25px;padding-top:13px}
+footer{margin:24px 0;padding:19px 0;border-top:1px solid var(--line);justify-content:center;text-align:center;font:1.125rem/1.5 var(--serif);color:#5b4e39;flex-wrap:wrap}
+dialog{width:min(93%,540px);color:var(--ink);max-height:92vh;overscroll-behavior:contain}
+dialog::backdrop{background:#1027219c}
+dialog p{margin:14px 0}
+dialog li{margin-bottom:12px}
+dialog ol{padding-left:24px}
+body:has(dialog[open]){overflow:hidden}
+#topmsg{font-weight:600;color:var(--green)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);border:0}
+@media(max-width:850px){
+ .wrap{max-width:642px}
+ .first,.work,.list{grid-template-columns:minmax(0,1fr)}
+ .hero{gap:7px;grid-template-columns:1.25fr 1fr}
+ .hero h1{font-size:2.35rem}
+ .hero p:last-child{font-size:1.16rem}
+ .plate{font-size:1.55rem}
+ .casehead{margin:16px 0}
+ .first{margin:22px 0}
+ .sign{padding:8px 0}
+}
+@media(max-width:585px){
+ .brand{font-size:1.36rem;gap:3px}
+ .owl{width:34px;height:34px}
+ header{padding:7px 0;gap:4px}
+ nav{gap:4px}
+ nav button,header .quiet{padding:4px;font-size:1.125rem}
+ .hero{grid-template-columns:1fr;padding:17px 0 8px;gap:0}
+ .hero h1{font-size:clamp(2.06rem,9.1vw,2.55rem)}
+ .hero p:last-child{font-size:1.125rem}
+ .art{max-width:277px;margin:0 auto}
+ .over{letter-spacing:.04em}
+ .card .name{font-size:1.36rem}
+ .card{padding:12px;gap:6px}
+ .go{min-width:70px;padding:10px}
+ .meter{gap:8px}
+ .meter progress{max-width:none;min-width:82px}
+ .meter b{font-size:1.125rem}
+ #progress{align-items:start;flex-direction:column}
+ #progress .meter{width:100%}
+ #toggle{width:100%}
+ .sign{gap:8px;grid-template-columns:1.05fr 1fr}
+ .plate{font-size:clamp(1.125rem,5.7vw,1.45rem);letter-spacing:0}
+ .panel.paintbox{padding:14px 10px}
+ .vrow{gap:4px;grid-template-columns:minmax(24px,.8fr) repeat(5,minmax(48px,1fr))}
+ .vrow button{min-width:48px;min-height:52px}
+ .palette{gap:7px}
+ .words{font-size:1.125rem}
+ .symbol{font-size:1.45rem}
+ .tabs button{font-size:1.125rem}
+ #foot{flex-wrap:wrap}
+ footer{gap:4px;text-wrap:balance}header:has(#home:not([hidden])) .brand{font-size:1.15rem}nav{flex:none;white-space:nowrap}
+}
+@media(max-width:370px){
+ .wrap{width:95%}
+ .vrow{gap:2px}
+ .brand{font-size:1.125rem}header:has(#home:not([hidden])) .owl{display:none}
+ .plate{font-size:1.125rem}
+ .eyebrow{letter-spacing:-.03em}
+ .card{padding:10px 8px}
+ .tabs{gap:4px}
+ .extras button{padding-inline:7px}
+ .row{gap:6px}
+}
+@media(forced-colors:active){[aria-pressed=true]{outline:3px double currentColor}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" class="sr"><defs><symbol id="owl" viewBox="0 0 60 60">
+  <path fill="#163f37" d="M8 5c7 1 13 4 16 6q6-2 12 0c3-2 9-5 16-6l-2 15c7 11 1 29-20 36C9 49 3 31 10 20Z"/>
+  <path fill="#f7f1e3" d="M12 13q12 2 18 10 6-8 18-10l-3 6c10 11-5 22-15 13-10 9-25-2-15-13Z"/>
+  <g fill="#163f37"><circle cx="21" cy="25" r="6"/><circle cx="39" cy="25" r="6"/></g>
+  <g fill="#f7f1e3"><circle cx="23" cy="23" r="2"/><circle cx="41" cy="23" r="2"/></g>
+  <path fill="#da9f45" d="m25 31 5-5 5 5-5 6Z"/>
+  <path fill="none" stroke="#eed8a5" stroke-width="2" stroke-linecap="round" d="m20 39 3 3 3-3m8 0 3 3 3-3m-13 6 3 3 3-3"/>
+  <path stroke="#163f37" stroke-width="3" stroke-linecap="round" d="M10 54h40"/>
+ </symbol></defs></svg>
+<div class="wrap">
+<header><div class="brand"><svg aria-hidden="true" class="owl"><use href="#owl"/></svg>Wren &amp; Reason</div><nav aria-label="Game"><button class="quiet" data-action="home" id="home" hidden>Orders</button><button class="quiet" data-action="help">How to play</button></nav></header>
+<p class="warning" id="storage" role="status"></p>
+<p class="sr" id="announce" role="status" aria-live="polite"></p>
+<main id="app"></main>
+<footer>Wren &amp; Reason · Eunju&nbsp;Song · LOG · Volume&nbsp;15</footer>
+</div>
+<dialog id="pop" aria-labelledby="heading"></dialog>
+<template id="shop">
+<div class="hero">
+<div><p class="over">LOG · Volume 15</p><h1 tabindex="-1">The Sign Painter’s Missing Vowels</h1><p>Forty orders are waiting at the sign shop. Match each symbol to a vowel and watch the lettering take shape.</p></div>
+<svg class="art" viewBox="0 0 480 270" aria-hidden="true" fill="none">
+<ellipse cx="230" cy="244" rx="179" ry="9" fill="#e5d9ba"/>
+<g stroke="#163e35" stroke-width="7" stroke-linecap="round"><path d="M33 24H443M77 29V74M361 29V74"/><path d="M101 25Q126 50 148 25M290 25Q314 50 339 25" stroke-width="4"/></g>
+<g stroke="#a36d2e" stroke-width="4" fill="#f7f1e3"><circle cx="77" cy="28" r="7"/><circle cx="361" cy="28" r="7"/></g>
+<path d="M60 59H380Q378 78 406 81V187Q378 187 379 208H60Q60 187 33 187V81Q60 80 60 59Z" fill="#12342c" transform="translate(0 6)"/>
+<path d="M60 59H380Q378 78 406 81V187Q378 187 379 208H60Q60 187 33 187V81Q60 80 60 59Z" fill="#1e5145"/>
+<path d="M70 70H369Q374 84 395 90V178Q375 180 369 198H70Q66 180 44 178V90Q64 86 70 70Z" stroke="#ebc686" stroke-width="2.5"/>
+<path d="M112 95H197M243 95H327M112 173H197M243 173H327" stroke="#deb972" stroke-width="2"/>
+<path d="m219 85 10 10-10 10-10-10Zm0 78 10 10-10 10-10-10Z" fill="#e6c385"/>
+<text x="220" y="154" text-anchor="middle" fill="#fff8e9" font-family="Georgia,serif" font-weight="bold" font-size="59" letter-spacing="3">V<tspan fill="#ffd78a">▲</tspan>W<tspan fill="#ffd78a">●</tspan>LS</text>
+<g transform="rotate(17 420 144)"><path d="M413 181Q403 32 417 22Q431 32 423 181" fill="#bc752c" stroke="#85421b" stroke-width="3"/><path d="M415 40L414 136" stroke="#f1b75c" stroke-width="4" stroke-linecap="round"/><path d="M398 183Q396 163 410 151H426Q440 162 438 183Z" fill="#ece3c9" stroke="#243f36" stroke-width="3"/><path d="M402 179V171H435V179" stroke="#a36d2e" stroke-width="4"/><path d="M398 183H438V223L425 218L423 229L417 225L412 232L398 227Z" fill="#bd8136" stroke="#6f451f" stroke-width="2"/><path d="M398 211Q411 194 419 209Q426 215 438 204V224L426 220L424 230L419 227L412 234L398 229Z" fill="#efd3a3"/></g>
+</svg></div>
+</template>
+<script>
+'use strict';
+const stages=[{"id":1,"title":"Market Row","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"B◆◆TS","candidates":["BEETS","BOOTS"]},{"type":"sign","pattern":"P▲TCH●S","candidates":["PATCHES","PITCHES"]},{"type":"earlier","left":"▲","right":"●","text":"▲ comes before ● in vowel order."}],"answer":{"mapping":{"▲":"A","●":"E","◆":"O"},"words":["BOOTS","PATCHES"]},"verification":{"assignments":60,"matches":1,"beforeNotes":2,"withoutEachClue":[3,12,2]},"intro":"The painter has a pot of blue and two bare boards.","closing":"The cobbler hangs BOOTS above the door and PATCHES in the window."},{"id":2,"title":"The Oak Arcade","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"B●TT▲R","candidates":["BATTER","BUTTER"]},{"type":"sign","pattern":"F◆◆D","candidates":["FEED","FOOD"]},{"type":"earlier","left":"◆","right":"●","text":"◆ comes before ● in vowel order."}],"answer":{"mapping":{"▲":"E","●":"U","◆":"O"},"words":["BUTTER","FOOD"]},"verification":{"assignments":60,"matches":1,"beforeNotes":2,"withoutEachClue":[12,3,2]},"intro":"The first delivery slips in before the shutters go up.","closing":"A curl of yellow underlines BUTTER at the corner FOOD shop."},{"id":3,"title":"Larkspur Lane","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"P●N▲S","candidates":["PANES","PINES"]},{"type":"sign","pattern":"D◆◆R","candidates":["DEER","DOOR"]},{"type":"earlier","left":"●","right":"▲","text":"● comes before ▲ in vowel order."}],"answer":{"mapping":{"▲":"E","●":"A","◆":"O"},"words":["PANES","DOOR"]},"verification":{"assignments":60,"matches":1,"beforeNotes":2,"withoutEachClue":[12,3,2]},"intro":"Two boards lean against a white picket fence.","closing":"PANES and DOOR go side by side at the salvage yard."},{"id":4,"title":"Over the Bridge","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"S▲◆TS","candidates":["SEATS","SUITS"]},{"type":"sign","pattern":"B●●TS","candidates":["BEETS","BOOTS"]},{"type":"earlier","left":"●","right":"◆","text":"● comes before ◆ in vowel order."}],"answer":{"mapping":{"▲":"U","●":"E","◆":"I"},"words":["SUITS","BEETS"]},"verification":{"assignments":60,"matches":1,"beforeNotes":3,"withoutEachClue":[12,2,3]},"intro":"Two neighbors share a striped awning.","closing":"A tailor takes SUITS. The farm stand gets BEETS."},{"id":5,"title":"Maple Court","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"F▲▲D","candidates":["FEED","FOOD"]},{"type":"sign","pattern":"S◆●L","candidates":["SAIL","SEAL","SOIL"]},{"type":"earlier","left":"▲","right":"◆","text":"▲ comes before ◆ in vowel order."}],"answer":{"mapping":{"▲":"E","●":"I","◆":"O"},"words":["FEED","SOIL"]},"verification":{"assignments":60,"matches":1,"beforeNotes":4,"withoutEachClue":[2,12,4]},"intro":"A red wagon rattles over the cobbles.","closing":"FEED and SOIL mark opposite ends of the garden store."},{"id":6,"title":"The Clock Tower","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"D▲▲R","candidates":["DEER","DOOR"]},{"type":"sign","pattern":"H●◆R","candidates":["HAIR","HOUR"]},{"type":"earlier","left":"◆","right":"▲","text":"◆ comes before ▲ in vowel order."}],"answer":{"mapping":{"▲":"O","●":"A","◆":"I"},"words":["DOOR","HAIR"]},"verification":{"assignments":60,"matches":1,"beforeNotes":3,"withoutEachClue":[2,12,3]},"intro":"The hour strikes just as the painter climbs the ladder.","closing":"DOOR goes to the carpenter and HAIR to the barber next door."},{"id":7,"title":"Bramble Bend","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"M◆●L","candidates":["MAIL","MEAL"]},{"type":"sign","pattern":"B▲▲TS","candidates":["BEETS","BOOTS"]},{"type":"earlier","left":"●","right":"◆","text":"● comes before ◆ in vowel order."}],"answer":{"mapping":{"▲":"O","●":"A","◆":"E"},"words":["MEAL","BOOTS"]},"verification":{"assignments":60,"matches":1,"beforeNotes":3,"withoutEachClue":[12,3,3]},"intro":"A hiker pauses to watch the lettering take shape.","closing":"A hot MEAL and a pair of BOOTS await at the trailhead."},{"id":8,"title":"Rosemary Square","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"P▲◆NT","candidates":["PAINT","POINT"]},{"type":"sign","pattern":"F●●D","candidates":["FEED","FOOD"]},{"type":"earlier","left":"◆","right":"●","text":"◆ comes before ● in vowel order."}],"answer":{"mapping":{"▲":"A","●":"O","◆":"I"},"words":["PAINT","FOOD"]},"verification":{"assignments":60,"matches":1,"beforeNotes":3,"withoutEachClue":[12,3,3]},"intro":"A speck of green lands on the order slip.","closing":"PAINT belongs in the hardware aisle. FOOD points to the lunchroom."},{"id":9,"title":"The Old Depot","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"CR●BS","candidates":["CRABS","CRIBS"]},{"type":"sign","pattern":"GL▲SS◆S","candidates":["GLASSES","GLOSSES"]},{"type":"earlier","left":"▲","right":"◆","text":"▲ comes before ◆ in vowel order."}],"answer":{"mapping":{"▲":"A","●":"I","◆":"E"},"words":["CRIBS","GLASSES"]},"verification":{"assignments":60,"matches":1,"beforeNotes":3,"withoutEachClue":[3,12,3]},"intro":"The station lobby is now an antiques hall.","closing":"The dealer sets CRIBS beside the nursery furniture and GLASSES above the stemware."},{"id":10,"title":"Chestnut Hill","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"D▲CKS","candidates":["DECKS","DOCKS","DUCKS"]},{"type":"sign","pattern":"B●◆RDS","candidates":["BEARDS","BOARDS"]},{"type":"earlier","left":"▲","right":"●","text":"▲ comes before ● in vowel order."}],"answer":{"mapping":{"▲":"E","●":"O","◆":"A"},"words":["DECKS","BOARDS"]},"verification":{"assignments":60,"matches":1,"beforeNotes":4,"withoutEachClue":[2,12,4]},"intro":"The carpenter has sanded two planks smooth.","closing":"DECKS faces the road. BOARDS hangs over the lumber racks."},{"id":11,"title":"Beech Street","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"B●RDS","candidates":["BARDS","BIRDS"]},{"type":"sign","pattern":"S◆L▲S","candidates":["SALES","SOLES"]},{"type":"earlier","left":"◆","right":"▲","text":"◆ comes before ▲ in vowel order."}],"answer":{"mapping":{"▲":"E","●":"I","◆":"A"},"words":["BIRDS","SALES"]},"verification":{"assignments":60,"matches":1,"beforeNotes":3,"withoutEachClue":[3,12,3]},"intro":"A flock of sparrows lifts off the roof.","closing":"BIRDS labels the nature shelf. SALES marks the register."},{"id":12,"title":"The Waterwheel","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"B●LTS","candidates":["BELTS","BOLTS"]},{"type":"sign","pattern":"B▲◆TS","candidates":["BAITS","BEATS","BOATS"]},{"type":"earlier","left":"●","right":"▲","text":"● comes before ▲ in vowel order."}],"answer":{"mapping":{"▲":"O","●":"E","◆":"A"},"words":["BELTS","BOATS"]},"verification":{"assignments":60,"matches":1,"beforeNotes":4,"withoutEachClue":[2,12,4]},"intro":"Both signs need a finish that can take a splash.","closing":"BELTS goes inside the mill and BOATS down to the landing."},{"id":13,"title":"Finch Alley","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"C▲RDS","candidates":["CARDS","CORDS","CURDS"]},{"type":"sign","pattern":"P◆ST●","candidates":["PASTE","PESTO"]},{"type":"earlier","left":"▲","right":"●","text":"▲ comes before ● in vowel order."}],"answer":{"mapping":{"▲":"A","●":"O","◆":"E"},"words":["CARDS","PESTO"]},"verification":{"assignments":60,"matches":1,"beforeNotes":4,"withoutEachClue":[2,15,4]},"intro":"The shops here are only a few steps apart.","closing":"The stationer takes CARDS and the deli takes PESTO."},{"id":14,"title":"Hickory Park","level":"Gentle","symbols":["▲","●","◆"],"clues":[{"type":"sign","pattern":"M▲LLS","candidates":["MALLS","MILLS"]},{"type":"sign","pattern":"T◆●S","candidates":["TEAS","TIES","TOES"]},{"type":"earlier","left":"◆","right":"▲","text":"◆ comes before ▲ in vowel order."}],"answer":{"mapping":{"▲":"I","●":"A","◆":"E"},"words":["MILLS","TEAS"]},"verification":{"assignments":60,"matches":1,"beforeNotes":4,"withoutEachClue":[6,6,4]},"intro":"Two narrow signs will flank the old park map.","closing":"An arrow points to the MILLS. Another leads to afternoon TEAS."},{"id":15,"title":"Wharf Street","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"P●L◆S","candidates":["PILES","POLES"]},{"type":"sign","pattern":"C■K◆S","candidates":["CAKES","CUKES"]},{"type":"sign","pattern":"T▲NS","candidates":["TANS","TINS","TONS"]},{"type":"earlier","left":"■","right":"●","text":"■ comes before ● in vowel order."},{"type":"apart","left":"●","right":"◆","text":"● and ◆ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"I","●":"O","◆":"E","■":"A"},"words":["POLES","CAKES","TINS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":6,"withoutEachClue":[3,2,2,3,2]},"intro":"Salt air has faded the lettering along the quay.","closing":"POLES goes to the tackle shop. CAKES and TINS travel together to the bakery."},{"id":16,"title":"The Stone Steps","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"D▲■LS","candidates":["DEALS","DIALS"]},{"type":"sign","pattern":"L◆■F","candidates":["LEAF","LOAF"]},{"type":"sign","pattern":"F●RS","candidates":["FIRS","FURS"]},{"type":"next","left":"▲","right":"◆","text":"▲ and ◆ are neighbors in vowel order."},{"type":"apart","left":"◆","right":"■","text":"◆ and ■ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"I","●":"U","◆":"O","■":"A"},"words":["DIALS","LOAF","FURS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,2,2,3,2]},"intro":"Three window displays need fresh lettering.","closing":"DIALS, LOAF and FURS lead the eye from the clock shop to the bakery to the vintage store."},{"id":17,"title":"Sycamore Walk","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"R■C◆","candidates":["RACE","RICE"]},{"type":"sign","pattern":"P●RK","candidates":["PARK","PORK"]},{"type":"sign","pattern":"B▲TT◆R","candidates":["BATTER","BUTTER"]},{"type":"apart","left":"●","right":"■","text":"● and ■ are not neighbors in vowel order."},{"type":"earlier","left":"◆","right":"■","text":"◆ comes before ■ in vowel order."}],"answer":{"mapping":{"▲":"U","●":"A","◆":"E","■":"I"},"words":["RICE","PARK","BUTTER"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,2,2,3,2]},"intro":"A leaf sticks to the corner of the order slip.","closing":"RICE and BUTTER head to the grocer. PARK points across the street."},{"id":18,"title":"Mason Square","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"P■TS","candidates":["PATS","PETS","PITS","POTS"]},{"type":"sign","pattern":"C▲K◆S","candidates":["CAKES","CUKES"]},{"type":"sign","pattern":"T●◆","candidates":["TEA","TIE","TOE"]},{"type":"apart","left":"◆","right":"■","text":"◆ and ■ are not neighbors in vowel order."},{"type":"earlier","left":"▲","right":"■","text":"▲ comes before ■ in vowel order."}],"answer":{"mapping":{"▲":"A","●":"I","◆":"E","■":"O"},"words":["POTS","CAKES","TIE"]},"verification":{"assignments":120,"matches":1,"beforeNotes":6,"withoutEachClue":[3,2,2,2,2]},"intro":"The Saturday vendors have pooled their orders.","closing":"POTS and CAKES mark two stalls. TIE hangs over a single silk necktie."},{"id":19,"title":"South Ferry","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"D●CK","candidates":["DECK","DOCK","DUCK"]},{"type":"sign","pattern":"D■▲LS","candidates":["DEALS","DIALS"]},{"type":"sign","pattern":"L◆▲F","candidates":["LEAF","LOAF"]},{"type":"earlier","left":"■","right":"●","text":"■ comes before ● in vowel order."},{"type":"next","left":"●","right":"■","text":"● and ■ are neighbors in vowel order."}],"answer":{"mapping":{"▲":"A","●":"O","◆":"E","■":"I"},"words":["DOCK","DIALS","LEAF"]},"verification":{"assignments":120,"matches":1,"beforeNotes":5,"withoutEachClue":[2,2,2,2,4]},"intro":"The deckhand promises to carry all three boards.","closing":"DOCK faces the ferry, DIALS marks the repair bench and LEAF labels a tea chest."},{"id":20,"title":"Prairie Avenue","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"F●◆L","candidates":["FOIL","FUEL"]},{"type":"sign","pattern":"P■NS","candidates":["PANS","PENS","PINS"]},{"type":"sign","pattern":"B▲NDS","candidates":["BANDS","BENDS","BONDS"]},{"type":"apart","left":"▲","right":"■","text":"▲ and ■ are not neighbors in vowel order."},{"type":"apart","left":"▲","right":"◆","text":"▲ and ◆ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"O","●":"U","◆":"E","■":"A"},"words":["FUEL","PANS","BONDS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":5,"withoutEachClue":[8,2,3,3,2]},"intro":"A long block calls for letters you can read from a distance.","closing":"FUEL marks the pump, PANS the kitchen shop and BONDS the bank window."},{"id":21,"title":"The Windmill","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"ST●CKS","candidates":["STACKS","STICKS","STOCKS"]},{"type":"sign","pattern":"T◆N","candidates":["TAN","TIN","TON"]},{"type":"sign","pattern":"P■P▲R","candidates":["PAPER","PIPER"]},{"type":"next","left":"●","right":"◆","text":"● and ◆ are neighbors in vowel order."},{"type":"apart","left":"▲","right":"●","text":"▲ and ● are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"E","●":"O","◆":"I","■":"A"},"words":["STOCKS","TIN","PAPER"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[3,3,8,2,2]},"intro":"The painter lays three stencils on a flour barrel.","closing":"STOCKS goes to the broker. TIN and PAPER label craft bins."},{"id":22,"title":"Copper Lane","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"SP▲C■","candidates":["SPACE","SPICE"]},{"type":"sign","pattern":"M◆GS","candidates":["MAGS","MUGS"]},{"type":"sign","pattern":"S●L■S","candidates":["SALES","SOLES"]},{"type":"apart","left":"●","right":"◆","text":"● and ◆ are not neighbors in vowel order."},{"type":"apart","left":"◆","right":"■","text":"◆ and ■ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"I","●":"A","◆":"U","■":"E"},"words":["SPICE","MUGS","SALES"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,2,2,3,2]},"intro":"Fresh lettering will brighten a shady stretch of storefronts.","closing":"SPICE marks the jars, MUGS the pottery shelf and SALES the counter."},{"id":23,"title":"The Trolley Stop","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"C■TS","candidates":["CATS","COTS","CUTS"]},{"type":"sign","pattern":"T▲BS","candidates":["TABS","TUBS"]},{"type":"sign","pattern":"V●N◆S","candidates":["VANES","VINES"]},{"type":"earlier","left":"■","right":"▲","text":"■ comes before ▲ in vowel order."},{"type":"apart","left":"▲","right":"■","text":"▲ and ■ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"U","●":"I","◆":"E","■":"A"},"words":["CATS","TUBS","VINES"]},"verification":{"assignments":120,"matches":1,"beforeNotes":5,"withoutEachClue":[2,2,6,3,3]},"intro":"Three merchants wave from the streetcar platform.","closing":"CATS, TUBS and VINES go to the pet shop, bath showroom and nursery."},{"id":24,"title":"The Brick Yard","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"V▲S●","candidates":["VASE","VISE"]},{"type":"sign","pattern":"GL■SS●S","candidates":["GLASSES","GLOSSES"]},{"type":"sign","pattern":"R◆GS","candidates":["RAGS","RUGS"]},{"type":"earlier","left":"▲","right":"◆","text":"▲ comes before ◆ in vowel order."},{"type":"apart","left":"◆","right":"■","text":"◆ and ■ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"I","●":"E","◆":"U","■":"A"},"words":["VISE","GLASSES","RUGS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,2,2,2,3]},"intro":"Three new workshops share the courtyard.","closing":"VISE belongs on the tool bench, GLASSES above the display case and RUGS beside the loom."},{"id":25,"title":"Chestnut Arcade","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"C◆RD","candidates":["CARD","CORD","CURD"]},{"type":"sign","pattern":"B●TS","candidates":["BATS","BITS","BOTS"]},{"type":"sign","pattern":"T■▲S","candidates":["TEAS","TIES","TOES"]},{"type":"next","left":"▲","right":"■","text":"▲ and ■ are neighbors in vowel order."},{"type":"next","left":"◆","right":"■","text":"◆ and ■ are neighbors in vowel order."}],"answer":{"mapping":{"▲":"E","●":"A","◆":"O","■":"I"},"words":["CORD","BATS","TIES"]},"verification":{"assignments":120,"matches":1,"beforeNotes":10,"withoutEachClue":[2,2,3,3,7]},"intro":"The afternoon sun reaches the far end of the arcade.","closing":"CORD goes to the hardware shop, BATS to sporting goods and TIES to the tailor."},{"id":26,"title":"Two Lanterns","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"S▲●L","candidates":["SAIL","SEAL","SOIL"]},{"type":"sign","pattern":"D■LLS","candidates":["DELLS","DOLLS"]},{"type":"sign","pattern":"D◆CK","candidates":["DECK","DOCK","DUCK"]},{"type":"next","left":"▲","right":"●","text":"▲ and ● are neighbors in vowel order."},{"type":"earlier","left":"●","right":"■","text":"● comes before ■ in vowel order."}],"answer":{"mapping":{"▲":"E","●":"A","◆":"U","■":"O"},"words":["SEAL","DOLLS","DUCK"]},"verification":{"assignments":120,"matches":1,"beforeNotes":6,"withoutEachClue":[4,5,2,3,2]},"intro":"The toy shop lights its window at dusk.","closing":"A wooden SEAL balances a ball between the DOLLS and a yellow DUCK."},{"id":27,"title":"Birch Corner","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"B◆K■","candidates":["BAKE","BIKE"]},{"type":"sign","pattern":"B●TT■R","candidates":["BATTER","BUTTER"]},{"type":"sign","pattern":"P▲DS","candidates":["PADS","PODS"]},{"type":"apart","left":"●","right":"■","text":"● and ■ are not neighbors in vowel order."},{"type":"apart","left":"▲","right":"●","text":"▲ and ● are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"A","●":"U","◆":"I","■":"E"},"words":["BIKE","BUTTER","PADS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,2,2,2,3]},"intro":"A courier waits with three empty canvas sleeves.","closing":"BIKE, BUTTER and PADS go to the cycle shop, dairy and stationery counter."},{"id":28,"title":"The Elm Promenade","level":"Steady","symbols":["▲","●","◆","■"],"clues":[{"type":"sign","pattern":"T◆L■S","candidates":["TALES","TILES"]},{"type":"sign","pattern":"T▲LL","candidates":["TALL","TILL","TOLL"]},{"type":"sign","pattern":"C●T","candidates":["CAT","COT","CUT"]},{"type":"earlier","left":"◆","right":"■","text":"◆ comes before ■ in vowel order."},{"type":"apart","left":"▲","right":"■","text":"▲ and ■ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"O","●":"U","◆":"A","■":"E"},"words":["TALES","TOLL","CUT"]},"verification":{"assignments":120,"matches":1,"beforeNotes":7,"withoutEachClue":[11,2,2,3,3]},"intro":"Three small signs hang from the same iron rail.","closing":"TALES marks the book cart, TOLL the bridge booth and CUT the barber’s chair."},{"id":29,"title":"Honeysuckle Hill","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"S★◆L","candidates":["SAIL","SEAL","SOIL"]},{"type":"sign","pattern":"B●LL","candidates":["BALL","BELL","BILL","BULL"]},{"type":"sign","pattern":"C■RDS","candidates":["CARDS","CORDS","CURDS"]},{"type":"sign","pattern":"B▲NS","candidates":["BINS","BUNS"]},{"type":"earlier","left":"●","right":"■","text":"● comes before ■ in vowel order."},{"type":"skip","left":"▲","right":"◆","text":"Exactly one vowel falls between ▲ and ◆."}],"answer":{"mapping":{"▲":"U","●":"E","◆":"I","■":"O","★":"A"},"words":["SAIL","BELL","CORDS","BUNS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[6,2,2,2,3,2]},"intro":"The painter props four boards against the garden wall.","closing":"SAIL, BELL and CORDS head to the marina. BUNS goes to the café."},{"id":30,"title":"The Alley Gate","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"D◆CKS","candidates":["DECKS","DOCKS","DUCKS"]},{"type":"sign","pattern":"ST★CK","candidates":["STACK","STICK","STOCK"]},{"type":"sign","pattern":"C▲PS","candidates":["CAPS","CUPS"]},{"type":"sign","pattern":"T●■S","candidates":["TEAS","TIES","TOES"]},{"type":"skip","left":"▲","right":"●","text":"Exactly one vowel falls between ▲ and ●."},{"type":"earlier","left":"■","right":"★","text":"■ comes before ★ in vowel order."}],"answer":{"mapping":{"▲":"A","●":"I","◆":"U","■":"E","★":"O"},"words":["DUCKS","STOCK","CAPS","TIES"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,2,2,2,3,2]},"intro":"The market porter sorts four hooks by size.","closing":"DUCKS marks the pond and STOCK the storeroom. CAPS and TIES share a shelf."},{"id":31,"title":"The River Road","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"T★L◆S","candidates":["TALES","TILES"]},{"type":"sign","pattern":"C▲RD","candidates":["CARD","CORD","CURD"]},{"type":"sign","pattern":"G■LD","candidates":["GILD","GOLD"]},{"type":"sign","pattern":"C●RDS","candidates":["CARDS","CORDS","CURDS"]},{"type":"earlier","left":"★","right":"●","text":"★ comes before ● in vowel order."},{"type":"apart","left":"▲","right":"●","text":"▲ and ● are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"A","●":"U","◆":"E","■":"O","★":"I"},"words":["TILES","CARD","GOLD","CURDS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[5,2,2,2,2,3]},"intro":"The last truck across the river has room for four signs.","closing":"TILES, CARD, GOLD and CURDS mark four booths at the county fair."},{"id":32,"title":"The Painted Arch","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"ST◆CKS","candidates":["STACKS","STICKS","STOCKS"]},{"type":"sign","pattern":"H▲TS","candidates":["HATS","HITS","HUTS"]},{"type":"sign","pattern":"C★D●R","candidates":["CEDAR","CIDER"]},{"type":"sign","pattern":"D■CK","candidates":["DECK","DOCK","DUCK"]},{"type":"earlier","left":"★","right":"◆","text":"★ comes before ◆ in vowel order."},{"type":"skip","left":"▲","right":"★","text":"Exactly one vowel falls between ▲ and ★."}],"answer":{"mapping":{"▲":"A","●":"E","◆":"O","■":"U","★":"I"},"words":["STOCKS","HATS","CIDER","DUCK"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,2,5,2,2,3]},"intro":"Four bracket signs will hang under the arch.","closing":"STOCKS, HATS, CIDER and DUCK lead past a broker, a hat shop and two food stalls."},{"id":33,"title":"Three Gables","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"T●NS","candidates":["TANS","TINS","TONS"]},{"type":"sign","pattern":"C◆T","candidates":["CAT","COT","CUT"]},{"type":"sign","pattern":"T▲B","candidates":["TAB","TUB"]},{"type":"sign","pattern":"B■K★R","candidates":["BAKER","BIKER"]},{"type":"apart","left":"●","right":"■","text":"● and ■ are not neighbors in vowel order."},{"type":"earlier","left":"★","right":"●","text":"★ comes before ● in vowel order."}],"answer":{"mapping":{"▲":"U","●":"I","◆":"O","■":"A","★":"E"},"words":["TINS","COT","TUB","BAKER"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,2,3,4,3,2]},"intro":"The painter works in the shade of a steep roof.","closing":"TINS, COT and TUB label the household goods. BAKER goes over the shop across the way."},{"id":34,"title":"Willow Crossing","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"M■LL","candidates":["MALL","MILL"]},{"type":"sign","pattern":"B▲TT●R","candidates":["BATTER","BUTTER"]},{"type":"sign","pattern":"P◆TS","candidates":["PATS","PETS","PITS","POTS"]},{"type":"sign","pattern":"C★RDS","candidates":["CARDS","CORDS","CURDS"]},{"type":"earlier","left":"●","right":"★","text":"● comes before ★ in vowel order."},{"type":"apart","left":"▲","right":"★","text":"▲ and ★ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"A","●":"E","◆":"O","■":"I","★":"U"},"words":["MILL","BATTER","POTS","CURDS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[3,8,2,2,2,3]},"intro":"The first signs have to be up by supper.","closing":"MILL points upstream. BATTER, POTS and CURDS mark the cooking pavilion."},{"id":35,"title":"The Boardwalk","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"F▲RS","candidates":["FIRS","FURS"]},{"type":"sign","pattern":"T■◆","candidates":["TEA","TIE","TOE"]},{"type":"sign","pattern":"T★LL","candidates":["TALL","TILL","TOLL"]},{"type":"sign","pattern":"D●CKS","candidates":["DECKS","DOCKS","DUCKS"]},{"type":"apart","left":"▲","right":"◆","text":"▲ and ◆ are not neighbors in vowel order."},{"type":"next","left":"▲","right":"■","text":"▲ and ■ are neighbors in vowel order."}],"answer":{"mapping":{"▲":"I","●":"U","◆":"A","■":"E","★":"O"},"words":["FIRS","TEA","TOLL","DUCKS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,5,2,3,2,3]},"intro":"The breeze keeps lifting the corners of the order sheet.","closing":"FIRS points inland, TEA to the café, TOLL to the booth and DUCKS to the pond."},{"id":36,"title":"Linden Terrace","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"P●N▲","candidates":["PANE","PINE"]},{"type":"sign","pattern":"C◆RDS","candidates":["CARDS","CORDS","CURDS"]},{"type":"sign","pattern":"C■T","candidates":["CAT","COT","CUT"]},{"type":"sign","pattern":"G★LD","candidates":["GILD","GOLD"]},{"type":"earlier","left":"●","right":"■","text":"● comes before ■ in vowel order."},{"type":"apart","left":"▲","right":"★","text":"▲ and ★ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"E","●":"I","◆":"A","■":"U","★":"O"},"words":["PINE","CARDS","CUT","GOLD"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[4,2,2,2,2,3]},"intro":"The street fair opens as the sun slips behind the trees.","closing":"PINE and CARDS mark craft tables. CUT and GOLD go to the barber and jeweler."},{"id":37,"title":"Sunset Pier","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"P■★","candidates":["PEA","PIE"]},{"type":"sign","pattern":"C◆TS","candidates":["CATS","COTS","CUTS"]},{"type":"sign","pattern":"C●RDS","candidates":["CARDS","CORDS","CURDS"]},{"type":"sign","pattern":"GL▲SS","candidates":["GLASS","GLOSS"]},{"type":"earlier","left":"■","right":"●","text":"■ comes before ● in vowel order."},{"type":"earlier","left":"■","right":"▲","text":"■ comes before ▲ in vowel order."}],"answer":{"mapping":{"▲":"O","●":"U","◆":"A","■":"I","★":"E"},"words":["PIE","CATS","CURDS","GLOSS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[2,2,2,4,2,3]},"intro":"The painter works by the light of the ticket booth.","closing":"PIE and CURDS go to the food stalls, CATS to the rescue tent and GLOSS to the paint counter."},{"id":38,"title":"The Town Green","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"F▲●L","candidates":["FOIL","FUEL"]},{"type":"sign","pattern":"ST◆CK","candidates":["STACK","STICK","STOCK"]},{"type":"sign","pattern":"T★N","candidates":["TAN","TIN","TON"]},{"type":"sign","pattern":"H■TS","candidates":["HATS","HITS","HUTS"]},{"type":"apart","left":"◆","right":"■","text":"◆ and ■ are not neighbors in vowel order."},{"type":"apart","left":"▲","right":"★","text":"▲ and ★ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"U","●":"E","◆":"O","■":"A","★":"I"},"words":["FUEL","STOCK","TIN","HATS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[7,2,2,2,2,3]},"intro":"Four merchants need lettering for the fall festival.","closing":"FUEL marks the pump, STOCK the supply room, TIN the metalwork and HATS the milliner’s stand."},{"id":39,"title":"Moonrise Market","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"C●T","candidates":["CAT","COT","CUT"]},{"type":"sign","pattern":"L▲N★S","candidates":["LANES","LINES"]},{"type":"sign","pattern":"D■CKS","candidates":["DECKS","DOCKS","DUCKS"]},{"type":"sign","pattern":"T◆NS","candidates":["TANS","TINS","TONS"]},{"type":"apart","left":"▲","right":"◆","text":"▲ and ◆ are not neighbors in vowel order."},{"type":"next","left":"◆","right":"■","text":"◆ and ■ are neighbors in vowel order."}],"answer":{"mapping":{"▲":"A","●":"U","◆":"I","■":"O","★":"E"},"words":["CUT","LANES","DOCKS","TINS"]},"verification":{"assignments":120,"matches":1,"beforeNotes":5,"withoutEachClue":[2,11,2,2,2,4]},"intro":"The market lanterns are coming on one by one.","closing":"CUT goes to the barber, LANES to the bowling alley, DOCKS to the marina and TINS to the grocer."},{"id":40,"title":"The Last Awning","level":"Stretch","symbols":["▲","●","◆","■","★"],"clues":[{"type":"sign","pattern":"T◆L■S","candidates":["TALES","TILES"]},{"type":"sign","pattern":"C▲RD","candidates":["CARD","CORD","CURD"]},{"type":"sign","pattern":"C★T","candidates":["CAT","COT","CUT"]},{"type":"sign","pattern":"T●B","candidates":["TAB","TUB"]},{"type":"earlier","left":"■","right":"▲","text":"■ comes before ▲ in vowel order."},{"type":"apart","left":"●","right":"■","text":"● and ■ are not neighbors in vowel order."}],"answer":{"mapping":{"▲":"O","●":"U","◆":"I","■":"E","★":"A"},"words":["TILES","CORD","CAT","TUB"]},"verification":{"assignments":120,"matches":1,"beforeNotes":4,"withoutEachClue":[4,2,2,2,2,3]},"intro":"One last order rests on the lid of the paint box.","closing":"TILES, CORD, CAT and TUB are up. The painter rinses the brush and pulls down the awning."}];
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s)),app=$('#app'),pop=$('#pop');
+const key='wr.log.vol15.signs.v1',vowels='AEIOU',levels=['Gentle','Steady','Stretch'],names={'▲':'triangle','●':'circle','◆':'diamond','■':'square','★':'star'};
+const pad=n=>String(n).padStart(2,'0'),done=n=>state.done.includes(n),access=n=>state.unlocked||n<=2;
+const say=text=>{$('#announce').textContent=text};
+function read(){
+ let s={};try{s=JSON.parse(localStorage.getItem(key))||{}}catch{}
+ const unlocked=s.unlocked===true, allowed=n=>Number.isInteger(n)&&n>=1&&n<=(unlocked?40:2);
+ const notes={};for(let t of stages){
+  const draft=s.notes?.[t.id];if(!draft||!allowed(t.id))continue;
+  notes[t.id]=Object.fromEntries(t.symbols.filter(x=>/^[AEIOU]$/.test(String(draft[x]))).map(x=>[x,String(draft[x])]));
+ }
+ return {unlocked,done:Array.isArray(s.done)?[...new Set(s.done.filter(allowed))]:[],notes,last:allowed(s.last)?s.last:0,level:levels.includes(s.level)?s.level:levels[0]};
+}
+let state=read(),stage=null,values={},expanded=state.unlocked;
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{$('#storage').textContent='Progress is available only while this page stays open.'}}
+function focusTop(){app.querySelector('h1').focus();window.scrollTo(0,0)}
+function meter(){return '<div class="meter"><b>'+state.done.length+' of 40 complete</b><progress aria-label="Orders completed" max="40" value="'+state.done.length+'"></progress></div>'}
+function button(a,label,css='',n=''){return '<button class="'+css+'" data-action="'+a+'" data-id="'+n+'">'+label+'</button>'}
+function card(s,extra=''){
+ const open=access(s.id),finished=done(s.id),act=finished?'Review':!open?'Locked':Object.keys(state.notes[s.id]||{}).length?'Resume':'Play';
+ return '<button data-action="order" data-id="'+s.id+'" class="card '+extra+(!open?' locked':'')+'"><span><span class="eyebrow '+(finished?'done':'')+'">'+(finished?'✓ Done':'Order')+' '+pad(s.id)+' · '+s.level+'</span><span class="name">'+s.title+'</span></span><span class="go primary">'+act+'</span></button>';
+}
+function code(){return '<p>Find the four-digit code on page 267 of <em>LOG · Volume&nbsp;15</em>.</p><label for="code">Book code</label><div class="row"><input type="text" id="code" inputmode="numeric" autocomplete="off" aria-describedby="error" spellcheck="false">'+button('unlock','Unlock','primary')+'</div><div class="err" id="error" role="alert"></div>'}
+function list(){
+ $('#orderList').innerHTML=stages.filter(s=>s.level===state.level).map(s=>card(s)).join('');
+ $$('[data-action="level"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===state.level)));
+}
+function home(jump=false){
+ stage=null;$('#home').hidden=true;$('[data-action="help"]').textContent='How to play';
+ let target=stages.find(s=>s.id===state.last&&!done(s.id))||stages.find(s=>!done(s.id));
+ const left=state.unlocked?'<h2>'+(target?'On your easel':'All 40 orders are complete')+'</h2>'+(target?card(target):'<p>The last sign is dry. Revisit any order below.</p>'):'<h2>Try the first two orders</h2>'+stages.slice(0,2).map(s=>card(s,'new')).join('');
+ const right=state.unlocked?'<h2>All 40 orders are open</h2><p>Pick any order below. Each one has its own set of symbols.</p>'+meter():'<h2>Open all 40 orders</h2>'+code();
+ app.innerHTML=$('#shop').innerHTML+'<div class="first"><section>'+left+'</section><section class="panel reader">'+right+'</section></div><div class="spread" id="progress">'+(state.unlocked?'<h2>Order book</h2>':meter())+'<button id="toggle" aria-controls="catalog" aria-expanded="'+expanded+'" data-action="toggle">'+(expanded?'Hide list':'Browse all orders')+'</button></div><section id="catalog" '+(expanded?'':'hidden')+'><div class="tabs" role="group" aria-label="Choose level">'+levels.map(x=>button('level',x,'',x)).join('')+'</div><div class="list" id="orderList"></div></section><div id="foot" class="spread"><span>Progress saves on this device.</span>'+button('reset','Reset progress','quiet')+'</div>';
+ list();if(jump){$('[data-action="level"][aria-pressed="true"]').focus();$('#progress').scrollIntoView()}else focusTop();
+}
+function modal(heading,body,back='Close'){
+ pop.innerHTML='<h2 id="heading">'+heading+'</h2>'+body+button('close',back,'wide');
+ pop.showModal();pop.scrollTop=0;
+}
+function unlock(){
+ const input=$(pop.open?'#lockedcode':'#code');
+ if(input.value.trim()!=='1515'){$(pop.open?'#lockederror':'#error').textContent='That code doesn’t match. Check the four digits on page 267.';input.setAttribute('aria-invalid','true');input.focus();return}
+ let n=pop.open?Number(pop.dataset.target):0;
+ if(pop.open)pop.close();state.unlocked=true;expanded=true;save();
+ if(n)order(n);else home();say('All 40 orders are open.');
+}
+function help(){
+ modal('How to play','<ol><li>Read each sign and its word choices. Every shape stands for one vowel. A shape keeps its vowel across the whole order.</li><li>Use a different vowel for each shape. Some orders leave vowels unused.</li><li>Read the painter’s notes in the full order <b>A E I O U</b>. E and I are neighbors. A comes before I, with E between them.</li><li>Pick a vowel in each row. Every matching shape changes in the preview. Tap a selected vowel again to clear it.</li><li>Check the signs. If a choice conflicts with a clue, you’ll see where to look.</li></ol><p>Each new order starts with a fresh key. Use Clues beside the vowel buttons to bring the signs back into view.</p>','Back');
+}
+function aloud(text){return Array.from(text,x=>names[x]||x).join(' ')}
+function glyph(x){return '<span aria-hidden="true">'+x+'</span><span class="sr">'+names[x]+'</span>'}
+const translate=(pattern,m)=>Array.from(pattern,x=>m[x]||x).join('');
+const boards=s=>s.clues.filter(c=>c.type==='sign'),notes=s=>s.clues.filter(c=>c.type!=='sign');
+function order(n){
+ const s=stages[n-1];if(!s)return;
+ if(!access(n)){pop.dataset.target=n;modal('Open order '+pad(n),code().replaceAll('\"code\"','\"lockedcode\"').replaceAll('\"error\"','\"lockederror\"'));return}
+ stage=s;state.last=n;state.level=s.level;values=state.notes[n]??={};save();
+ $('#home').hidden=false;$('[data-action="help"]').textContent='Help';
+ const signs=boards(s).map((c,i)=>'<div class="sign"><span class="plate"><span aria-hidden="true">'+c.pattern+'</span><span class="sr">Sign '+(i+1)+'. '+aloud(c.pattern)+'</span></span><span class="words"><span class="sr">Choices </span>'+c.candidates.join(' · ')+'</span></div>').join('');
+ const rules=notes(s).map(c=>'<li>'+c.text.replace(/[▲●◆■★]/g,glyph)+'</li>').join('');
+ const palette=s.symbols.map((x,i)=>'<div class="vrow" role="group" aria-label="Vowel for '+names[x]+'"><span class="symbol" aria-hidden="true">'+x+'</span>'+Array.from(vowels,v=>'<button data-action="choose" data-i="'+i+'" data-v="'+v+'" aria-label="'+names[x]+' '+v+'" aria-pressed="false">'+v+'</button>').join('')+'</div>').join('');
+ app.innerHTML='<div class="casehead"><p class="over">Order '+pad(n)+' · '+s.level+(done(n)?' · ✓ Done':'')+'</p><h1 tabindex="-1">'+s.title+'</h1><p>'+s.intro+'</p></div><div class="work"><section><h2>Signs &amp; word choices</h2><div id="boards">'+signs+'</div><h3>Painter’s notes</h3><p id="order">A · E · I · O · U</p><ul class="notes">'+rules+'</ul></section><section class="panel paintbox"><h2>Fill in the vowels</h2><p class="lead">Choose a different vowel for each shape. Tap again to clear.</p><div class="palette">'+palette+'</div><div class="preview"><h3>Wet paint</h3><div id="paint" aria-live="polite" aria-atomic="true"></div></div><div class="spread extras">'+button('clues','Clues')+button('hint','Hint')+button('clear','Clear choices','quiet')+'</div><div id="hint" role="status"></div><div id="feedback" role="alert"></div>'+button('check','Check signs','primary wide')+'</section></div><div id="foot" class="spread">'+meter()+button('home','Order book')+'</div>';
+ update();focusTop();
+}
+function update(){
+ $$('[data-action="choose"]').forEach(b=>b.setAttribute('aria-pressed',String(values[stage.symbols[+b.dataset.i]]===b.dataset.v)));
+ $('#paint').innerHTML=boards(stage).map(c=>{const w=translate(c.pattern,values);return '<span><span aria-hidden="true">'+w+'</span><span class="sr">'+aloud(w)+'</span></span>'}).join('');
+ $('#feedback').textContent='';save();
+}
+function hint(){
+ const c=boards(stage).slice().sort((a,b)=>a.candidates.length-b.candidates.length)[0];
+ const j=[...c.pattern].findIndex((x,i)=>names[x]&&new Set(c.candidates.map(w=>w[i])).size===1);
+ const first=j===-1?[...c.pattern].findIndex(x=>names[x]):j, sym=c.pattern[first], options=[...new Set(c.candidates.map(w=>w[first]))];
+ $('#hint').textContent='Look at letter '+(first+1)+' in '+c.pattern+'. The '+names[sym]+(options.length===1?' has to be '+options[0]+'.':' can only be '+options.join(' or ')+'. Try each choice against the other signs.');
+}
+function check(){
+ const s=stage, feedback=t=>{$('#feedback').textContent=t};
+ for(const x of s.symbols){
+  const y=s.symbols.find(y=>x!==y&&values[x]&&values[x]===values[y]);
+  if(y)return feedback('The '+names[x]+' and the '+names[y]+' both use '+values[x]+'. Give them different vowels.');
+ }
+ for(const [i,c] of boards(s).entries()){
+  const draft=translate(c.pattern,values);
+  if(!c.candidates.some(w=>Array.from(w,(letter,k)=>names[draft[k]]||letter===draft[k]).every(Boolean))){
+   const issues=[...new Set([...c.pattern].filter(x=>values[x]))].map(x=>names[x]+' = '+values[x]);
+   return feedback('Sign '+(i+1)+' reads '+draft+'. It can’t match '+c.candidates.join(' or ')+'. Revisit '+issues.join(' and ')+'.');
+  }
+ }
+ for(const [i,c] of notes(s).entries()){
+  const x=values[c.left],y=values[c.right];if(!x||!y)continue;
+  const d=Math.abs(vowels.indexOf(x)-vowels.indexOf(y));
+  if(!({earlier:x<y,next:d===1,apart:d>1,skip:d===2})[c.type])return feedback('Note '+(i+1)+' conflicts with '+names[c.left]+' = '+x+' and '+names[c.right]+' = '+y+'. '+c.text);
+ }
+ const missing=s.symbols.find(x=>!values[x]);if(missing)return feedback('Choose a vowel for the '+names[missing]+' to finish this order.');
+ if(!s.symbols.every(x=>s.answer.mapping[x]===values[x]))return feedback('Check the signs and notes once more.');
+ if(!done(s.id))state.done.push(s.id);save();$('#foot').innerHTML=meter()+button('home','Order book');$('.casehead .over').textContent='Order '+pad(s.id)+' · '+s.level+' · ✓ Done';
+ const nxt=stages.find(t=>t.id>s.id&&!done(t.id))||stages.find(t=>!done(t.id));
+ modal(state.done.length===40?'All 40 orders complete':'Order '+pad(s.id)+' complete','<p>'+s.closing+'</p><p class="eyebrow">'+s.symbols.map(x=>glyph(x)+' = '+values[x]).join(' &nbsp; ')+'</p>'+meter()+(nxt?button('order',access(nxt.id)?'Next order · '+pad(nxt.id):'Open more orders','primary wide',nxt.id):'')+button('home','Order book','wide'),'Review this order');
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-action]');if(!b)return;
+ const a=b.dataset.action,n=b.dataset.id;
+ if(a==='close'){pop.close();return}
+ if(a==='help'){help();return}
+ if(a==='unlock'){unlock();return}
+ if(a==='home'){if(pop.open)pop.close();expanded=true;home(true);return}
+ if(a==='order'){if(pop.open)pop.close();order(+n);return}
+ if(a==='level'){state.level=n;save();list();say(n+' orders shown.');return}
+ if(a==='toggle'){expanded=!expanded;$('#catalog').hidden=!expanded;b.setAttribute('aria-expanded',String(expanded));b.textContent=expanded?'Hide list':'Browse all orders';return}
+ if(a==='reset'){modal('Clear your progress?','<p>This clears your choices and completion marks for all 40 orders on this device. Unlocked orders stay open.</p>'+button('confirm','Clear progress','primary wide'),'Keep progress');return}
+ if(a==='confirm'){pop.close();state.done=[];state.notes={};state.last=0;state.level=levels[0];save();home();say('Progress cleared.');return}
+ if(a==='clear'){values=state.notes[stage.id]={};$('#hint').textContent='';update();say('Choices cleared.');return}
+ if(a==='clues'){
+  modal('Order '+pad(stage.id)+' · Clues','<div class="checklist">'+$('#boards').innerHTML+'</div><h3>Vowel order · A E I O U</h3><ul class="notes">'+$('.notes').innerHTML+'</ul><p class="eyebrow">Your key</p><p>'+stage.symbols.map(x=>glyph(x)+' = '+(values[x]||'?')).join(' &nbsp; ')+'</p>','Back to the easel');return
+ }
+ if(a==='hint'){hint();return}
+ if(a==='check'){check();return}
+ if(a==='choose'){const x=stage.symbols[+b.dataset.i];if(values[x]===b.dataset.v)delete values[x];else values[x]=b.dataset.v;update()}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('#code,#lockedcode'))unlock()});
+home();
+</script>
+</body>
+</html>

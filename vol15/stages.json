@@ -1,0 +1,2974 @@
+[
+  {
+    "id": 1,
+    "title": "Market Row",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "B◆◆TS",
+        "candidates": [
+          "BEETS",
+          "BOOTS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "P▲TCH●S",
+        "candidates": [
+          "PATCHES",
+          "PITCHES"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "▲",
+        "right": "●",
+        "text": "▲ comes before ● in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "E",
+        "◆": "O"
+      },
+      "words": [
+        "BOOTS",
+        "PATCHES"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 2,
+      "withoutEachClue": [
+        3,
+        12,
+        2
+      ]
+    },
+    "intro": "The painter has a pot of blue and two bare boards.",
+    "closing": "The cobbler hangs BOOTS above the door and PATCHES in the window."
+  },
+  {
+    "id": 2,
+    "title": "The Oak Arcade",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "B●TT▲R",
+        "candidates": [
+          "BATTER",
+          "BUTTER"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "F◆◆D",
+        "candidates": [
+          "FEED",
+          "FOOD"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "◆",
+        "right": "●",
+        "text": "◆ comes before ● in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "E",
+        "●": "U",
+        "◆": "O"
+      },
+      "words": [
+        "BUTTER",
+        "FOOD"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 2,
+      "withoutEachClue": [
+        12,
+        3,
+        2
+      ]
+    },
+    "intro": "The first delivery slips in before the shutters go up.",
+    "closing": "A curl of yellow underlines BUTTER at the corner FOOD shop."
+  },
+  {
+    "id": 3,
+    "title": "Larkspur Lane",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "P●N▲S",
+        "candidates": [
+          "PANES",
+          "PINES"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "D◆◆R",
+        "candidates": [
+          "DEER",
+          "DOOR"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "●",
+        "right": "▲",
+        "text": "● comes before ▲ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "E",
+        "●": "A",
+        "◆": "O"
+      },
+      "words": [
+        "PANES",
+        "DOOR"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 2,
+      "withoutEachClue": [
+        12,
+        3,
+        2
+      ]
+    },
+    "intro": "Two boards lean against a white picket fence.",
+    "closing": "PANES and DOOR go side by side at the salvage yard."
+  },
+  {
+    "id": 4,
+    "title": "Over the Bridge",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "S▲◆TS",
+        "candidates": [
+          "SEATS",
+          "SUITS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B●●TS",
+        "candidates": [
+          "BEETS",
+          "BOOTS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "●",
+        "right": "◆",
+        "text": "● comes before ◆ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "U",
+        "●": "E",
+        "◆": "I"
+      },
+      "words": [
+        "SUITS",
+        "BEETS"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 3,
+      "withoutEachClue": [
+        12,
+        2,
+        3
+      ]
+    },
+    "intro": "Two neighbors share a striped awning.",
+    "closing": "A tailor takes SUITS. The farm stand gets BEETS."
+  },
+  {
+    "id": 5,
+    "title": "Maple Court",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "F▲▲D",
+        "candidates": [
+          "FEED",
+          "FOOD"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "S◆●L",
+        "candidates": [
+          "SAIL",
+          "SEAL",
+          "SOIL"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "▲",
+        "right": "◆",
+        "text": "▲ comes before ◆ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "E",
+        "●": "I",
+        "◆": "O"
+      },
+      "words": [
+        "FEED",
+        "SOIL"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        12,
+        4
+      ]
+    },
+    "intro": "A red wagon rattles over the cobbles.",
+    "closing": "FEED and SOIL mark opposite ends of the garden store."
+  },
+  {
+    "id": 6,
+    "title": "The Clock Tower",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "D▲▲R",
+        "candidates": [
+          "DEER",
+          "DOOR"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "H●◆R",
+        "candidates": [
+          "HAIR",
+          "HOUR"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "◆",
+        "right": "▲",
+        "text": "◆ comes before ▲ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "O",
+        "●": "A",
+        "◆": "I"
+      },
+      "words": [
+        "DOOR",
+        "HAIR"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 3,
+      "withoutEachClue": [
+        2,
+        12,
+        3
+      ]
+    },
+    "intro": "The hour strikes just as the painter climbs the ladder.",
+    "closing": "DOOR goes to the carpenter and HAIR to the barber next door."
+  },
+  {
+    "id": 7,
+    "title": "Bramble Bend",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "M◆●L",
+        "candidates": [
+          "MAIL",
+          "MEAL"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B▲▲TS",
+        "candidates": [
+          "BEETS",
+          "BOOTS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "●",
+        "right": "◆",
+        "text": "● comes before ◆ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "O",
+        "●": "A",
+        "◆": "E"
+      },
+      "words": [
+        "MEAL",
+        "BOOTS"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 3,
+      "withoutEachClue": [
+        12,
+        3,
+        3
+      ]
+    },
+    "intro": "A hiker pauses to watch the lettering take shape.",
+    "closing": "A hot MEAL and a pair of BOOTS await at the trailhead."
+  },
+  {
+    "id": 8,
+    "title": "Rosemary Square",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "P▲◆NT",
+        "candidates": [
+          "PAINT",
+          "POINT"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "F●●D",
+        "candidates": [
+          "FEED",
+          "FOOD"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "◆",
+        "right": "●",
+        "text": "◆ comes before ● in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "O",
+        "◆": "I"
+      },
+      "words": [
+        "PAINT",
+        "FOOD"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 3,
+      "withoutEachClue": [
+        12,
+        3,
+        3
+      ]
+    },
+    "intro": "A speck of green lands on the order slip.",
+    "closing": "PAINT belongs in the hardware aisle. FOOD points to the lunchroom."
+  },
+  {
+    "id": 9,
+    "title": "The Old Depot",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "CR●BS",
+        "candidates": [
+          "CRABS",
+          "CRIBS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "GL▲SS◆S",
+        "candidates": [
+          "GLASSES",
+          "GLOSSES"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "▲",
+        "right": "◆",
+        "text": "▲ comes before ◆ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "I",
+        "◆": "E"
+      },
+      "words": [
+        "CRIBS",
+        "GLASSES"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 3,
+      "withoutEachClue": [
+        3,
+        12,
+        3
+      ]
+    },
+    "intro": "The station lobby is now an antiques hall.",
+    "closing": "The dealer sets CRIBS beside the nursery furniture and GLASSES above the stemware."
+  },
+  {
+    "id": 10,
+    "title": "Chestnut Hill",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "D▲CKS",
+        "candidates": [
+          "DECKS",
+          "DOCKS",
+          "DUCKS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B●◆RDS",
+        "candidates": [
+          "BEARDS",
+          "BOARDS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "▲",
+        "right": "●",
+        "text": "▲ comes before ● in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "E",
+        "●": "O",
+        "◆": "A"
+      },
+      "words": [
+        "DECKS",
+        "BOARDS"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        12,
+        4
+      ]
+    },
+    "intro": "The carpenter has sanded two planks smooth.",
+    "closing": "DECKS faces the road. BOARDS hangs over the lumber racks."
+  },
+  {
+    "id": 11,
+    "title": "Beech Street",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "B●RDS",
+        "candidates": [
+          "BARDS",
+          "BIRDS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "S◆L▲S",
+        "candidates": [
+          "SALES",
+          "SOLES"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "◆",
+        "right": "▲",
+        "text": "◆ comes before ▲ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "E",
+        "●": "I",
+        "◆": "A"
+      },
+      "words": [
+        "BIRDS",
+        "SALES"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 3,
+      "withoutEachClue": [
+        3,
+        12,
+        3
+      ]
+    },
+    "intro": "A flock of sparrows lifts off the roof.",
+    "closing": "BIRDS labels the nature shelf. SALES marks the register."
+  },
+  {
+    "id": 12,
+    "title": "The Waterwheel",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "B●LTS",
+        "candidates": [
+          "BELTS",
+          "BOLTS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B▲◆TS",
+        "candidates": [
+          "BAITS",
+          "BEATS",
+          "BOATS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "●",
+        "right": "▲",
+        "text": "● comes before ▲ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "O",
+        "●": "E",
+        "◆": "A"
+      },
+      "words": [
+        "BELTS",
+        "BOATS"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        12,
+        4
+      ]
+    },
+    "intro": "Both signs need a finish that can take a splash.",
+    "closing": "BELTS goes inside the mill and BOATS down to the landing."
+  },
+  {
+    "id": 13,
+    "title": "Finch Alley",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "C▲RDS",
+        "candidates": [
+          "CARDS",
+          "CORDS",
+          "CURDS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "P◆ST●",
+        "candidates": [
+          "PASTE",
+          "PESTO"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "▲",
+        "right": "●",
+        "text": "▲ comes before ● in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "O",
+        "◆": "E"
+      },
+      "words": [
+        "CARDS",
+        "PESTO"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        15,
+        4
+      ]
+    },
+    "intro": "The shops here are only a few steps apart.",
+    "closing": "The stationer takes CARDS and the deli takes PESTO."
+  },
+  {
+    "id": 14,
+    "title": "Hickory Park",
+    "level": "Gentle",
+    "symbols": [
+      "▲",
+      "●",
+      "◆"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "M▲LLS",
+        "candidates": [
+          "MALLS",
+          "MILLS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T◆●S",
+        "candidates": [
+          "TEAS",
+          "TIES",
+          "TOES"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "◆",
+        "right": "▲",
+        "text": "◆ comes before ▲ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "I",
+        "●": "A",
+        "◆": "E"
+      },
+      "words": [
+        "MILLS",
+        "TEAS"
+      ]
+    },
+    "verification": {
+      "assignments": 60,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        6,
+        6,
+        4
+      ]
+    },
+    "intro": "Two narrow signs will flank the old park map.",
+    "closing": "An arrow points to the MILLS. Another leads to afternoon TEAS."
+  },
+  {
+    "id": 15,
+    "title": "Wharf Street",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "P●L◆S",
+        "candidates": [
+          "PILES",
+          "POLES"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C■K◆S",
+        "candidates": [
+          "CAKES",
+          "CUKES"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T▲NS",
+        "candidates": [
+          "TANS",
+          "TINS",
+          "TONS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "■",
+        "right": "●",
+        "text": "■ comes before ● in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "●",
+        "right": "◆",
+        "text": "● and ◆ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "I",
+        "●": "O",
+        "◆": "E",
+        "■": "A"
+      },
+      "words": [
+        "POLES",
+        "CAKES",
+        "TINS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 6,
+      "withoutEachClue": [
+        3,
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    "intro": "Salt air has faded the lettering along the quay.",
+    "closing": "POLES goes to the tackle shop. CAKES and TINS travel together to the bakery."
+  },
+  {
+    "id": 16,
+    "title": "The Stone Steps",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "D▲■LS",
+        "candidates": [
+          "DEALS",
+          "DIALS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "L◆■F",
+        "candidates": [
+          "LEAF",
+          "LOAF"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "F●RS",
+        "candidates": [
+          "FIRS",
+          "FURS"
+        ]
+      },
+      {
+        "type": "next",
+        "left": "▲",
+        "right": "◆",
+        "text": "▲ and ◆ are neighbors in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "◆",
+        "right": "■",
+        "text": "◆ and ■ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "I",
+        "●": "U",
+        "◆": "O",
+        "■": "A"
+      },
+      "words": [
+        "DIALS",
+        "LOAF",
+        "FURS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    "intro": "Three window displays need fresh lettering.",
+    "closing": "DIALS, LOAF and FURS lead the eye from the clock shop to the bakery to the vintage store."
+  },
+  {
+    "id": 17,
+    "title": "Sycamore Walk",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "R■C◆",
+        "candidates": [
+          "RACE",
+          "RICE"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "P●RK",
+        "candidates": [
+          "PARK",
+          "PORK"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B▲TT◆R",
+        "candidates": [
+          "BATTER",
+          "BUTTER"
+        ]
+      },
+      {
+        "type": "apart",
+        "left": "●",
+        "right": "■",
+        "text": "● and ■ are not neighbors in vowel order."
+      },
+      {
+        "type": "earlier",
+        "left": "◆",
+        "right": "■",
+        "text": "◆ comes before ■ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "U",
+        "●": "A",
+        "◆": "E",
+        "■": "I"
+      },
+      "words": [
+        "RICE",
+        "PARK",
+        "BUTTER"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    "intro": "A leaf sticks to the corner of the order slip.",
+    "closing": "RICE and BUTTER head to the grocer. PARK points across the street."
+  },
+  {
+    "id": 18,
+    "title": "Mason Square",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "P■TS",
+        "candidates": [
+          "PATS",
+          "PETS",
+          "PITS",
+          "POTS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C▲K◆S",
+        "candidates": [
+          "CAKES",
+          "CUKES"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T●◆",
+        "candidates": [
+          "TEA",
+          "TIE",
+          "TOE"
+        ]
+      },
+      {
+        "type": "apart",
+        "left": "◆",
+        "right": "■",
+        "text": "◆ and ■ are not neighbors in vowel order."
+      },
+      {
+        "type": "earlier",
+        "left": "▲",
+        "right": "■",
+        "text": "▲ comes before ■ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "I",
+        "◆": "E",
+        "■": "O"
+      },
+      "words": [
+        "POTS",
+        "CAKES",
+        "TIE"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 6,
+      "withoutEachClue": [
+        3,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "intro": "The Saturday vendors have pooled their orders.",
+    "closing": "POTS and CAKES mark two stalls. TIE hangs over a single silk necktie."
+  },
+  {
+    "id": 19,
+    "title": "South Ferry",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "D●CK",
+        "candidates": [
+          "DECK",
+          "DOCK",
+          "DUCK"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "D■▲LS",
+        "candidates": [
+          "DEALS",
+          "DIALS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "L◆▲F",
+        "candidates": [
+          "LEAF",
+          "LOAF"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "■",
+        "right": "●",
+        "text": "■ comes before ● in vowel order."
+      },
+      {
+        "type": "next",
+        "left": "●",
+        "right": "■",
+        "text": "● and ■ are neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "O",
+        "◆": "E",
+        "■": "I"
+      },
+      "words": [
+        "DOCK",
+        "DIALS",
+        "LEAF"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 5,
+      "withoutEachClue": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ]
+    },
+    "intro": "The deckhand promises to carry all three boards.",
+    "closing": "DOCK faces the ferry, DIALS marks the repair bench and LEAF labels a tea chest."
+  },
+  {
+    "id": 20,
+    "title": "Prairie Avenue",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "F●◆L",
+        "candidates": [
+          "FOIL",
+          "FUEL"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "P■NS",
+        "candidates": [
+          "PANS",
+          "PENS",
+          "PINS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B▲NDS",
+        "candidates": [
+          "BANDS",
+          "BENDS",
+          "BONDS"
+        ]
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "■",
+        "text": "▲ and ■ are not neighbors in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "◆",
+        "text": "▲ and ◆ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "O",
+        "●": "U",
+        "◆": "E",
+        "■": "A"
+      },
+      "words": [
+        "FUEL",
+        "PANS",
+        "BONDS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 5,
+      "withoutEachClue": [
+        8,
+        2,
+        3,
+        3,
+        2
+      ]
+    },
+    "intro": "A long block calls for letters you can read from a distance.",
+    "closing": "FUEL marks the pump, PANS the kitchen shop and BONDS the bank window."
+  },
+  {
+    "id": 21,
+    "title": "The Windmill",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "ST●CKS",
+        "candidates": [
+          "STACKS",
+          "STICKS",
+          "STOCKS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T◆N",
+        "candidates": [
+          "TAN",
+          "TIN",
+          "TON"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "P■P▲R",
+        "candidates": [
+          "PAPER",
+          "PIPER"
+        ]
+      },
+      {
+        "type": "next",
+        "left": "●",
+        "right": "◆",
+        "text": "● and ◆ are neighbors in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "●",
+        "text": "▲ and ● are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "E",
+        "●": "O",
+        "◆": "I",
+        "■": "A"
+      },
+      "words": [
+        "STOCKS",
+        "TIN",
+        "PAPER"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        3,
+        3,
+        8,
+        2,
+        2
+      ]
+    },
+    "intro": "The painter lays three stencils on a flour barrel.",
+    "closing": "STOCKS goes to the broker. TIN and PAPER label craft bins."
+  },
+  {
+    "id": 22,
+    "title": "Copper Lane",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "SP▲C■",
+        "candidates": [
+          "SPACE",
+          "SPICE"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "M◆GS",
+        "candidates": [
+          "MAGS",
+          "MUGS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "S●L■S",
+        "candidates": [
+          "SALES",
+          "SOLES"
+        ]
+      },
+      {
+        "type": "apart",
+        "left": "●",
+        "right": "◆",
+        "text": "● and ◆ are not neighbors in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "◆",
+        "right": "■",
+        "text": "◆ and ■ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "I",
+        "●": "A",
+        "◆": "U",
+        "■": "E"
+      },
+      "words": [
+        "SPICE",
+        "MUGS",
+        "SALES"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    "intro": "Fresh lettering will brighten a shady stretch of storefronts.",
+    "closing": "SPICE marks the jars, MUGS the pottery shelf and SALES the counter."
+  },
+  {
+    "id": 23,
+    "title": "The Trolley Stop",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "C■TS",
+        "candidates": [
+          "CATS",
+          "COTS",
+          "CUTS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T▲BS",
+        "candidates": [
+          "TABS",
+          "TUBS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "V●N◆S",
+        "candidates": [
+          "VANES",
+          "VINES"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "■",
+        "right": "▲",
+        "text": "■ comes before ▲ in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "■",
+        "text": "▲ and ■ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "U",
+        "●": "I",
+        "◆": "E",
+        "■": "A"
+      },
+      "words": [
+        "CATS",
+        "TUBS",
+        "VINES"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 5,
+      "withoutEachClue": [
+        2,
+        2,
+        6,
+        3,
+        3
+      ]
+    },
+    "intro": "Three merchants wave from the streetcar platform.",
+    "closing": "CATS, TUBS and VINES go to the pet shop, bath showroom and nursery."
+  },
+  {
+    "id": 24,
+    "title": "The Brick Yard",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "V▲S●",
+        "candidates": [
+          "VASE",
+          "VISE"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "GL■SS●S",
+        "candidates": [
+          "GLASSES",
+          "GLOSSES"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "R◆GS",
+        "candidates": [
+          "RAGS",
+          "RUGS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "▲",
+        "right": "◆",
+        "text": "▲ comes before ◆ in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "◆",
+        "right": "■",
+        "text": "◆ and ■ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "I",
+        "●": "E",
+        "◆": "U",
+        "■": "A"
+      },
+      "words": [
+        "VISE",
+        "GLASSES",
+        "RUGS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "intro": "Three new workshops share the courtyard.",
+    "closing": "VISE belongs on the tool bench, GLASSES above the display case and RUGS beside the loom."
+  },
+  {
+    "id": 25,
+    "title": "Chestnut Arcade",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "C◆RD",
+        "candidates": [
+          "CARD",
+          "CORD",
+          "CURD"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B●TS",
+        "candidates": [
+          "BATS",
+          "BITS",
+          "BOTS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T■▲S",
+        "candidates": [
+          "TEAS",
+          "TIES",
+          "TOES"
+        ]
+      },
+      {
+        "type": "next",
+        "left": "▲",
+        "right": "■",
+        "text": "▲ and ■ are neighbors in vowel order."
+      },
+      {
+        "type": "next",
+        "left": "◆",
+        "right": "■",
+        "text": "◆ and ■ are neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "E",
+        "●": "A",
+        "◆": "O",
+        "■": "I"
+      },
+      "words": [
+        "CORD",
+        "BATS",
+        "TIES"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 10,
+      "withoutEachClue": [
+        2,
+        2,
+        3,
+        3,
+        7
+      ]
+    },
+    "intro": "The afternoon sun reaches the far end of the arcade.",
+    "closing": "CORD goes to the hardware shop, BATS to sporting goods and TIES to the tailor."
+  },
+  {
+    "id": 26,
+    "title": "Two Lanterns",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "S▲●L",
+        "candidates": [
+          "SAIL",
+          "SEAL",
+          "SOIL"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "D■LLS",
+        "candidates": [
+          "DELLS",
+          "DOLLS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "D◆CK",
+        "candidates": [
+          "DECK",
+          "DOCK",
+          "DUCK"
+        ]
+      },
+      {
+        "type": "next",
+        "left": "▲",
+        "right": "●",
+        "text": "▲ and ● are neighbors in vowel order."
+      },
+      {
+        "type": "earlier",
+        "left": "●",
+        "right": "■",
+        "text": "● comes before ■ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "E",
+        "●": "A",
+        "◆": "U",
+        "■": "O"
+      },
+      "words": [
+        "SEAL",
+        "DOLLS",
+        "DUCK"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 6,
+      "withoutEachClue": [
+        4,
+        5,
+        2,
+        3,
+        2
+      ]
+    },
+    "intro": "The toy shop lights its window at dusk.",
+    "closing": "A wooden SEAL balances a ball between the DOLLS and a yellow DUCK."
+  },
+  {
+    "id": 27,
+    "title": "Birch Corner",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "B◆K■",
+        "candidates": [
+          "BAKE",
+          "BIKE"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B●TT■R",
+        "candidates": [
+          "BATTER",
+          "BUTTER"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "P▲DS",
+        "candidates": [
+          "PADS",
+          "PODS"
+        ]
+      },
+      {
+        "type": "apart",
+        "left": "●",
+        "right": "■",
+        "text": "● and ■ are not neighbors in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "●",
+        "text": "▲ and ● are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "U",
+        "◆": "I",
+        "■": "E"
+      },
+      "words": [
+        "BIKE",
+        "BUTTER",
+        "PADS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "intro": "A courier waits with three empty canvas sleeves.",
+    "closing": "BIKE, BUTTER and PADS go to the cycle shop, dairy and stationery counter."
+  },
+  {
+    "id": 28,
+    "title": "The Elm Promenade",
+    "level": "Steady",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "T◆L■S",
+        "candidates": [
+          "TALES",
+          "TILES"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T▲LL",
+        "candidates": [
+          "TALL",
+          "TILL",
+          "TOLL"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C●T",
+        "candidates": [
+          "CAT",
+          "COT",
+          "CUT"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "◆",
+        "right": "■",
+        "text": "◆ comes before ■ in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "■",
+        "text": "▲ and ■ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "O",
+        "●": "U",
+        "◆": "A",
+        "■": "E"
+      },
+      "words": [
+        "TALES",
+        "TOLL",
+        "CUT"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 7,
+      "withoutEachClue": [
+        11,
+        2,
+        2,
+        3,
+        3
+      ]
+    },
+    "intro": "Three small signs hang from the same iron rail.",
+    "closing": "TALES marks the book cart, TOLL the bridge booth and CUT the barber’s chair."
+  },
+  {
+    "id": 29,
+    "title": "Honeysuckle Hill",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "S★◆L",
+        "candidates": [
+          "SAIL",
+          "SEAL",
+          "SOIL"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B●LL",
+        "candidates": [
+          "BALL",
+          "BELL",
+          "BILL",
+          "BULL"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C■RDS",
+        "candidates": [
+          "CARDS",
+          "CORDS",
+          "CURDS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B▲NS",
+        "candidates": [
+          "BINS",
+          "BUNS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "●",
+        "right": "■",
+        "text": "● comes before ■ in vowel order."
+      },
+      {
+        "type": "skip",
+        "left": "▲",
+        "right": "◆",
+        "text": "Exactly one vowel falls between ▲ and ◆."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "U",
+        "●": "E",
+        "◆": "I",
+        "■": "O",
+        "★": "A"
+      },
+      "words": [
+        "SAIL",
+        "BELL",
+        "CORDS",
+        "BUNS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        6,
+        2,
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    "intro": "The painter props four boards against the garden wall.",
+    "closing": "SAIL, BELL and CORDS head to the marina. BUNS goes to the café."
+  },
+  {
+    "id": 30,
+    "title": "The Alley Gate",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "D◆CKS",
+        "candidates": [
+          "DECKS",
+          "DOCKS",
+          "DUCKS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "ST★CK",
+        "candidates": [
+          "STACK",
+          "STICK",
+          "STOCK"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C▲PS",
+        "candidates": [
+          "CAPS",
+          "CUPS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T●■S",
+        "candidates": [
+          "TEAS",
+          "TIES",
+          "TOES"
+        ]
+      },
+      {
+        "type": "skip",
+        "left": "▲",
+        "right": "●",
+        "text": "Exactly one vowel falls between ▲ and ●."
+      },
+      {
+        "type": "earlier",
+        "left": "■",
+        "right": "★",
+        "text": "■ comes before ★ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "I",
+        "◆": "U",
+        "■": "E",
+        "★": "O"
+      },
+      "words": [
+        "DUCKS",
+        "STOCK",
+        "CAPS",
+        "TIES"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    "intro": "The market porter sorts four hooks by size.",
+    "closing": "DUCKS marks the pond and STOCK the storeroom. CAPS and TIES share a shelf."
+  },
+  {
+    "id": 31,
+    "title": "The River Road",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "T★L◆S",
+        "candidates": [
+          "TALES",
+          "TILES"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C▲RD",
+        "candidates": [
+          "CARD",
+          "CORD",
+          "CURD"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "G■LD",
+        "candidates": [
+          "GILD",
+          "GOLD"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C●RDS",
+        "candidates": [
+          "CARDS",
+          "CORDS",
+          "CURDS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "★",
+        "right": "●",
+        "text": "★ comes before ● in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "●",
+        "text": "▲ and ● are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "U",
+        "◆": "E",
+        "■": "O",
+        "★": "I"
+      },
+      "words": [
+        "TILES",
+        "CARD",
+        "GOLD",
+        "CURDS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        5,
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "intro": "The last truck across the river has room for four signs.",
+    "closing": "TILES, CARD, GOLD and CURDS mark four booths at the county fair."
+  },
+  {
+    "id": 32,
+    "title": "The Painted Arch",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "ST◆CKS",
+        "candidates": [
+          "STACKS",
+          "STICKS",
+          "STOCKS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "H▲TS",
+        "candidates": [
+          "HATS",
+          "HITS",
+          "HUTS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C★D●R",
+        "candidates": [
+          "CEDAR",
+          "CIDER"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "D■CK",
+        "candidates": [
+          "DECK",
+          "DOCK",
+          "DUCK"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "★",
+        "right": "◆",
+        "text": "★ comes before ◆ in vowel order."
+      },
+      {
+        "type": "skip",
+        "left": "▲",
+        "right": "★",
+        "text": "Exactly one vowel falls between ▲ and ★."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "E",
+        "◆": "O",
+        "■": "U",
+        "★": "I"
+      },
+      "words": [
+        "STOCKS",
+        "HATS",
+        "CIDER",
+        "DUCK"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        2,
+        5,
+        2,
+        2,
+        3
+      ]
+    },
+    "intro": "Four bracket signs will hang under the arch.",
+    "closing": "STOCKS, HATS, CIDER and DUCK lead past a broker, a hat shop and two food stalls."
+  },
+  {
+    "id": 33,
+    "title": "Three Gables",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "T●NS",
+        "candidates": [
+          "TANS",
+          "TINS",
+          "TONS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C◆T",
+        "candidates": [
+          "CAT",
+          "COT",
+          "CUT"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T▲B",
+        "candidates": [
+          "TAB",
+          "TUB"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B■K★R",
+        "candidates": [
+          "BAKER",
+          "BIKER"
+        ]
+      },
+      {
+        "type": "apart",
+        "left": "●",
+        "right": "■",
+        "text": "● and ■ are not neighbors in vowel order."
+      },
+      {
+        "type": "earlier",
+        "left": "★",
+        "right": "●",
+        "text": "★ comes before ● in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "U",
+        "●": "I",
+        "◆": "O",
+        "■": "A",
+        "★": "E"
+      },
+      "words": [
+        "TINS",
+        "COT",
+        "TUB",
+        "BAKER"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        2,
+        3,
+        4,
+        3,
+        2
+      ]
+    },
+    "intro": "The painter works in the shade of a steep roof.",
+    "closing": "TINS, COT and TUB label the household goods. BAKER goes over the shop across the way."
+  },
+  {
+    "id": 34,
+    "title": "Willow Crossing",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "M■LL",
+        "candidates": [
+          "MALL",
+          "MILL"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "B▲TT●R",
+        "candidates": [
+          "BATTER",
+          "BUTTER"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "P◆TS",
+        "candidates": [
+          "PATS",
+          "PETS",
+          "PITS",
+          "POTS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C★RDS",
+        "candidates": [
+          "CARDS",
+          "CORDS",
+          "CURDS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "●",
+        "right": "★",
+        "text": "● comes before ★ in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "★",
+        "text": "▲ and ★ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "E",
+        "◆": "O",
+        "■": "I",
+        "★": "U"
+      },
+      "words": [
+        "MILL",
+        "BATTER",
+        "POTS",
+        "CURDS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        3,
+        8,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "intro": "The first signs have to be up by supper.",
+    "closing": "MILL points upstream. BATTER, POTS and CURDS mark the cooking pavilion."
+  },
+  {
+    "id": 35,
+    "title": "The Boardwalk",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "F▲RS",
+        "candidates": [
+          "FIRS",
+          "FURS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T■◆",
+        "candidates": [
+          "TEA",
+          "TIE",
+          "TOE"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T★LL",
+        "candidates": [
+          "TALL",
+          "TILL",
+          "TOLL"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "D●CKS",
+        "candidates": [
+          "DECKS",
+          "DOCKS",
+          "DUCKS"
+        ]
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "◆",
+        "text": "▲ and ◆ are not neighbors in vowel order."
+      },
+      {
+        "type": "next",
+        "left": "▲",
+        "right": "■",
+        "text": "▲ and ■ are neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "I",
+        "●": "U",
+        "◆": "A",
+        "■": "E",
+        "★": "O"
+      },
+      "words": [
+        "FIRS",
+        "TEA",
+        "TOLL",
+        "DUCKS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        5,
+        2,
+        3,
+        2,
+        3
+      ]
+    },
+    "intro": "The breeze keeps lifting the corners of the order sheet.",
+    "closing": "FIRS points inland, TEA to the café, TOLL to the booth and DUCKS to the pond."
+  },
+  {
+    "id": 36,
+    "title": "Linden Terrace",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "P●N▲",
+        "candidates": [
+          "PANE",
+          "PINE"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C◆RDS",
+        "candidates": [
+          "CARDS",
+          "CORDS",
+          "CURDS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C■T",
+        "candidates": [
+          "CAT",
+          "COT",
+          "CUT"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "G★LD",
+        "candidates": [
+          "GILD",
+          "GOLD"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "●",
+        "right": "■",
+        "text": "● comes before ■ in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "★",
+        "text": "▲ and ★ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "E",
+        "●": "I",
+        "◆": "A",
+        "■": "U",
+        "★": "O"
+      },
+      "words": [
+        "PINE",
+        "CARDS",
+        "CUT",
+        "GOLD"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "intro": "The street fair opens as the sun slips behind the trees.",
+    "closing": "PINE and CARDS mark craft tables. CUT and GOLD go to the barber and jeweler."
+  },
+  {
+    "id": 37,
+    "title": "Sunset Pier",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "P■★",
+        "candidates": [
+          "PEA",
+          "PIE"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C◆TS",
+        "candidates": [
+          "CATS",
+          "COTS",
+          "CUTS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C●RDS",
+        "candidates": [
+          "CARDS",
+          "CORDS",
+          "CURDS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "GL▲SS",
+        "candidates": [
+          "GLASS",
+          "GLOSS"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "■",
+        "right": "●",
+        "text": "■ comes before ● in vowel order."
+      },
+      {
+        "type": "earlier",
+        "left": "■",
+        "right": "▲",
+        "text": "■ comes before ▲ in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "O",
+        "●": "U",
+        "◆": "A",
+        "■": "I",
+        "★": "E"
+      },
+      "words": [
+        "PIE",
+        "CATS",
+        "CURDS",
+        "GLOSS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        2,
+        2,
+        2,
+        4,
+        2,
+        3
+      ]
+    },
+    "intro": "The painter works by the light of the ticket booth.",
+    "closing": "PIE and CURDS go to the food stalls, CATS to the rescue tent and GLOSS to the paint counter."
+  },
+  {
+    "id": 38,
+    "title": "The Town Green",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "F▲●L",
+        "candidates": [
+          "FOIL",
+          "FUEL"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "ST◆CK",
+        "candidates": [
+          "STACK",
+          "STICK",
+          "STOCK"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T★N",
+        "candidates": [
+          "TAN",
+          "TIN",
+          "TON"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "H■TS",
+        "candidates": [
+          "HATS",
+          "HITS",
+          "HUTS"
+        ]
+      },
+      {
+        "type": "apart",
+        "left": "◆",
+        "right": "■",
+        "text": "◆ and ■ are not neighbors in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "★",
+        "text": "▲ and ★ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "U",
+        "●": "E",
+        "◆": "O",
+        "■": "A",
+        "★": "I"
+      },
+      "words": [
+        "FUEL",
+        "STOCK",
+        "TIN",
+        "HATS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        7,
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "intro": "Four merchants need lettering for the fall festival.",
+    "closing": "FUEL marks the pump, STOCK the supply room, TIN the metalwork and HATS the milliner’s stand."
+  },
+  {
+    "id": 39,
+    "title": "Moonrise Market",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "C●T",
+        "candidates": [
+          "CAT",
+          "COT",
+          "CUT"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "L▲N★S",
+        "candidates": [
+          "LANES",
+          "LINES"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "D■CKS",
+        "candidates": [
+          "DECKS",
+          "DOCKS",
+          "DUCKS"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T◆NS",
+        "candidates": [
+          "TANS",
+          "TINS",
+          "TONS"
+        ]
+      },
+      {
+        "type": "apart",
+        "left": "▲",
+        "right": "◆",
+        "text": "▲ and ◆ are not neighbors in vowel order."
+      },
+      {
+        "type": "next",
+        "left": "◆",
+        "right": "■",
+        "text": "◆ and ■ are neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "A",
+        "●": "U",
+        "◆": "I",
+        "■": "O",
+        "★": "E"
+      },
+      "words": [
+        "CUT",
+        "LANES",
+        "DOCKS",
+        "TINS"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 5,
+      "withoutEachClue": [
+        2,
+        11,
+        2,
+        2,
+        2,
+        4
+      ]
+    },
+    "intro": "The market lanterns are coming on one by one.",
+    "closing": "CUT goes to the barber, LANES to the bowling alley, DOCKS to the marina and TINS to the grocer."
+  },
+  {
+    "id": 40,
+    "title": "The Last Awning",
+    "level": "Stretch",
+    "symbols": [
+      "▲",
+      "●",
+      "◆",
+      "■",
+      "★"
+    ],
+    "clues": [
+      {
+        "type": "sign",
+        "pattern": "T◆L■S",
+        "candidates": [
+          "TALES",
+          "TILES"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C▲RD",
+        "candidates": [
+          "CARD",
+          "CORD",
+          "CURD"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "C★T",
+        "candidates": [
+          "CAT",
+          "COT",
+          "CUT"
+        ]
+      },
+      {
+        "type": "sign",
+        "pattern": "T●B",
+        "candidates": [
+          "TAB",
+          "TUB"
+        ]
+      },
+      {
+        "type": "earlier",
+        "left": "■",
+        "right": "▲",
+        "text": "■ comes before ▲ in vowel order."
+      },
+      {
+        "type": "apart",
+        "left": "●",
+        "right": "■",
+        "text": "● and ■ are not neighbors in vowel order."
+      }
+    ],
+    "answer": {
+      "mapping": {
+        "▲": "O",
+        "●": "U",
+        "◆": "I",
+        "■": "E",
+        "★": "A"
+      },
+      "words": [
+        "TILES",
+        "CORD",
+        "CAT",
+        "TUB"
+      ]
+    },
+    "verification": {
+      "assignments": 120,
+      "matches": 1,
+      "beforeNotes": 4,
+      "withoutEachClue": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "intro": "One last order rests on the lid of the paint box.",
+    "closing": "TILES, CORD, CAT and TUB are up. The painter rinses the brush and pulls down the awning."
+  }
+]
